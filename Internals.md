@@ -40,7 +40,7 @@ For details on how to pass arguments to listeners, see [dispatch](#wiki-dispatch
 
 <a name="dispatch_on" href="Internals#wiki-dispatch_on">#</a> dispatch.<b>on</b>(<i>type</i>[, <i>listener</i>])
 
-Adds or removes an event *listener* for the specified *type*. The *type* is a string event type name, such as "start" or "end".  The specified *listener* is invoked with the context and arguments determined by the caller; see [dispatch](#wiki-dispatch). 
+Adds or removes an event *listener* for the specified *type*. The *type* is a string event type name, such as "start" or "end".  The specified *listener* is invoked with the context and arguments determined by the caller; see [dispatch](#wiki-dispatch).
 
 If an event listener was already registered for the same type, the existing listener is removed before the new listener is added. To register multiple listeners for the same event type, the type may be followed by an optional namespace, such as "click.foo" and "click.bar".
 

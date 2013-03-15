@@ -1,5 +1,5 @@
-[Part 1](https://github.com/mbostock/d3/wiki/Integrating-d3-with-a-CouchDB-database-1), 
-[Part 3](https://github.com/mbostock/d3/wiki/Integrating-d3-with-a-CouchDB-database-3), 
+[Part 1](https://github.com/mbostock/d3/wiki/Integrating-d3-with-a-CouchDB-database-1),
+[Part 3](https://github.com/mbostock/d3/wiki/Integrating-d3-with-a-CouchDB-database-3),
 [Part 4](https://github.com/mbostock/d3/wiki/Integrating-d3-with-a-CouchDB-database-4)
 
 ## Storing the D3 library in the CouchDB
@@ -97,7 +97,7 @@ Navigate to your import file:
 http://127.0.0.1:5984/d3apps2/_design/d3apps2/import.html
 ```
 
-That's it. The file is loaded and imports your data into CouchDB. You may control your import by navigating to 
+That's it. The file is loaded and imports your data into CouchDB. You may control your import by navigating to
 
 ```
 http://127.0.0.1:5984/_utils/database.html?d3apps2

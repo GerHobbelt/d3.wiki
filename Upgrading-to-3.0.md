@@ -32,7 +32,7 @@ The first change is that **[transition.attr](Transitions#wiki-attr), [transition
 ```js
 // First transition the line to the new data.
 line.datum(newData).transition().attr("d", line);
-    
+
 // Then transition the y-axis.
 y.domain(newDomain);
 line.transition().delay(250).attr("d", line);

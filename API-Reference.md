@@ -588,7 +588,7 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 * [greatArc.target](Geo-Paths#wiki-greatArc_target) - specify a target accessor.
 * [greatArc.precision](Geo-Paths#wiki-greatArc_precision) - specify the precision of the piecewise arc.
 * [d3.geo.circle](Geo-Paths#wiki-circle) - create a circle generator.
-* [circle](Geo-Paths#wiki-_circle) - generate a piecewise circle as a Polygon. 
+* [circle](Geo-Paths#wiki-_circle) - generate a piecewise circle as a Polygon.
 * [circle.origin](Geo-Paths#wiki-circle_origin) - specify the origin in latitude and longitude.
 * [circle.angle](Geo-Paths#wiki-circle_angle) - specify the angular radius in degrees.
 * [circle.precision](Geo-Paths#wiki-circle_precision) - specify the precision of the piecewise circle.

@@ -35,7 +35,7 @@ var layers = [
       { "x": 1, "y": 290}
     ]
   },
-  {  
+  {
     "name": "oranges",
     "values": [
       { "x": 0, "y":  9},

@@ -12,6 +12,10 @@
 * [Plugins](/d3/d3-plugins)
 * [d3.js on Stack Overflow](http://stackoverflow.com/questions/tagged/d3.js)
 * [d3-js Google Group](http://groups.google.com/group/d3-js)
+* [한국어](https://github.com/zziuni/d3/wiki)
+* [日本語](/mbostock/d3/wiki/JP-Home)
+* [中文](/mbostock/d3/wiki/CN-Home)
+
 
 ## Browser Support
 
@@ -26,7 +30,7 @@ Download the latest version here:
 Or, to link directly to the latest release, copy this snippet:
 
 ```html
-<script src="http://d3js.org/d3.v3.min.js"></script>
+<script src="http://d3js.org/d3.v3.min.js" charset="utf-8"></script>
 ```
 
 Or, if you want the full repository including tests:
@@ -43,9 +47,13 @@ When developing locally, note that your browser may enforce strict permissions f
 
     python -m SimpleHTTPServer 8888 &
 
+or for Python 3+
+
+    python -m http.server 8888 &
+
 Once this is running, go to <http://localhost:8888/>.
 
-The D3 repository should work out of the box if you just want to create new visualizations using D3. On the other hand, if you want to extend D3 with new features, fix bugs, or run tests, you should [fork the D3 repository](/mbostock/d3/fork_select), and install [Node.js](http://nodejs.org/). From the root directory of this repository, you can then install D3's dependencies:
+The D3 repository should work out of the box if you just want to create new visualizations using D3. On the other hand, if you want to extend D3 with new features, fix bugs, or run tests, you should [fork the D3 repository](/mbostock/d3/fork_select), and install [Node.js](http://nodejs.org/) (version 0.10.x or higher). From the root directory of this repository, you can then install D3's dependencies:
 
     npm install
 

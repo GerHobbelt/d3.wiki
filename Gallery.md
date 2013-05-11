@@ -39,7 +39,7 @@ Welcome to the **D3 gallery**. Feel free to add links to your work! More example
     <td>Scatterplot Matrix<br><a href="http://mbostock.github.com/d3/talk/20111116/iris-splom.html"><img src="http://d3js.org/ex/iris-splom.png" width="202"></a></td>
     <td>Zoomable Pack Layout<br><a href="http://mbostock.github.com/d3/talk/20111116/pack-hierarchy.html"><img src="http://d3js.org/ex/pack-hierarchy.png" width="202"></a></td>
     <td>Hierarchical Bars<br><a href="http://mbostock.github.com/d3/talk/20111116/bar-hierarchy.html"><img src="http://d3js.org/ex/bar-hierarchy.png" width="202"></a></td>
-    <td>Epicyclical Gears<br><a href="http://mbostock.github.com/d3/talk/20111116/gears.html"><img src="http://d3js.org/ex/gears.png" width="202"></a></td>
+    <td>Epicyclical Gears<br><a href="http://bl.ocks.org/mbostock/1353700"><img src="http://d3js.org/ex/gears.png" width="202"></a></td>
   </tr>
   <tr height="207" valign="top">
     <td>Collision Detection<br><a href="http://mbostock.github.com/d3/talk/20111018/collision.html"><img src="http://d3js.org/ex/force-collision.png" width="202"></a></td>
@@ -132,9 +132,29 @@ Welcome to the **D3 gallery**. Feel free to add links to your work! More example
   </tr>
   <tr height="207" valign="top">
     <td>Directed Graph Editor<br><a href="http://bl.ocks.org/5001347"><img src="https://raw.github.com/gist/5001347/thumbnail.png" width="202"></a></td>
-    <td>Weeknd3<br><a href="http://weeknd3.herokuapp.com/"><img src="http://puu.sh/2bWtl" width="202" height="146"></a></td>
-    <td>Explosions<br><a href="http://gruiz17.github.com/explosions/"><img src="http://puu.sh/2fO3P" width="202" height="146"></a></td>
+    <td>Weeknd3<br><a href="http://ggruiz.me/weeknd3/"><img src="http://puu.sh/2bWtl" width="202" height="146"></a></td>
+    <td>Explosions<br><a href="http://ggruiz.me/explosions/"><img src="http://puu.sh/2fO3P" width="202" height="146"></a></td>
     <td>CodeFlowers<br><a href="http://redotheweb.com/CodeFlower/"><img src="http://redotheweb.com/images/codeflower/codeflower.png" width="202" height="146"></a></td>
+  </tr>
+  <tr height="207" valign="top">
+   <td>Animated wind chart<br><a href="http://prcweb.co.uk/lab/ukwind"><img src="http://prcweb.co.uk/img/ext/d3-ukwind.jpg" width="202"></a></td>
+   <td>What makes us happy?<br><a href="http://prcweb.co.uk/lab/what-makes-us-happy"><img src="http://prcweb.co.uk/img/ext/what-makes-us-happy2.jpg" width="202"></a></td>
+   <td>Simple SOM Animation<br><a href="http://bl.ocks.org/e-/5244131"><img
+src="https://gist.github.com/e-/5244131/raw/2b721ed08e2361731b4d45370c9c8ddec63304e0/thumbnail.png" width="202"></a></td>
+   <td>A mower demo<br><a href="http://htmlpreview.github.io/?https://github.com/BertrandDechoux/d3js-sandbox/blob/master/d3js-mower-demo.html"><img
+src="https://raw.github.com/BertrandDechoux/d3js-sandbox/master/d3js-mower-demo.png" width="202"></a></td>
+  </tr>
+  <tr height="207" valign="top">
+   <td>Map and context with brushing<br><a href="http://rbspd3.herokuapp.com"><img src="https://raw.github.com/sdelarquier/rbspd3/master/snapshot.png" width="202"></a></td>
+   <td>Binary tree with transitions<br><a href="http://prcweb.co.uk/lab/d3-tree"><img src="http://prcweb.co.uk/img/ext/tree.jpg" width="202"></a></td>
+   <td>d3+ColorBrewer<br><a href="http://adilapapaya.com/code/colors/d3colorbrewer.html"><img src="http://adilapapaya.com/code/colors/d3colorbrewer.png" width="202"></a></td>
+    <td>D3 JezzBall<br><a href="http://bl.ocks.org/ericcitaire/5408146"><img src="https://raw.github.com/gist/5408146/thumbnail.png" width="202"></a></td>
+  </tr>
+  <tr height="207" valign="top">
+   <td>Tetris<br><a href="http://d3tetris.herokuapp.com/"><img src="http://imageshack.us/a/img841/8619/tetrisn.png" width="200px"></a></td>
+   <td>Gantt Chart<br><a href="http://bl.ocks.org/dk8996/5538271/"><img src="https://raw.github.com/dk8996/Gantt-Chart/master/examples/screenshot2.png" width="200px"></a></td>
+   <td>Day/Hour Heatmap<br><a href="http://bl.ocks.org/tjdecke/5558084"><img src="https://raw.github.com/gist/5558084/thumbnail2.png" width="220"></a></td>
+   <td></td>
   </tr>
 </table>
 
@@ -197,8 +217,6 @@ Welcome to the **D3 gallery**. Feel free to add links to your work! More example
 </table>
 
 ## Examples
-* [Visualization of Contribution in Wikipedia](http://wikiranking.org) - H. Jung
-* [Popularity of Reddits with tooltips + zooming.](http://tejens.com/reddits) - Tejen Shrestha
 * [Commuting Scales, Lausanne Campus commuters] (http://choros.ch/cs/) - Boris Beaude and Luc Guillemot
 * [Visualization of the Flask Source Code] (http://www.andreas-dewes.de/code_is_beautiful) - Andreas Dewes
 * [Violence in Nepal] (http://nepal.icbl.org/data-ncbl-main) - Shirish Pandey
@@ -207,6 +225,7 @@ Welcome to the **D3 gallery**. Feel free to add links to your work! More example
 * [Social web use in 2009](http://n79.org/infographics/asg1/) - Nikhil Bobb
 * [Visualizing opinons around the world (zoomable world map and interactive pie chart)](http://theartofasking.com/question/wjucdg6k) - Siamac Fazli, Bastian Venthur
 * [Running Away Balloons - simple game ](http://astekfoto.blogspot.be/2012/11/running-away-ballons.html) - Astek
+* [A Photographer's infographic](https://googledrive.com/host/0ByMecxlAS3YxQ3hoU21tdUNnc1E/photos.html) - Najeem Muhammed
 * [Visualizing word density in the Bible](http://stanford.edu/~garylee/bibly) - Gary Lee
 * [Election 2012 Social Dashboard (interactive Twitter visualization)] (http://events.current.com/social_dashboard) - Current TV
 * [Visualizing document similarity over time](http://www.davidmasad.com/sandbox/FirmClusters.html)
@@ -227,7 +246,7 @@ Welcome to the **D3 gallery**. Feel free to add links to your work! More example
 * [UN Global Pulse 2010 Visualization](http://www.visualizing.org/visualizations/un-global-pulse-visualization) - Eduardo Graells & Ruth Garcia
 * [U.S. Population Pyramid](http://vis.stanford.edu/jheer/d3/pyramid/shift.html) - Jeff Heer
 * WindHistory.com: [maps](http://windhistory.com/map.html#9.00/37.8931/-121.7366) and [charts](http://windhistory.com/station.html?KSAF) - Nelson Minar
-* [Students' seating habits](http://www.skyrill.com/seatinghabits/) - Skyrill.com
+* [Students' seating habits](http://www.skyrill.com/seatinghabits/) - Ali Almossawi
 * [World Wide Women's Rights](http://www.wimdows.nl/datavis/lib/D3/ciripleth-area-exp.html) - Wimdows.nl
 * [Old Visualizations Made New Again](http://vallandingham.me/vis/) - Jim Vallandingham
 * [Scatterize](http://webtasks.keck.waisman.wisc.edu/scatterize/d/Acdck0qHJo#h=2&m=OLS&x=1&y=6) - Nate Vack
@@ -318,6 +337,11 @@ Welcome to the **D3 gallery**. Feel free to add links to your work! More example
 * [Collection of 9 dynamical systems examples] (http://sigsystext.com) - interactive examples found under educational material - Sean Summers
 * [Expected university tuition growth 2030] (http://rumachine.com/tuition/expectedgrowth.html) - Sean Summers
 * [Standings Slopegraph - Slopegraph of weekly NHL standings for 2012-13 season](http://standings.laserdeathstehr.com/), ([Github](https://github.com/nstehr/NHL-Slopegraph)) - Nathan Stehr
+* [Amsterdam Economic Performance 1995-2011] (http://www.iconomical.com/customers/Amsterdam-EZ/release/) - Iconomical
+* [Examination Results in Karnataka, India](http://sslc.klp.org.in) | Dashboard with maps - [Sajjad Anwar](http://twitter.com/geohacker)
+* [2002-2011 International Phone Call Traffic bar chart with time series](http://fcc.github.io/calltraffic/trafficbyyear.html)
+* [Influence Map: Women &amp; Leadership](http://traackr.com/women-leadership/) - Dane Lyons
+* [The State of Do Not Track](https://dnt-dashboard.mozilla.org/) - Mozilla
 
 ### Collections
 
@@ -515,6 +539,8 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Chicago Lobbyists](http://www.christophermanning.org/projects/chicago-lobbyists-force-directed-graph-visualization/)
 * [Hacker News Visualisation](http://fanfarefantastique.com/vishna/)
 * [Web performance](http://www.inmovi.net/howto/knowbase/internet/visualizing-web-performance/)
+* [2011 International Phone Traffic](http://fcc.github.io/calltraffic/traffic2011.html)
+* [Gravity by Disqus](http://disqus.com/gravity)
 
 #### Tree
 
@@ -586,6 +612,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Hexbins in Leaflet](http://bl.ocks.org/4955504)
 * [Interactive svg map using D3 circles and transitions] (http://www.incont.ro/infografice/judet-bogat-judet-sarac-unde-se-castiga-cei-mai-multi-bani-in-romania-si-in-ce-domeniu.html) - Vlad Moldoveanu
 * [ZipDecode](http://www.somebits.com/zipdecode-js/) - Nelson Minar (after Ben Fry)
+* [Interactive choropleth: San Francisco voter turnout and the 1989 earthquake](http://www.polsci.ucsb.edu/faculty/glasgow/research/d3/sfintmap.html) - Garrett Glasgow
 
 #### Misc Charts
 
@@ -609,8 +636,8 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Line Tension](http://bl.ocks.org/1016220)
 * [Segmented Lines and Slope Coloring](http://bl.ocks.org/1117287)
 * [Raindrops](http://bl.ocks.org/849853)
-* [Weeknd3](http://weeknd3.herokuapp.com/)
-* [Explosions](http://gruiz17.github.com/explosions/)
+* [Weeknd3](http://ggruiz.me/weeknd3/)
+* [Explosions](http://ggruiz.me/explosions/)
 * [Linear Gradients](http://bl.ocks.org/1086421)
 * [Force Directed States of America](http://bl.ocks.org/1073373)
 * [Rounded Rectangles](http://bl.ocks.org/1123639)
@@ -728,6 +755,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 #### Online Editors
 
 * [Bar chart code generator and online editor](http://www.d3-generator.com/)
+* [D3 bar chart online editor-Chinese](http://www.bangongyun.com/chart)
 * [Live coding based on Bret Victor's Inventing on Principle talk](http://livecoding.gabrielflor.it)
 * [Tributary](http://enjalot.com/tributary/2165875/sinwaves.js)
 * [D3.js playground](http://phrogz.net/JS/d3-playground/#BlankDefault)

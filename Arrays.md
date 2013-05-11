@@ -174,6 +174,32 @@ Returns an array of key-value objects for each entry in this map. The order of t
 
 Calls the specified *function* for each entry in this map, passing the entry's key and value as two arguments. The `this` context of the *function* is this map. Returns undefined. The iteration order is arbitrary.
 
+### Sets
+
+<a name="d3_set" href="#wiki-d3_set">#</a> d3.<b>set</b>([<i>array</i>])
+
+Constructs a new set. If *array* is specified, copies all values from the *array* into this set.
+
+<a name="set_has" href="#wiki-set_has">#</a> set.<b>has</b>(<i>value</i>)
+
+Returns true if and only if this set has an entry for the specified *value*.
+
+<a name="set_add" href="#wiki-set_add">#</a> set.<b>add</b>(<i>value</i>)
+
+Adds the specified *value* to this set.
+
+<a name="set_remove" href="#wiki-set_remove">#</a> set.<b>remove</b>(<i>value</i>)
+
+If the set contains the specified *value*, removes it and returns true. Otherwise, this method does nothing and returns false.
+
+<a name="set_values" href="#wiki-set_values">#</a> set.<b>values</b>()
+
+Returns an array of the values in this set. The order of the returned values is arbitrary.
+
+<a name="set_forEach" href="#wiki-set_forEach">#</a> set.<b>forEach</b>(<i>function</i>)
+
+Calls the specified *function* for each value in this set, passing the value as an argument. The `this` context of the *function* is this set. Returns undefined. The iteration order is arbitrary.
+
 ## Array Operators
 
 <a name="d3_split" href="Arrays#wiki-d3_split">#</a> d3.<b>split</b>(<i>array</i>[, <i>function</i>])
@@ -279,9 +305,20 @@ Sorts leaf elements using the specified *comparator*, such as [d3.descending](Ar
 
 Specifies a rollup *function* to be applied on each group of leaf elements. The return value of the rollup function will replace the array of leaf values in either the associative array returned by the map operator, or the values attribute of each entry returned by the entries operator.
 
-<a name="nest_map" href="Arrays#wiki-nest_map">#</a> nest.<b>map</b>(<i>array</i>)
+<a name="nest_map" href="Arrays#wiki-nest_map">#</a> nest.<b>map</b>(<i>array</i>[, <i>mapType</i>])
 
 Applies the nest operator to the specified *array*, returning an associative array. Each entry in the returned associative array corresponds to a distinct key value returned by the first key function. The entry value depends on the number of registered key functions: if there is an additional key, the value is another nested associative array; otherwise, the value is the array of elements filtered from the input *array* that have the given key value.
+
+If a *mapType* is specified, the specified function is used to construct a map rather than returning a simple JavaScript object. It is recommended that you use [d3.map](#wiki-d3_map) for this purpose. For example:
+
+```js
+var yieldsByYearAndVariety = d3.nest()
+    .key(function(d) { return d.year; })
+    .key(function(d) { return d.variety; })
+    .map(yields, d3.map);
+```
+
+Using d3.map rather than an object offers conveniences (e.g., the returned map has [keys](#wiki-map_keys) and [values](#wiki-map_values) functions), and protects against unusual key names that conflict with built-in JavaScript properties, such as "__proto__".
 
 <a name="nest_entries" href="Arrays#wiki-nest_entries">#</a> nest.<b>entries</b>(<i>array</i>)
 

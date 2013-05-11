@@ -33,6 +33,8 @@ Returns the path data string for the given *feature*, which may be any GeoJSON f
 
 The type "Sphere" is also supported, which is useful for rendering the outline of the globe. A sphere has no coordinates. An optional *index* may be specified, which is passed along to the [pointRadius](Geo-Paths#wiki-pointRadius) accessor; the *index* is passed automatically when the path generator is invoked by [selection.attr](Selections#wiki-attr).
 
+**Important:** the *inside* of a polygon is all points that the polygon winds around in a clockwise order. If your GeoJSON input has polygons in the wrong winding order, you must reverse them, say via [ST_ForceRHR](http://www.postgis.org/docs/ST_ForceRHR.html); you can also convert your GeoJSON to [TopoJSON](https://github.com/mbostock/topojson), and this will happen automatically.
+
 To display multiple features, you can place them in a single feature collection and a single path element:
 
 ```javascript
@@ -99,29 +101,51 @@ If *radius* is specified, sets the radius used to display Point and MultiPoint f
 
 ## Shape Generators
 
-<a name="greatArc" href="#wiki-greatArc">#</a> d3.geo.<b>greatArc</b>()
+Note: to generate a great arc in D3, simply pass a LineString-type geometry object to d3.geo.path. D3’s projections use great-arc interpolation for intermediate points (with [adaptive resampling](http://bl.ocks.org/mbostock/3795544)), so there’s no need to use a shape generator to create great arcs.
 
-Constructs a feature generator for creating the great arc between two geographic points, using a segment of a <a href="http://en.wikipedia.org/wiki/Great_circle">great circle</a>. The great arc represents the shortest path between the two points on the surface of the sphere.
+<a name="graticule" href="#wiki-graticule">#</a> d3.geo.<b>graticule</b>
 
-<a name="_greatArc" href="#wiki-_greatArc">#</a> <b>greatArc</b>(<i>arguments…</i>)
+Constructs a feature generator for creating graticules.
 
-Returns a GeoJSON LineString approximating a great circle segment. The source and target accessors specify how to determine the source and target points for the given *arguments*; the default accessors expect a single argument with source and target properties: `{source: …, target: …}`.
+<a name="_graticule" href="#wiki-_graticule">#</a> <b>graticule</b>()
 
-<a name="greatArc_distance" href="#wiki-greatArc_distance">#</a> greatArc.<b>distance</b>(<i>arguments…</i>)
+Returns a MultiLineString geometry object representing all meridians and parallels for this graticule.
 
-Returns the length of the great arc between the two points represented by *arguments* in radians. To convert the angular distance to a linear one, simply multiply by the radius of the sphere, which is around *6,371km* on average for Earth. The source and target accessors specify how to determine the source and target points for the given *arguments*; the default accessors expect a single argument with source and target properties: `{source: …, target: …}`.
+<a name="graticule_lines" href="#wiki-graticule_lines">#</a> graticule.<b>lines</b>()
 
-<a name="greatArc_source" href="#wiki-greatArc_source">#</a> greatArc.<b>source</b>([<i>source</i>])
+Returns an array of LineString geometry objects, one for each meridian or parallel for this graticule.
 
-If *source* is specified, sets the *source*-accessor to the specified function or constant point, [<i>longitude</i>, <i>latitude</i>]. If *source* is not specified, returns the current *source*-accessor.  This accessor is invoked every time the interpolator is called.  The default is `function(d) { return d.source; }`.
+<a name="graticule_outline" href="#wiki-graticule_outline">#</a> graticule.<b>outline</b>()
 
-<a name="greatArc_target" href="#wiki-greatArc_target">#</a> greatArc.<b>target</b>([<i>target</i>])
+Returns a Polygon geometry object representing the outline of this graticule, i.e. along the meridians and parallels defining its extent.
 
-If *target* is specified, sets the *target*-accessor to the specified function or constant point, [<i>longitude</i>, <i>latitude</i>]. If *source* is not specified, returns the current *target*-accessor.  This accessor is invoked every time the interpolator is called.  The default is `function(d) { return d.target; }`.
+<a name="graticule_extent" href="#wiki-graticule_extent">#</a> graticule.<b>extent</b>(<i>extent</i>)
 
-<a name="greatArc_precision" href="#wiki-greatArc_precision">#</a> greatArc.<b>precision</b>([<i>precision</i>])
+If *extent* is specified, sets the major and minor extents of this graticule.  If *extent* is not specified, returns the current minor extent, which defaults to ⟨⟨-180°, -80° - ε⟩, ⟨180°, 80° + ε⟩⟩.
 
-If *precision* is specified, sets the maximum segment length of the interpolated path in degrees. If *precision* is not specified, returns the current precision, which defaults to 6°.
+<a name="graticule_majorExtent" href="#wiki-graticule_majorExtent">#</a> graticule.<b>majorExtent</b>(<i>extent</i>)
+
+If *extent* is specified, sets the major extent of this graticule.  If *extent* is not specified, returns the current major extent, which defaults to ⟨⟨-180°, -90° + ε⟩, ⟨180°, 90° - ε⟩⟩.
+
+<a name="graticule_minorExtent" href="#wiki-graticule_minorExtent">#</a> graticule.<b>minorExtent</b>(<i>extent</i>)
+
+If *extent* is specified, sets the minor extent of this graticule.  If *extent* is not specified, returns the current minor extent, which defaults to ⟨⟨-180°, -80° + ε⟩, ⟨180°, 80° - ε⟩⟩.
+
+<a name="graticule_step" href="#wiki-graticule_step">#</a> graticule.<b>step</b>(<i>step</i>)
+
+If *step* is specified, sets the major and minor step for this graticule.  If *step* is not specified, returns the current minor step, which defaults to ⟨10°, 10°⟩.
+
+<a name="graticule_majorStep" href="#wiki-graticule_majorStep">#</a> graticule.<b>majorStep</b>(<i>step</i>)
+
+If *step* is specified, sets the major step for this graticule.  If *step* is not specified, returns the current major step, which defaults to ⟨90°, 360°⟩.
+
+<a name="graticule_minorStep" href="#wiki-graticule_minorStep">#</a> graticule.<b>minorStep</b>(<i>step</i>)
+
+If *step* is specified, sets the minor step for this graticule.  If *step* is not specified, returns the current minor step, which defaults to ⟨10°, 10°⟩.
+
+<a name="graticule_precision" href="#wiki-graticule_precision">#</a> graticule.<b>precision</b>(<i>precision</i>)
+
+If *precision* is specified, sets the precision for this graticule, in degrees.  If *precision* is not specified, returns the current precision, which defaults to 2.5°.
 
 <a name="circle" href="#wiki-circle">#</a> d3.geo.<b>circle</b>
 
@@ -157,6 +181,26 @@ Returns the spherical centroid of the specified *feature*. See also [path.centro
 
 Returns the spherical bounding box for the specified *feature*. The bounding box is represented by a two-dimensional array: [​[<i>left</i>, <i>bottom</i>], [<i>right</i>, <i>top</i>]​], where *left* is the minimum longitude, *bottom* is the minimum latitude, *right* is maximum longitude, and *top* is the maximum latitude. See also [path.bounds](#wiki-bounds), which computes the projected bounding box on the Cartesian plane.
 
+<a name="d3_geo_distance" href="#wiki-d3_geo_distance">#</a> d3.geo.<b>distance</b>(<i>a</i>, <i>b</i>)
+
+Returns the great-arc distance in radians between the two points <i>a</i> and <i>b</i>. Each point is specified as an array [<i>longitude</i>, <i>latitude</i>], with coordinates expressed in degrees.
+
+<a name="d3_geo_length" href="#wiki-d3_geo_length">#</a> d3.geo.<b>length</b>(<i>feature</i>)
+
+Returns the great-arc length of the specified *feature* in [radians](http://mathworld.wolfram.com/Radian.html). For polygons, returns the perimeter of the exterior ring plus that of any interior rings.
+
 <a name="d3_geo_interpolate" href="#wiki-d3_geo_interpolate">#</a> d3.geo.<b>interpolate</b>(<i>a</i>, <i>b</i>)
 
 Returns an interpolator given the two locations *a* and *b*. Each location must be represented as a two-element array of [<i>longitude</i>, <i>latitude</i>]. The returned interpolator is a function which takes a single parameter *t* as input, where *t* ranges from 0 to 1. A value of 0 returns the location *a*, while a value of 1 returns the location *b*. Intermediate values interpolate from *a* to *b* along the spanning great arc.
+
+<a name="d3_geo_rotation" href="#wiki-d3_geo_rotation">#</a> d3.geo.<b>rotation</b>(<i>rotate</i>)
+
+Specifies a rotation in the form of an array, [λ, φ, γ]. The elements of the array are angles in degrees, and specify a rotation in the following order: longitudinal, latitudinal and about the origin. If the last element of the array, γ, is omitted, this defaults to 0.  Returns a function, which rotates a given location as described below.
+
+<a name="d3_geo_rotation_" href="#wiki-d3_geo_rotation_">#</a> <b>rotation</b>(<i>location</i>)
+
+Rotates a given location according to the angles specified for this rotation, in the order described above.  A location is specified as an array [<i>longitude</i>, <i>latitude</i>], with coordinates expressed in degrees.  Returns a new array representing the rotated location.
+
+<a name="d3_geo_rotation_invert" href="#wiki-d3_geo_rotation_invert">#</a> rotation.<b>invert</b>(<i>location</i>)
+
+Rotates a given location according to the angles specified for this rotation, but with the order described above reversed.  A location is specified as an array [<i>longitude</i>, <i>latitude</i>], with coordinates expressed in degrees.  Returns a new array representing the rotated location.

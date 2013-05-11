@@ -25,7 +25,7 @@ The *fill* can be any character other than "{" or "}". The presence of a fill ch
 
 The *align* can be:
 
-* ("<") Forces the field to be left-aligned within the available space. 
+* ("<") Forces the field to be left-aligned within the available space.
 * (">") Forces the field to be right-aligned within the available space. (This is the default).
 * ("^") Forces the field to be centered within the available space.
 
@@ -61,7 +61,7 @@ The available *type* values are:
 * character ("c") - converts the integer to the corresponding unicode character before printing.
 * SI-prefix ("s") - like rounded, but with a unit suffixed such as "9.5M" for mega, or "1.00µ" for micro.
 
-The type "n" is also supported as shorthand for ",g". 
+The type "n" is also supported as shorthand for ",g".
 
 <a name="d3_formatPrefix" href="#wiki-d3_formatPrefix">#</a> d3.<b>formatPrefix</b>(<i>value</i>, <i>precision</i>)
 

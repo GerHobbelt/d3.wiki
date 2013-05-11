@@ -590,7 +590,7 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 * [path.centroid](Geo-Paths#wiki-centroid) - compute the projected centroid of a given feature.
 * [path.bounds](Geo-Paths#wiki-bounds) - compute the projected bounds of a given feature.
 * [d3.geo.circle](Geo-Paths#wiki-circle) - create a circle generator.
-* [circle](Geo-Paths#wiki-_circle) - generate a piecewise circle as a Polygon. 
+* [circle](Geo-Paths#wiki-_circle) - generate a piecewise circle as a Polygon.
 * [circle.origin](Geo-Paths#wiki-circle_origin) - specify the origin in latitude and longitude.
 * [circle.angle](Geo-Paths#wiki-circle_angle) - specify the angular radius in degrees.
 * [circle.precision](Geo-Paths#wiki-circle_precision) - specify the precision of the piecewise circle.

@@ -1,5 +1,5 @@
-[Part 2](https://github.com/mbostock/d3/wiki/Integrating-d3-with-a-CouchDB-database-2), 
-[Part 3](https://github.com/mbostock/d3/wiki/Integrating-d3-with-a-CouchDB-database-3), 
+[Part 2](https://github.com/mbostock/d3/wiki/Integrating-d3-with-a-CouchDB-database-2),
+[Part 3](https://github.com/mbostock/d3/wiki/Integrating-d3-with-a-CouchDB-database-3),
 [Part 4](https://github.com/mbostock/d3/wiki/Integrating-d3-with-a-CouchDB-database-4)
 
 ## Proof of concept
@@ -12,7 +12,7 @@ Prerequisites:
 - Your favorite editor.
 
 The steps are quite simple.
-* In your favorite workspace create a new folder and name it say **d3apps1**. 
+* In your favorite workspace create a new folder and name it say **d3apps1**.
 * Within this folder create a file named **.couchapprc**. This file will be used by couchapp to create the CouchDB database.
 * Open this file in your text editor and add an empty object: **{}**. Nothing more is required for couchapp to create the database!
 * In the **d3apps1** folder create a subfolder named **_attachments**.

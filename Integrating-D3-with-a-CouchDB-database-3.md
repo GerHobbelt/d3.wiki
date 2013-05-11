@@ -1,5 +1,5 @@
-[Part 1](https://github.com/mbostock/d3/wiki/Integrating-d3-with-a-CouchDB-database-1), 
-[Part 2](https://github.com/mbostock/d3/wiki/Integrating-d3-with-a-CouchDB-database-2), 
+[Part 1](https://github.com/mbostock/d3/wiki/Integrating-d3-with-a-CouchDB-database-1),
+[Part 2](https://github.com/mbostock/d3/wiki/Integrating-d3-with-a-CouchDB-database-2),
 [Part 4](https://github.com/mbostock/d3/wiki/Integrating-d3-with-a-CouchDB-database-4)
 ## Accessing data in a CouchDB database from a D3 application
 
@@ -94,7 +94,7 @@ completely by following code:
     });
 ```
 
-**Don't forget:** Change  **dbName** in your **import.html** file to **d3apps3**! 
+**Don't forget:** Change  **dbName** in your **import.html** file to **d3apps3**!
 
 From within your **d3apps3** folder, push your code into the CouchDB:
 
@@ -108,7 +108,7 @@ Import your data into the CouchDB database by navigating to:
 http://127.0.0.1:5984/d3apps3/_design/d3apps3/import.html
 ```
 
-If the import has been successful, the **sp500.csv** file in the **_attachments** folder is no longer needed. If you haven't done so, delete it now. 
+If the import has been successful, the **sp500.csv** file in the **_attachments** folder is no longer needed. If you haven't done so, delete it now.
 
 That's it. Now your data will be loaded from the CouchDB database.
 
@@ -126,10 +126,10 @@ If you followed this tutorial, you now should have three CouchDB databases: **d3
 
 ## Roadmap
 
-This tutorial is the result of about a week of researching and figuring out, how d3 can be integrated with a database. Of course, this is a simple application, and the data is contained in a single document. The application has been taken verbatim from Mick Bostock's example, and no 'real' database features (records, selections, filters, etc.) are used. To show that this is not a toy application, some issues must be solved. It must be shown 
+This tutorial is the result of about a week of researching and figuring out, how d3 can be integrated with a database. Of course, this is a simple application, and the data is contained in a single document. The application has been taken verbatim from Mick Bostock's example, and no 'real' database features (records, selections, filters, etc.) are used. To show that this is not a toy application, some issues must be solved. It must be shown
 * that one can work with many documents (records). Because I'm interested in (historical) timelines, my target at the moment is around 50,000 to 100,000 documents.
 * that one can integrate richer content (pictures, videos, audio files, etc.). There are many applications that use CouchDB to deliver content of this type.
-* that one can build a richer user interface. Again, there are many application that feature rich interfaces with CouchDB. 
+* that one can build a richer user interface. Again, there are many application that feature rich interfaces with CouchDB.
 
 Stay tuned!
 

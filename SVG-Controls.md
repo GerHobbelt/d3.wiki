@@ -8,7 +8,7 @@ Constructs a new brush with no default *x*- and *y*-scale, and an empty extent.
 
 <a name="_brush" href="#wiki-_brush">#</a> <b>brush</b>(<i>selection</i>)
 
-Draws or redraws this brush into the specified *selection* of elements. The brush may be drawn into multiple elements simultaneously, but not that these brushes would share the same backing extent; typically, a brush is drawn into only one element at a time.
+Draws or redraws this brush into the specified *selection* of elements. The brush may be drawn into multiple elements simultaneously, but note that these brushes would share the same backing extent; typically, a brush is drawn into only one element at a time.
 
 The *selection* can also be a [transition](Transitions); however, the brush does not yet support automatic transitions, so the redraw will happen instantaneously. In a subsequent release, the brush will smoothly transition to the new extent when redrawn after the [extent](#wiki-brush_extent) is set.
 
@@ -22,7 +22,7 @@ Gets or sets the *y*-scale associated with the brush. If *scale* is specified, s
 
 <a name="brush_extent" href="#wiki-brush_extent">#</a> brush.<b>extent</b>([<i>values</i>])
 
-Gets or sets the current brush extent. If *values* is specified, sets the extent to the specified values and returns the brush; if *values* is not specified, returns the current extent. The definition of the extent depends on the associated scales. If both an *x*- and *y*-scale are available, then the extent is the two-dimensional array [‍[ *x0*, *y0* ], [ *x1*, *y1* ]], where *x0* and *y0* are the lower bounds of the extent, and *x1* and *y1* are the upper bounds of the extent. If only the *x*-scale is available, then the extent is defined as the one-dimensional array [ *x0*, *x1* ]; likewise, if only the *y*-scale is available, then the extent is [ *y0*, *y1* ]. In neither scale is available, then the extent is null.
+Gets or sets the current brush extent. If *values* is specified, sets the extent to the specified values and returns the brush; if *values* is not specified, returns the current extent. The definition of the extent depends on the associated scales. If both an *x*- and *y*-scale are available, then the extent is the two-dimensional array [‍[ *x0*, *y0* ], [ *x1*, *y1* ]], where *x0* and *y0* are the lower bounds of the extent, and *x1* and *y1* are the upper bounds of the extent. If only the *x*-scale is available, then the extent is defined as the one-dimensional array [ *x0*, *x1* ]; likewise, if only the *y*-scale is available, then the extent is [ *y0*, *y1* ]. If neither scale is available, then the extent is null.
 
 When the extent is set to *values*, the resulting extent is preserved exactly. However, as soon as the brush is moved by the user (on mousemove following a mousedown), then the extent must be recomputed by calling [scale.invert](Quantitative-Scales#wiki-linear_invert). Note that the values may be slightly imprecise due to the limited precision of pixels.
 
@@ -44,4 +44,4 @@ Gets or sets the *listener* for the specified event *type*. Brushes support thre
 * brush - on mousemove, if the brush extent has changed
 * brushend - on mouseup
 
-Note that when clicking on the background, a mousedown also triggers a brushmove, since the brush extent is immediately cleared to start a new extent.
+Note that when clicking on the background, a mousedown also triggers a "brush" event, since the brush extent is immediately cleared to start a new extent.

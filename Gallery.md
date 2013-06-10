@@ -161,9 +161,13 @@ src="https://raw.github.com/BertrandDechoux/d3js-sandbox/master/d3js-mower-demo.
 
   <tr height="207" valign="top">
    <td>Worldwide remittance flows<br><a href="http://remittances.herokuapp.com/?en"><img src="https://raw.github.com/ilyabo/remittances/master/design/screenshots/explore-en-square-200px.png" width="200"></a></td>
-
+   <td>Language Network<br><a href="http://www.cotrino.com/2012/11/language-network/"><img src="https://raw.github.com/cotrino/experimentos/master/langnet.png" width="200"></a></td>
+   <td>Wimbledon 2012<br><a href="http://wimbledon.prcweb.co.uk/"><img src="http://prcweb.co.uk/img/ext/w2012-match-tree.jpg" width="202"></a></td>
+   <td>Force directed tag/site explorer<br><a href="http://ramblings.mcpher.com/Home/excelquirks/gassites/d3nodefocus"><img src="http://xliberation.com/googlecharts/1731.png" width="200"></a></td>
   </tr>
-
+  <tr>
+    <td>Bus transit data<br/><a href="http://busrac.es"><img src="https://raw.github.com/bjuhn/UrbanDataChallenge/master/data/busraces.png" width="200"></a></td>
+  </tr>
 
 </table>
 
@@ -191,7 +195,7 @@ src="https://raw.github.com/BertrandDechoux/d3js-sandbox/master/d3js-mower-demo.
   <tr height="146" valign="top">
     <td>Donut Multiples<br><a href="http://bl.ocks.org/3888852"><img src="https://raw.github.com/gist/3888852/thumbnail.png" width="202"></a></td>
     <td>Bar Chart with Negative Values<br><a href="http://bl.ocks.org/2368837"><img src="https://raw.github.com/gist/2368837/thumbnail.png" width="202"></a></td>
-    <td></td>
+    <td>Gauge<br><a href="http://tomerdoron.blogspot.com/2011/12/google-style-gauges-using-d3js.html"><img src="https://raw.github.com/gist/1499279/thumbnail.png" width="202"></a></td>
     <td></td>
   </tr>
 </table>
@@ -227,6 +231,7 @@ src="https://raw.github.com/BertrandDechoux/d3js-sandbox/master/d3js-mower-demo.
 
 ## Examples
 * [Commuting Scales, Lausanne Campus commuters] (http://choros.ch/cs/) - Boris Beaude and Luc Guillemot
+* [Disk Space Visualization] (http://wheresmydiskspace.com/) - Lou Montulli
 * [Visualization of the Flask Source Code] (http://www.andreas-dewes.de/code_is_beautiful) - Andreas Dewes
 * [Violence in Nepal] (http://nepal.icbl.org/data-ncbl-main) - Shirish Pandey
 * [Photography Stats Analysis (bottom of the page)](http://remiescola.fr/about/index2.html) - Remi Escola
@@ -279,7 +284,6 @@ src="https://raw.github.com/BertrandDechoux/d3js-sandbox/master/d3js-mower-demo.
 * [Color: a color matching game](http://color.method.ac/) - Maria Munuera and Mark MacKay
 * [NCAA 2012 March Madness Power Rankings](http://thepowerrank.com/visual/NCAA_Tournament_Predictions) - Angi Chau
 * [iTunes Music Library Artist/Genre Graph](http://cgmartin.com/itunes-library-network-graph/) - Christopher Martin
-* [Data Story] (http://data-story.org) - Decio Battaglia, Kevin Mahoney and Xiaoying Riley
 * [A Race to Entitlement](http://3angular.roberryarts.com/)
 * [Visualising New Zealand's Stolen Vehicle Database Part1](http://markhansen.co.nz/stolen-vehicles-pt1/) and [Part2](http://markhansen.co.nz/stolen-vehicles-pt2/) and [source code](https://github.com/mhansen/stolen-vehicles-pt2)
 * [Visualizing San Francisco Home Price Ranges](http://trends.truliablog.com/vis/pricerange-sf/)
@@ -353,6 +357,11 @@ src="https://raw.github.com/BertrandDechoux/d3js-sandbox/master/d3js-mower-demo.
 * [The State of Do Not Track](https://dnt-dashboard.mozilla.org/) - Mozilla
 * [Personal texting trends demo (using dc.js)](http://joenoodles.com/widgets/attlog/) - Joseph Nudell
 * [Worldwide remittance flows](http://remittances.herokuapp.com/?en) - David Bauer, Ilya Boyandin und René Stalder
+* [Evolution of the Firefox Codebase](http://almossawi.com/firefox) - Ali Almossawi
+* [Language Network](http://www.cotrino.com/2012/11/language-network/) - José Cotrino
+* [Superposed areas for comparing 2 values](https://www.googledrive.com/host/0BwcmXsFAhzhocERSRHc0c0hxaTQ/echr.html) - Etienne Ramstein
+* [Object constancy through many types of buble charts](https://www.googledrive.com/host/0BwcmXsFAhzhoRWh5SjNyV2hLNlE/dashboard.html) - Etienne Ramstein
+* [The Fundamental Theorem of Arithmetic](http://freelanceastrophysicist.com/PrimeTheorem/FToA.html), [source](https://gist.github.com/freelanceastro/5686772) - [Adam Becker](http://freelanceastro.com)
 
 ### Collections
 
@@ -530,6 +539,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Sunburst Layout with Labels](http://bl.ocks.org/910126)
 * [Sunburst: Coffee Flavour Wheel](http://www.jasondavies.com/coffee-wheel/)
 * [Partition Layout (Zoomable Icicle)](http://bl.ocks.org/1005873)
+* [Sunburst: Color schemer with parse.com integration](http://xliberation.com/parse/colortable/parsed3.html)
 
 #### Force Layout
 
@@ -620,10 +630,11 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Choropleth of White House Petition Signers](http://roadtolarissa.com/whitehouse/) - Adam Pearce
 * [Interactive choropleth of life excpectancy](http://bl.ocks.org/d/2366285/) – Karel Minarik
 * [India population](http://bl.ocks.org/4526201) - Liji Jinaraj
-* [Hexbins in Leaflet](http://bl.ocks.org/4955504)
+* [Hexbins in Leaflet](http://bl.ocks.org/5669650)
 * [Interactive svg map using D3 circles and transitions] (http://www.incont.ro/infografice/judet-bogat-judet-sarac-unde-se-castiga-cei-mai-multi-bani-in-romania-si-in-ce-domeniu.html) - Vlad Moldoveanu
 * [ZipDecode](http://www.somebits.com/zipdecode-js/) - Nelson Minar (after Ben Fry)
 * [Interactive choropleth: San Francisco voter turnout and the 1989 earthquake](http://www.polsci.ucsb.edu/faculty/glasgow/research/d3/sfintmap.html) - Garrett Glasgow
+* [Visualizing transit data](http://busrac.es)
 
 #### Misc Charts
 
@@ -670,7 +681,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Elastic collisions](http://bl.ocks.org/1706523)(http://bl.ocks.org/1706849)
 * [Collider - a d3.js game](http://blog.latentflip.com/post/18195267992/d3-collider)
 * [alpha-shapes aka concave hulls](http://bl.ocks.org/1552725)
-* [Conway's Game of life as a scrolling background](http://rhokaustin.org/)
+* [Conway's Game of life as a scrolling background](http://markmarkoh.com/rhok)
 * [Simple Dashboard Example](http://bl.ocks.org/3287802)
 * [Dataflow programming with D3 and Blockly](http://bollwyvl.github.com/blockd3/)
 * [XKCD-style plots](http://dan.iel.fm/xkcd/)
@@ -702,6 +713,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 
 #### Useful snippets
 
+* [Correct zoom for layout](http://gist.github.com/plandem/5683951)
 * [Date Ticks](http://bl.ocks.org/1071269)
 * [Masking with external svg elements](http://bl.ocks.org/1503463)
 * [PJAX](http://bl.ocks.org/1367999)
@@ -763,6 +775,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Web reporting with D3js and R using RStudio Shiny](http://timelyportfolio.blogspot.com/2012/12/d3-shiny-and-r-reporting-performance.html) - klr @timelyportfolio
 * [Dex the Data Explorer](http://dexvis.com) - Patrick Martin
 * [d3.js partition chart serving data from parse.com](http://ramblings.mcpher.com/Home/excelquirks/parse/d3parse) - Bruce McPherson
+* [Force directed node focus generated from Excel](http://ramblings.mcpher.com/Home/excelquirks/gassites/d3nodefocus) - Bruce McPherson
 
 #### Online Editors
 

@@ -185,9 +185,37 @@ Creates a new transition on the same selected elements that starts with this tra
 
 <a name="each" href="Transitions#wiki-each">#</a> transition.<b>each</b>([<i>type</i>, ]<i>listener</i>)
 
-If <i>type</i> is specified, adds a listener for transition events, supporting both "start" and "end" events. The listener will be invoked for each individual element in the transition, even if the transition has a constant delay and duration. The start event can be used to trigger an instantaneous change as each element starts to transition. The end event can be used to initiate multi-stage transitions by selecting the current element, `this`, and deriving a new transition. Any transitions created during the end event will inherit the current transition ID, and thus will not override a newer transition that was previously scheduled.
+If <i>type</i> is specified, adds a listener for transition events, supporting both "start" and "end" events. The listener will be invoked for each individual element in the transition.
 
-If <i>type</i> is not specified, behaves the same as [selection.each](Selections#wiki-each).
+The *start* event is invoked during the first asynchronous callback (tick) of the transition, before any tweens are invoked. For transitions with zero delay, this is typically about 17ms after the transition is scheduled. State events are useful for triggering instantaneous changes to each element, such as changing attributes that cannot be interpolated.
+
+The *end* event is invoked during the last asynchronous callback (tick) after the transition duration and delay expires, after all tweens are invoked with t=1. Note that if the transition is superseded by a later-scheduled transition on a given element, no end event will be dispatched for that element; interrupted transitions do not trigger end events. For example, [transition.remove](#wiki-remove) schedules each element to be removed when the transition ends, but if the transition is interrupted, the element will not be removed. End events can be used as an alternative to [transition.transition](#wiki-transition) to create chained transitions by selecting the current element, `this`, and deriving a new transition.
+
+If <i>type</i> is not specified, behaves similarly to [selection.each](Selections#wiki-each): immediately invokes the specified *function* for each element in the current transition, passing in the current datum `d` and index `i`, with the `this` context of the current DOM element. **Any transitions created during the end event will inherit the current transition parameters**, including ID, time, easing, delay and duration. Thus, new transitions created within a parent transition.each will not the parent transition, similar to subtransitions.
+
+The transition.each method can be used to chain transitions and apply shared timing across a set of transitions. For example:
+
+```js
+var transition = d3.transition()
+    .duration(750)
+    .ease("linear");
+
+transition.each(function() {
+  d3.selectAll(".foo").transition()
+      .style("opacity", 0)
+      .remove();
+});
+
+transition.transition().each(function() {
+  d3.selectAll(".bar").transition()
+      .style("opacity", 0)
+      .remove();
+});
+```
+
+By using `d3.select(this)` within transition.each, you can even inherit staggered delay across a set of selected elements. This technique is used by the [Axis component](SVG-Axes) to support [automatic transitions](http://bl.ocks.org/mbostock/1166403).
+
+See also the [Exit, Update, Enter](http://bl.ocks.org/mbostock/5779690) example.
 
 <a name="call" href="Transitions#wiki-call">#</a> transition.<b>call</b>(<i>function</i>[, <i>arguments…</i>])
 
@@ -214,6 +242,18 @@ d3.selectAll("div").transition().call(foo);
 ```
 
 In many cases, it is possible to call the same function *foo* on both transitions and selections, due to identical methods on both selections and transitions! The `this` context of the called function is also the current transition. This is slightly redundant with the first argument, which we might fix in the future.
+
+<a name="empty" href="Transitions#wiki-empty">#</a> transition.<b>empty</b>()
+
+Returns true if the current transition is empty; a transition is empty if it contains no non-null elements.
+
+<a name="node" href="Transitions#wiki-node">#</a> transition.<b>node</b>()
+
+Returns the first non-null element in the current transition. If the transition is empty, returns null.
+
+<a name="size" href="Transitions#wiki-size">#</a> transition.<b>size</b>()
+
+Returns the total number of elements in the current transition.
 
 ## Easing
 
@@ -249,23 +289,21 @@ Given a parametric time *t* in the range [0,1], returns the eased time. The retu
 
 D3 internally maintains an efficient timer queue so that thousands of timers can be processed concurrently with minimal overhead; in addition, this timer queue guarantees consistent timing of animations when concurrent or staged transitions are scheduled. If your browser supports it, the timer queue will use [[requestAnimationFrame|http://paulirish.com/2011/requestanimationframe-for-smart-animating/]] for fluid and efficient animation. The timer queue is also smart about using setTimeout when there is a long delay before the next scheduled event.
 
-<a name="d3_timer" href="Transitions#wiki-d3_timer">#</a> d3.<b>timer</b>(<i>function</i>, [<i>delay</i>, [<i>mark</i>]])
+<a name="d3_timer" href="Transitions#wiki-d3_timer">#</a> d3.<b>timer</b>(<i>function</i>, [<i>delay</i>, [<i>time</i>]])
 
 Start a custom animation timer, invoking the specified *function* repeatedly until it returns true. There is no way to cancel the timer after it starts, so make sure your timer function returns true when done!
 
-The optional numeric *delay* [unit: integer, millisecond] may be specified when the given *function* should only start to be invoked after *delay* milliseconds have expired after the specified *mark* timestamp [unit: integer, milliseconds since epoch]. When *mark* is omitted, [Date.now()](https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Date/now) is assumed instead. Otherwise, you may use [Date.getTime](https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Date/getTime) to convert your Date object to a suitable *mark* timestamp.
+An optional numeric *delay* in milliseconds may be specified when the given *function* should only be invoked after a delay. The delay is relative to the specified *time* in milliseconds since UNIX epoch; if *time* is not specified, it defaults to [Date.now](https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Date/now).
 
-You may use *delay* and *mark* to specify relative and absolute moments in time when the *function* should start being invoked, e.g. a calendar-based event might be coded as
-```
-var appointment = new Date(2012, 09, 29, 14, 0, 0); // @ 29/sep/2012, 1400 hours
-...
-// flash appointment on screen when it's due in 4 hours or less: note that negative (delay) is okay!
-d3.timer(flash_appointments_due, -4 * 3600 * 1000, appointment);
+You may use *delay* and *time* to specify relative and absolute moments in time when the *function* should start being invoked. For example, a calendar notification might be coded as:
+
+```js
+d3.timer(notify, -4 * 1000 * 60 * 60, +new Date(2012, 09, 29)); // four hours before midnight Oct. 29
 ```
 
 <a name="d3_timer_flush" href="Transitions#wiki-d3_timer_flush">#</a> d3.timer.<b>flush</b>()
 
-Immediately execute any zero-delay timers. Normally, zero-delay transitions are executed after an instantaneous delay (<10ms). This can cause a brief flicker if the browser renders the page twice: once at the end of the first event loop, then again immediately on the first timer callback. By flushing the timer queue at the end of the first event loop, you can run any zero-delay transitions immediately and avoid the flicker.
+Immediately execute (invoke once) any active timers. Normally, zero-delay transitions are executed after an instantaneous delay (<10ms). This can cause a brief flicker if the browser renders the page twice: once at the end of the first event loop, then again immediately on the first timer callback. By flushing the timer queue at the end of the first event loop, you can run any zero-delay transitions immediately and avoid the flicker.
 
 ## Interpolation
 
@@ -273,7 +311,17 @@ D3 has many built-in interpolators to simplify the transitioning of arbitrary va
 
 <a name="d3_interpolate" href="Transitions#wiki-d3_interpolate">#</a> d3.<b>interpolate</b>(<i>a</i>, <i>b</i>)
 
-Returns the default interpolator between the two values *a* and *b*. The type of interpolator is based on the type of the end value *b*. If *b* is a number, *a* is coerced to a number and [interpolateNumber](Transitions#wiki-d3_interpolateNumber) is used. If *b* is a string, a check is performed to see if *b* represents a color of the form `/^(#|rgb\(|hsl\()/`, or one of the [[CSS named colors|http://www.w3.org/TR/SVG/types.html#ColorKeywords]]; if *b* is a color, *a* is coerced to an RGB color and [interpolateRgb](Transitions#wiki-d3_interpolateRgb) is used. Otherwise, [interpolateString](Transitions#wiki-d3_interpolateString) is used, which interpolates numbers embedded within strings. The behavior of this default interpolator may be extended to support additional types by pushing custom interpolators onto the [d3.interpolators](Transitions#wiki-d3_interpolators) array.
+Returns the default interpolator between the two values *a* and *b*. The type of interpolator is based on the type of the end value *b*, using the following algorithm:
+
+1. If *b* is a color, interpolateRgb is used.
+2. If *b* is a string, interpolateString is used.
+3. If *b* is an array, interpolateArray is used.
+4. If *b* is an object, interpolateObject is used.
+5. Otherwise, interpolateNumber is used.
+
+Based on the chosen interpolator, *a* is coerced to a suitable corresponding type. The color check applies to both instances of [d3.rgb](Colors#wiki-d3_rgb) and other color spaces as well as color strings of the form `/^(#|rgb\(|hsl\()/` or a [[CSS named colors|http://www.w3.org/TR/SVG/types.html#ColorKeywords]].
+
+The behavior of this default interpolator may be extended to support additional types by pushing custom interpolators onto the [d3.interpolators](Transitions#wiki-d3_interpolators) array.
 
 <a name="_interpolate" href="Transitions#wiki-_interpolate">#</a> <b>interpolate</b>(<i>t</i>)
 
@@ -307,19 +355,19 @@ For each number embedded in *b*, the interpolator will attempt to find a corresp
 
 <a name="d3_interpolateRgb" href="Transitions#wiki-d3_interpolateRgb">#</a> d3.<b>interpolateRgb</b>(<i>a</i>, <i>b</i>)
 
-Returns an RGB color space interpolator between the two colors *a* and *b*. The colors *a* and *b* need not be in RGB, but they will be converted to RGB using [[d3.rgb|Colors#wiki-d3_rgb]]. The red, green and blue channels are interpolated linearly in a manner equivalent to [interpolateRound](Transitions#wiki-d3_interpolateRound), as fractional channel values are not allowed. The return value of the interpolator is always a string representing the RGB color, such as "rgb(255,0,0)" for red.
+Returns an RGB color space interpolator between the two colors *a* and *b*. The colors *a* and *b* need not be in RGB, but they will be converted to RGB using [d3.rgb](Colors#wiki-d3_rgb). The red, green and blue channels are interpolated linearly in a manner equivalent to [interpolateRound](Transitions#wiki-d3_interpolateRound), as fractional channel values are not allowed. The return value of the interpolator is a hexadecimal RGB string.
 
 <a name="d3_interpolateHsl" href="Transitions#wiki-d3_interpolateHsl">#</a> d3.<b>interpolateHsl</b>(<i>a</i>, <i>b</i>)
 
-Returns an HSL color space interpolator between the two colors *a* and *b*. The colors *a* and *b* need not be in HSL, but they will be converted to HSL using [[d3.hsl|Colors#wiki-d3_hsl]]. The hue, saturation and lightness are interpolated linearly in a manner equivalent to [interpolateNumber](Transitions#wiki-d3_interpolateNumber). (The shortest path between the start and end hue is used.) The return value of the interpolator is always a string representing the RGB color, such as "#ff0000" for red; an RGB color string is returned for browser compatibility, as not all browsers support HSL colors in CSS.
+Returns an HSL color space interpolator between the two colors *a* and *b*. The colors *a* and *b* need not be in HSL, but they will be converted to HSL using [[d3.hsl|Colors#wiki-d3_hsl]]. The hue, saturation and lightness are interpolated linearly in a manner equivalent to [interpolateNumber](Transitions#wiki-d3_interpolateNumber). (The shortest path between the start and end hue is used.) The return value of the interpolator is a hexadecimal RGB string.
 
 <a name="d3_interpolateLab" href="#wiki-d3_interpolateLab">#</a> d3.<b>interpolateLab</b>(<i>a</i>, <i>b</i>)
 
-Returns a L\*a\*b\* color space interpolator between the two colors *a* and *b*. The colors *a* and *b* will be converted to L\*a\*\b* if necessary using [[d3.lab|Colors#wiki-d3_lab]]. The color channels are then interpolated linearly in a manner equivalent to [interpolateNumber](Transitions#wiki-d3_interpolateNumber). The return value of the interpolator is always a string representing the RGB color, such as "#ff0000" for red.
+Returns a L\*a\*b\* color space interpolator between the two colors *a* and *b*. The colors *a* and *b* will be converted to L\*a\*\b* if necessary using [[d3.lab|Colors#wiki-d3_lab]]. The color channels are then interpolated linearly in a manner equivalent to [interpolateNumber](Transitions#wiki-d3_interpolateNumber). The return value of the interpolator is a hexadecimal RGB string.
 
 <a name="d3_interpolateHcl" href="#wiki-d3_interpolateHcl">#</a> d3.<b>interpolateHcl</b>(<i>a</i>, <i>b</i>)
 
-Returns an HCL color space interpolator between the two colors *a* and *b*. The colors *a* and *b* will be converted to HCL if necessary using [[d3.hcl|Colors#wiki-d3_hcl]]. The color channels are then interpolated linearly in a manner equivalent to [interpolateNumber](Transitions#wiki-d3_interpolateNumber). (The shortest path between the start and end hue is used.) The return value of the interpolator is always a string representing the RGB color, such as "#ff0000" for red.
+Returns an HCL color space interpolator between the two colors *a* and *b*. The colors *a* and *b* will be converted to HCL if necessary using [[d3.hcl|Colors#wiki-d3_hcl]]. The color channels are then interpolated linearly in a manner equivalent to [interpolateNumber](Transitions#wiki-d3_interpolateNumber). (The shortest path between the start and end hue is used.) The return value of the interpolator is a hexadecimal RGB string.
 
 <a name="d3_interpolateArray" href="Transitions#wiki-d3_interpolateArray">#</a> d3.<b>interpolateArray</b>(<i>a</i>, <i>b</i>)
 
@@ -339,19 +387,13 @@ Note: no defensive copy of the template object is created; modifications of the 
 
 Returns an interpolator between the two 2D affine [transforms](Math#wiki-transform) represented by *a* and *b*. Each transform is decomposed to a standard representation of translate, rotate, *x*-skew and scale; these component transformations are then interpolated. This behavior is standardized by CSS: see [matrix decomposition for animation](http://www.w3.org/TR/css3-2d-transforms/#matrix-decomposition).
 
-<a href="Geo-Paths#wiki-d3_geo_interpolate">#</a> d3.geo.<b>interpolate</b>(<i>a</i>, <i>b</i>)
+<a href="Geo-Paths#wiki-interpolate">#</a> d3.geo.<b>interpolate</b>(<i>a</i>, <i>b</i>)
 
-See [d3.geo.interpolate](Geo-Paths#wiki-d3_geo_interpolate).
+See [d3.geo.interpolate](Geo-Paths#wiki-interpolate).
 
 <a name="d3_interpolators" href="Transitions#wiki-d3_interpolators">#</a> d3.<b>interpolators</b>
 
-The array of built-in interpolator factories, as used by [d3.interpolate](Transitions#wiki-d3_interpolate). Additional interpolator factories may be pushed onto the end of this array. Each factory may return an interpolator, if it supports interpolating the two specified input values; otherwise, the factory should return a falsey value and other interpolators will be tried. The initial value of this array, in the order of evaluation, is:
-
-* interpolateNumber - if the type is number.
-* interpolateRgb - if the type is a color.
-* interpolateString - if the type is a string.
-* interpolateArray - if the type is an array.
-* interpolateObject - as a last resort.
+The array of built-in interpolator factories, as used by [d3.interpolate](Transitions#wiki-d3_interpolate). Additional interpolator factories may be pushed onto the end of this array. Each factory may return an interpolator, if it supports interpolating the two specified input values; otherwise, the factory should return a falsey value and other interpolators will be tried.
 
 For example, to register a custom interpolator that formats dollars and cents, you might say:
 

@@ -37,6 +37,9 @@ Please feel free to add links to your work!
 * [learning D3.js(1)(Chinese)](http://www.civn.cn/p/12311.html) - jtyjty99999
 * [First glance on D3.js (codecademy course)](http://www.codecademy.com/courses/web-beginner-en-kcP9b) - Jiecheng
 * [Creating Interactive Charts with D3.js](http://blog.ilukwe.com/post/52094586400/creating-interactive-charts-with-d3-js) - Anthony Ilukwe
+* [A simple walkthrough of D3's enter-update-exit Data Pattern with Google Maps](http://informatics.unep-wcmc.org/blog/blog/2013/06/18/a-simple-walkthrough-of-d3-s-enter-update-exit-data-pattern-with-google-maps/) - Decio Battaglia
+* [Understanding Selections](http://prcweb.co.uk/lab/selection/) - Peter Cook
+* [Visualize with d3js](http://hsilomedus.me/wp-content/uploads/javadayd3/index.html) - Pance Cavkovski
 
 ### Specific Techniques
 
@@ -49,7 +52,8 @@ Please feel free to add links to your work!
 * [Converting dynamic SVG to PNG with node.js, d3 and Imagemagick](http://eng.wealthfront.com/2011/12/converting-dynamic-svg-to-png-with.html) - Wealthfront
 * [Creating Animated Bubble Charts in D3](http://vallandingham.me/bubble_charts_in_d3.html) - Jim Vallandingham
 * [Multiple area charts with d3.js](http://tympanus.net/codrops/2012/08/29/multiple-area-charts-with-d3-js/)
-* [Creating a Polar Area Diagram](http://kreese.net/blog/2012/08/26/d3-js-creating-a-polar-area-diagram-radial-bar-chart/)
+* [Creating a Polar Area Diagram](http://kreese.net/blog/2012/08/26/d3-js-creating-a-polar-area-diagram-radial-bar-chart/) - Kristopher Reese
+* [Smooth Transitioning of Polar Area Diagrams](http://kreese.net/blog/2013/06/26/d3-js-smooth-transitioning-of-polar-area-diagram/) - Kristopher Reese
 * [Building a lightweight, flexible d3.js dashboard (3-part series)](http://ufert.se/user-acquisition/mobile-game-monetization/building-a-lightweight-flexible-d3-js-dashboard-part-1-of-2/) - Eric Seufert
 
 ### Database Integration
@@ -67,8 +71,11 @@ Please feel free to add links to your work!
 * [Jim Vallandingham](http://vallandingham.me/)
 * [Bharat Bhole](http://knowledgestockpile.blogspot.com/search/label/D3)
 
+Also checkout [D3.js on Hacker Notes](http://www.thehackernotes.com/mbostock/d3)
+
 ## Talks and Videos
 
+* [For Example](https://vimeo.com/channels/544709/69448223) [(Write-up)](http://bost.ocks.org/mike/example/) <br>Eyeo Festival, June 2013.
 * [Visualizing Data with Web Standards](http://cdn-smooth.ms-studiosmedia.com/events/W3C/Day2/Web_Standards.mp4) [(Slides)](http://mbostock.github.com/d3/talk/20111116/) <br>W3Conf, November 2011.
 * [SVG Open Keynote (Slides)](http://mbostock.github.com/d3/talk/20111018/) <br>Microsoft Research, October 2011.
 * [Use the Force!](http://vimeo.com/29458354) [(Slides)](http://mbostock.github.com/d3/talk/20110921/) <br>Trulia, September 2011.

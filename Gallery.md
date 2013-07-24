@@ -167,8 +167,27 @@ src="https://raw.github.com/BertrandDechoux/d3js-sandbox/master/d3js-mower-demo.
   </tr>
   <tr>
     <td>Bus transit data<br/><a href="http://busrac.es"><img src="https://raw.github.com/bjuhn/UrbanDataChallenge/master/data/busraces.png" width="200"></a></td>
-  </tr>
 
+    <td>Airline data from Fusion Tables<br/><a href="http://xliberation.com/googlecharts/d3flights.html"><img src="http://xliberation.com/googlecharts/1746.png" width="200"></a></td>
+    <td>Geographical hexbins<br/><a href="http://ssz.fr/places?fr#ac$"><img src="https://ssz.fr/brdl/ac.png" width="200"></a></td>
+
+    <td>xkcd-style Comic Narrative Charts<br/>
+      <a href="http://csclub.uwaterloo.ca/~n2iskand/?page_id=13"><img src="http://csclub.uwaterloo.ca/~n2iskand/wp-content/uploads/2013/06/Screen-Shot-2013-06-08-at-12.04.47-PM-300x200.png" width="250"></a>
+    </td>
+  </tr>
+  <tr>
+    <td>GitHub Visualizer<br/><a href="http://artzub.com/ghv/#repo=d3&climit=100&user=mbostock&run"><img src="https://raw.github.com/artzub/GitHubCodeSwarm/master/ss_d3.png" width="200"></a></td>
+    <td>WorldBank Contract Awards<br/><a href="http://artzub.com/d3/wbca/"><img src="http://img442.imageshack.us/img442/4673/g1k.png" width="200"></a></td>
+    <td>Site or blog concept browser<br/><a href="http://xliberation.com/googlecharts/d3concept.html"><img src="http://xliberation.com/googlecharts/1774.png" width="200"></a></td>
+    <td>Global power structure<br/><a href="http://WhoDoTheyServe.com"><img src="http://dizzib.github.io/wdts/asset/d3-thumb-200x200.png" width="200"></a></td>
+  </tr>
+  <tr>
+    <td>Choropleth on canvas<br><a href="http://ssz.fr/parite"><img src="https://ssz.fr/brdl/parite.png" width="202"></a></td>
+    <td>Google calendar like visualization<br><a href="http://bl.ocks.org/6007521"><img src="https://raw.github.com/gist/6007521/thumbnail.png" width="202"></a></td>
+    <td>Real-time Interactive Cloud<br><a href="https://live.zoomdata.com/zoomdata/visualization?streamSourceId=51dc2cc3e4b048929db35251&visId=51dc81bbe4b01ebca5d6b198&__target=embedded&user=user"><img src="https://dl.dropboxusercontent.com/u/56332995/sss.png" width="202" height="180"></a></td>
+    <td>Interactive Sales Data Pie Chart<br><ahref="https://live.zoomdata.com/zoomdata/visualization?streamSourceId=51db7ad4e4b04caf9ab346db&visId=51db7ad4e4b04caf9ab346d6&user=user&__target=embedded"><img src="https://www.dropbox.com/s/a38r3s2bewn9xn6/sales%20interactive%20pie%20d3js.png" width="202" height="180"></a></td>
+
+  </tr>
 </table>
 
 ## Basic Charts
@@ -223,16 +242,17 @@ src="https://raw.github.com/BertrandDechoux/d3js-sandbox/master/d3js-mower-demo.
   </tr>
   <tr height="146" valign="top">
     <td>Spline Interpolation<br><a href="http://bl.ocks.org/4342190"><img src="https://raw.github.com/gist/4342190/thumbnail.png" width="202"></a></td>
-    <td></td>
+    <td>Dispatching Events<br><a href="http://bl.ocks.org/5872848"><img src="https://raw.github.com/gist/5872848/thumbnail.png" width="202"></a></td>
     <td></td>
     <td></td>
   </tr>
 </table>
 
 ## Examples
+* [Distribution of Grant Awards in Fiscal Year 2013](http://www.visualizing.org/sprint/launch/50407), ([github](https://github.com/artzub/wbgds/tree/v23)), [global-development-sprint version 23](http://www.visualizing.org/sprint/global-development-sprint) - [Artem Zubkov] (https://github.com/artzub)
 * [Commuting Scales, Lausanne Campus commuters] (http://choros.ch/cs/) - Boris Beaude and Luc Guillemot
 * [Disk Space Visualization] (http://wheresmydiskspace.com/) - Lou Montulli
-* [Visualization of the Flask Source Code] (http://www.andreas-dewes.de/code_is_beautiful) - Andreas Dewes
+* [Visualization of the Flask Source Code] (http://www.andreas-dewes.de/code_is_beautiful) - Andreas Dewes ([bl.ocks.org] (http://bl.ocks.org/adewes/4710330))
 * [Violence in Nepal] (http://nepal.icbl.org/data-ncbl-main) - Shirish Pandey
 * [Photography Stats Analysis (bottom of the page)](http://remiescola.fr/about/index2.html) - Remi Escola
 * [StockTwits Social Heatmap](http://stocktwits.com/signals/heatmap) - StockTwits
@@ -244,7 +264,6 @@ src="https://raw.github.com/BertrandDechoux/d3js-sandbox/master/d3js-mower-demo.
 * [Election 2012 Social Dashboard (interactive Twitter visualization)] (http://events.current.com/social_dashboard) - Current TV
 * [Visualizing document similarity over time](http://www.davidmasad.com/sandbox/FirmClusters.html)
 * [Drought during Month](http://bost.ocks.org/mike/drought/)
-* [Mortgage Calculator](http://mortgagebloom.com) - MortgageBloom
 * [Interactive Publication History](http://www.cs.umd.edu/~bederson/papers/index.html) - Ben Bederson
 * [Visualizing Networks with Hive Plots](http://bost.ocks.org/mike/hive/)
 * [The Wealth & Health of Nations](http://bost.ocks.org/mike/nations/)
@@ -289,7 +308,7 @@ src="https://raw.github.com/BertrandDechoux/d3js-sandbox/master/d3js-mower-demo.
 * [Visualizing San Francisco Home Price Ranges](http://trends.truliablog.com/vis/pricerange-sf/)
 * [Daily data return rates for seismic networks in the EarthScope USArray](http://anf.ucsd.edu/tools/data_return_rates/) - [Rob Newman, Array Network Facility, UCSD](https://github.com/robnewman)
 * [What Size Am I? Finding dresses that fit](http://sizes.darkgreener.com/) - Anna Powell-Smith
-* [Baseball 2012 Predictions based on past 6 years](http://sizethreestudios.com/Projects/_moneyball) - Danny Hadley
+* [Baseball 2012 Predictions based on past 6 years](http://www.goinvo.com/baseball) - Danny Hadley
 * [Last Chart! - See the Music](http://www.lastchart.com)
 * [Multiple visualization from the Société Typographique de Neuchâtel](http://chop.leeds.ac.uk/stn/interface/gallery.php) - Vincent Hiribarren
 * [Prime numbers pattern](http://www.jasondavies.com/primos/)
@@ -362,6 +381,9 @@ src="https://raw.github.com/BertrandDechoux/d3js-sandbox/master/d3js-mower-demo.
 * [Superposed areas for comparing 2 values](https://www.googledrive.com/host/0BwcmXsFAhzhocERSRHc0c0hxaTQ/echr.html) - Etienne Ramstein
 * [Object constancy through many types of buble charts](https://www.googledrive.com/host/0BwcmXsFAhzhoRWh5SjNyV2hLNlE/dashboard.html) - Etienne Ramstein
 * [The Fundamental Theorem of Arithmetic](http://freelanceastrophysicist.com/PrimeTheorem/FToA.html), [source](https://gist.github.com/freelanceastro/5686772) - [Adam Becker](http://freelanceastro.com)
+* [Global Oil Production & Consumption since 1965](http://labs.wnstnsmth.net/worldoil) - [Timo Grossenbacher](http://wnstnsmth.net)
+* [Electrical field lines and Equipotential surfaces simulation](http://hsilomedus.me/wp-content/uploads/d3electricField/electricField.html) - Pance Cavkovski
+* [Artefacts of the Collective Unconscious](http://artefactsofthecollectiveunconscious.net) - [Noah Pedrini](http://looklisten.net) and [David Patman](http://www.createassociate.com.au/)
 
 ### Collections
 
@@ -462,6 +484,7 @@ http://vallandingham.me/vis/
 
 #### Institute for Health Metrics and Evaluation
 http://www.healthmetricsandevaluation.org/tools/data-visualizations
+* [US Health Map] (http://www.healthmetricsandevaluation.org/tools/data-visualization/us-health-map)
 * [GBD Compare](http://viz.healthmetricsandevaluation.org/gbd-compare/)
 * [Mortality Visualization](http://viz.healthmetricsandevaluation.org/mortality/)
 * [COD Visualization](http://viz.healthmetricsandevaluation.org/cod/)
@@ -471,7 +494,6 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [GBD Cause Patterns](http://www.healthmetricsandevaluation.org/gbd/visualizations/gbd-cause-patterns)
 * [GBD 2010 healthy years lost vs life expectancy](http://www.healthmetricsandevaluation.org/gbd/visualizations/gbd-2010-healthy-years-lost-vs-life-expectancy)
 * [Life expectancy by county and sex (US) with country comparison](http://www.healthmetricsandevaluation.org/tools/data-visualization/life-expectancy-county-and-sex-us-country-comparison-global-1989-1999-2009)
-* [Life expectancy by county and sex (US)](http://www.healthmetricsandevaluation.org/tools/data-visualization/life-expectancy-county-and-sex-us-1989-2009)
 * [Development assistance for health by health focus area](http://www.healthmetricsandevaluation.org/tools/data-visualization/development-assistance-health-health-focus-area-global-1990-2009-interactiv)
 * [Development assistance for health by channel of assistance](http://www.healthmetricsandevaluation.org/tools/data-visualization/development-assistance-health-channel-assistance-global-1990-2011-interacti)
 
@@ -562,6 +584,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Web performance](http://www.inmovi.net/howto/knowbase/internet/visualizing-web-performance/)
 * [2011 International Phone Traffic](http://fcc.github.io/calltraffic/traffic2011.html)
 * [Gravity by Disqus](http://disqus.com/gravity)
+* [Navigate site by tags focus](http://xliberation.com/googlecharts/d3nodefocustagsite.html)
 
 #### Tree
 
@@ -635,6 +658,10 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [ZipDecode](http://www.somebits.com/zipdecode-js/) - Nelson Minar (after Ben Fry)
 * [Interactive choropleth: San Francisco voter turnout and the 1989 earthquake](http://www.polsci.ucsb.edu/faculty/glasgow/research/d3/sfintmap.html) - Garrett Glasgow
 * [Visualizing transit data](http://busrac.es)
+* [Asia's Deadliest Conflicts (interactive map with timeline)](http://conflictstudy.asiafoundation.org/)
+* [All 2012 US flights from Google Fusion](http://xliberation.com/googlecharts/d3flights.html)
+* [San Francisco Contours](http://bl.ocks.org/karmadude/5820393) - Liji Jinaraj
+* [Global Oil Production & Consumption since 1965](http://labs.wnstnsmth.net/worldoil) - [Timo Grossenbacher](http://wnstnsmth.net)
 
 #### Misc Charts
 
@@ -691,6 +718,8 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Metro Maps of the News](http://metro.ezyang.com/)
 * [Life expectancy: small multiples](http://bl.ocks.org/d/2361485/)
 * [Semi-manual force layout of cablegate reference graphs](http://bl.ocks.org/4589092)
+* [Digital Clock By Virtual Force](http://jklabz.com/d3/digital_clock/digital_clock.html)
+
 
 #### Charts using the [reusable API](http://bost.ocks.org/mike/chart/)
 
@@ -776,6 +805,8 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Dex the Data Explorer](http://dexvis.com) - Patrick Martin
 * [d3.js partition chart serving data from parse.com](http://ramblings.mcpher.com/Home/excelquirks/parse/d3parse) - Bruce McPherson
 * [Force directed node focus generated from Excel](http://ramblings.mcpher.com/Home/excelquirks/gassites/d3nodefocus) - Bruce McPherson
+* [US Airline performance bigdata direct from Google Fusion](http://ramblings.mcpher.com/Home/excelquirks/d3/flights) - Bruce McPherson
+* [Force directed site concept browser](http://ramblings.mcpher.com/Home/excelquirks/gassites/d3-concept-browser) - Bruce McPherson
 
 #### Online Editors
 
@@ -802,6 +833,10 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Reports for Simple](http://www.simple.com/blog/Simple/announcing-reports)
 * [Nodal is a fun way to view your GitHub network graph](http://nodal.me/login) - Jesse Vogt, Matt Stockton, and Kris Gösser
 * [InfoCaptor Dashboards with D3 and canvas](http://www.infocaptor.com)
+* [Mohiomap: A Visual Memory for Evernote](https://www.moh.io/)
+
+#### Store Apps
+* [Presentation Next: A Windows 8 HTML5/SVG Presentation Builder](http://apps.microsoft.com/windows/en-us/app/presentation-next/57c55802-1bdd-48c9-bf8b-e9e3c24cf051)
 
 #### Libraries
 
@@ -811,6 +846,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [xCharts: a D3-based library for building custom charts and graphs](http://tenxer.github.com/xcharts/)
 * [VisualSedimentation.js: visualizing streaming data, inspired by the process of physical sedimentation](http://www.visualsedimentation.org/)
 * [Insights: Interactive Force Graph Component](https://github.com/ignacioola/insights)
+* [Lepracursor](http://sepans.com/sp/postes/lepracursor/), a d3.js based library which adds a virtual pointer to the page that grows in number with every click 
 
 ### Wish List
 

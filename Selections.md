@@ -86,21 +86,21 @@ If *value* is not specified, returns the inner HTML content for the first non-nu
 
 <a name="append" href="Selections#wiki-append">#</a> selection.<b>append</b>(<i>name</i>)
 
-Appends a new element with the specified *name* as the last child of each element in the current selection. Returns a new selection containing the appended elements. Each new element inherits the data of the current elements, if any, in the same manner as [select](Selections#wiki-select) for subselections. The name must be specified as a constant, though in the future we might allow appending of existing elements or a function to generate the name dynamically.
+Appends a new element with the specified *name* as the last child of each element in the current selection, returning a new selection containing the appended elements. Each new element inherits the data of the current elements, if any, in the same manner as [select](Selections#wiki-select) for subselections.
 
-The element's tag *name* may have a namespace prefix, such as "svg:text" to create a "text" element in the SVG namespace. By default, D3 supports svg, xhtml, xlink, xml and xmlns namespaces. Additional namespaces can be registered by adding to [d3.ns.prefix](Namespaces#wiki-prefix).
+The *name* may be specified either as a constant string or as a function that returns the DOM element to append. When the *name* is specified as a string, it may have a namespace prefix of the form "namespace:tag". For example, "svg:text" will create a "text" element in the SVG namespace. By default, D3 supports svg, xhtml, xlink, xml and xmlns namespaces. Additional namespaces can be registered by adding to [d3.ns.prefix](Namespaces#wiki-prefix). If no namespace is specified, then the namespace will be inherited from the enclosing element; or, if the name is one of the known prefixes, the corresponding namespace will be used (for example, "svg" implies "svg:svg").
 
-<a name="insert" href="Selections#wiki-insert">#</a> selection.<b>insert</b>(<i>name</i>, <i>before</i>)
+<a name="insert" href="Selections#wiki-insert">#</a> selection.<b>insert</b>(<i>name</i>[, <i>before</i>])
 
-Inserts a new element with the specified *name* before the element matching the specified *before* selector, for each element in the current selection. Returns a new selection containing the inserted elements. If the before selector does not match any elements, then the new element will be the last child as with [append](Selections#wiki-append). Each new element inherits the data of the current elements (if any), in the same manner as [select](Selections#wiki-select) for subselections. The name and before selector must be specified as constants, though in the future we might allow inserting of existing elements or a function to generate the name or selector dynamically.
+Inserts a new element with the specified *name* before the element matching the specified *before* selector, for each element in the current selection, returning a new selection containing the inserted elements. If the before selector does not match any elements, then the new element will be the last child as with [append](Selections#wiki-append). Each new element inherits the data of the current elements (if any), in the same manner as [select](Selections#wiki-select) for subselections.
 
-For instance, `insert("div", ":first-child")` will prepend child div nodes to the current selection.
+The *name* may be specified either as a constant string or as a function that returns the DOM element to append. When the *name* is specified as a string, it may have a namespace prefix of the form "namespace:tag". For example, "svg:text" will create a "text" element in the SVG namespace. By default, D3 supports svg, xhtml, xlink, xml and xmlns namespaces. Additional namespaces can be registered by adding to [d3.ns.prefix](Namespaces#wiki-prefix). If no namespace is specified, then the namespace will be inherited from the enclosing element; or, if the name is one of the known prefixes, the corresponding namespace will be used (for example, "svg" implies "svg:svg").
 
-The element's tag *name* may have a namespace prefix, such as "svg:text" to create a "text" element in the SVG namespace. By default, D3 supports svg, xhtml, xlink, xml and xmlns namespaces. Additional namespaces can be registered by adding to [d3.ns.prefix](Namespaces#wiki-prefix).
+Likewise, the *before* selector may be specified as a selector string or a function which returns a DOM element. For instance, `insert("div", ":first-child")` will prepend child div nodes to the current selection. For [enter selections](Selections#wiki-enter), the *before* selector may be omitted, in which case entering elements will be inserted immediately before the next following sibling in the update selection, if any. This allows you to insert elements into the DOM in an order consistent with bound data. Note, however, the slower [selection.order](Selections#wiki-order) may still be required if updating elements change order.
 
 <a name="remove" href="Selections#wiki-remove">#</a> selection.<b>remove</b>()
 
-Removes the elements in the current selection from the current document. Generally speaking, you should stop using selections once you've removed them, because there's not currently a way to add them back to the document. (See the append and insert operators above for details.)
+Removes the elements in the current selection from the current document. Returns the current selection (the same elements that were removed) which are now “off-screen”, detached from the DOM. Note that there is not currently a dedicated API to add removed elements back to the document; however, you can pass a function to selection.append or selection.insert to re-add elements.
 
 ### Data
 
@@ -146,7 +146,7 @@ Note: the `data` method cannot be used to clear previously-bound data; use [sele
 
 <a name="enter" href="Selections#wiki-enter">#</a> selection.<b>enter()</b>
 
-Returns the entering selection: placeholder nodes for each data element for which no corresponding existing DOM element was found in the current selection. This method is only defined on a selection returned by the [data](Selections#wiki-data) operator. In addition, the entering selection only defines [append](Selections#wiki-append), [insert](Selections#wiki-insert) and [select](Selections#wiki-select) operators; you must use these operators to instantiate the entering nodes before modifying any content. (Enter selections also support [empty](Selections#wiki-empty) to check if they are empty.) Note that the *enter* operator merely returns a reference to the entering selection, and it is up to you to add the new nodes.
+Returns the entering selection: placeholder nodes for each data element for which no corresponding existing DOM element was found in the current selection. This method is only defined on a selection returned by the [data](Selections#wiki-data) operator. In addition, the entering selection only defines [append](Selections#wiki-append), [insert](Selections#wiki-insert), [select](Selections#wiki-select) and [call](Selections#wiki-call) operators; you must use these operators to instantiate the entering nodes before modifying any content. (Enter selections also support [empty](Selections#wiki-empty) to check if they are empty.) Note that the *enter* operator merely returns a reference to the entering selection, and it is up to you to add the new nodes.
 
 As a simple example, consider the case where the existing selection is empty, and we wish to create new nodes to match our data:
 
@@ -229,7 +229,7 @@ If you want the document traversal order to match the selection data order, you 
 
 <a name="filter" href="Selections#wiki-filter">#</a> selection.<b>filter</b>(<i>selector</i>)
 
-Filters the selection, returning a new selection that contains only the elements for which the specified *selector* is true. The *selector* may be specified either as a function or as a selector string, such as ".foo". As with other operators, the function is passed the current datum `d` and index `i`, with the `this` context as the current DOM element. Like the built-in array [[filter|https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Array/Filter]] method, the returned selection *does not* preserve the index of the original selection; it returns a copy with elements removed. If you want to preserve the index, use [select](Selections#wiki-select) instead. For example, to select every other element:
+Filters the selection, returning a new selection that contains only the elements for which the specified *selector* is true. The *selector* may be specified either as a function or as a selector string, such as ".foo". As with other operators, the function is passed the current datum `d` and index `i`, with the `this` context as the current DOM element. Like the built-in array [[filter|https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Array/Filter]] method, the returned selection *does not* preserve the index of the original selection; it returns a copy with elements removed. If you want to preserve the index, use [select](Selections#wiki-select) instead. For example, to select every odd element (relative to the zero-based index):
 
 ```javascript
 var odds = selection.select(function(d, i) { return i & 1 ? this : null; });
@@ -241,10 +241,10 @@ Equivalently, using a filter function:
 var odds = selection.filter(function(d, i) { return i & 1; });
 ```
 
-Or a filter selector:
+Or a filter selector (noting that the :nth-child pseudo-class is a one-based index rather than a zero-based index):
 
 ```javascript
-var odds = selection.filter(":nth-child(odd)");
+var odds = selection.filter(":nth-child(even)");
 ```
 
 Thus, you can use either select or filter to apply operators to a subset of elements.
@@ -389,6 +389,10 @@ Returns true if the current selection is empty; a selection is empty if it conta
 <a name="node" href="Selections#wiki-node">#</a> selection.<b>node</b>()
 
 Returns the first non-null element in the current selection. If the selection is empty, returns null.
+
+<a name="size" href="Selections#wiki-size">#</a> selection.<b>size</b>()
+
+Returns the total number of elements in the current selection.
 
 ### Extension
 

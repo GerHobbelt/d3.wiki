@@ -54,7 +54,7 @@ The children accessor is first invoked for root node in the hierarchy. If the ac
 
 <a name="nodes" href="Cluster-Layout#wiki-nodes">#</a> cluster.<b>nodes</b>(<i>root</i>)
 
-Runs the cluster layout, returning the array of nodes associated with the specified *root* node. The cluster layout is part of D3's family of [[hierarchical|Hierarchical-Layout]] layouts. These layouts follow the same basic structure: the input argument to the layout is the *root* node of the hierarchy, and the output return value is an array representing the computed positions of all nodes. Several attributes are populated on each node:
+Runs the cluster layout, returning the array of nodes associated with the specified *root* node. The cluster layout is part of D3's family of [[hierarchical|Hierarchy-Layout]] layouts. These layouts follow the same basic structure: the input argument to the layout is the *root* node of the hierarchy, and the output return value is an array representing the computed positions of all nodes. Several attributes are populated on each node:
 
 * parent - the parent node, or null for the root.
 * children - the array of child nodes, or null for leaf nodes.
@@ -114,7 +114,11 @@ The separation function is passed two neighboring nodes *a* and *b*, and must re
 
 <a name="size" href="Cluster-Layout#wiki-size">#</a> cluster.<b>size</b>([<i>size</i>])
 
-If *size* is specified, sets the available layout size to the specified two-element array of numbers representing *x* and *y*. If *size* is not specified, returns the current size, which defaults to 1×1. Although the layout has a size in *x* and *y*, this represents an arbitrary coordinate system. For example, to produce a radial layout where the tree breadth (*x*) in measured in degrees, and the tree depth (*y*) is a radius *r* in pixels, say [360, *r*].
+If *size* is specified, sets the available layout size to the specified two-element array of numbers representing *x* and *y*. If *size* is not specified, returns the current size, which defaults to 1×1, or null if a <a href="#wiki-nodeSize">nodeSize</a> is in use. Although the layout has a size in *x* and *y*, this represents an arbitrary coordinate system. For example, to produce a radial layout where the tree breadth (*x*) in measured in degrees, and the tree depth (*y*) is a radius *r* in pixels, say [360, *r*].
+
+<a name="nodeSize" href="Cluster-Layout#wiki-nodeSize">#</a> cluster.<b>nodeSize</b>([<i>nodeSize</i>])
+
+If *nodeSize* is specified, sets a fixed size for each node as a two-element array of numbers representing *x* and *y*. If *nodeSize* is not specified, returns the current node size, which defaults to null, meaning that the layout has an overall fixed size, which can be retrieved using <a href="#wiki-size">size</a>.
 
 <a name="value" href="Cluster-Layout#wiki-value">#</a> cluster.<b>value</b>([<i>value</i>])
 

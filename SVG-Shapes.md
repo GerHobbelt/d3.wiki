@@ -136,6 +136,7 @@ If *interpolate* is specified, sets the interpolation mode to the specified stri
 
 * linear - piecewise linear segments, as in a polyline.
 * linear-closed - close the linear segments to form a polygon.
+* step - alternate between horizontal and vertical segments, as in a step function.
 * step-before - alternate between vertical and horizontal segments, as in a step function.
 * step-after - alternate between horizontal and vertical segments, as in a step function.
 * basis - a [B-spline](http://en.wikipedia.org/wiki/B-spline), with control point duplication on the ends.
@@ -166,7 +167,7 @@ In this example (see the [live version](http://bl.ocks.org/1016220)), the tensio
 
 <a name="line_defined" href="#wiki-line_defined">#</a> line.<b>defined</b>([<i>defined</i>])
 
-Gets or sets or sets the accessor function that controls where the line is defined. If *defined* is specified, sets the new accessor function and returns the line. If *defined* is not specified, returns the current accessor which defaults to `function() { return true; }`. The defined accessor can be used to define where the line is defined and undefined, which is typically useful in conjunction with missing data; the generated path data will automatically be broken into multiple distinct subpaths, skipping undefined data. For example, if you want to ignore *y*-values that are not a number (or undefined), you can say:
+Gets or sets the accessor function that controls where the line is defined. If *defined* is specified, sets the new accessor function and returns the line. If *defined* is not specified, returns the current accessor which defaults to `function() { return true; }`. The defined accessor can be used to define where the line is defined and undefined, which is typically useful in conjunction with missing data; the generated path data will automatically be broken into multiple distinct subpaths, skipping undefined data. For example, if you want to ignore *y*-values that are not a number (or undefined), you can say:
 
 ```js
 line.defined(function(d) { return !isNaN(d[1]); });
@@ -277,6 +278,7 @@ For an example of how to specify a *y1*-accessor, see the similar [x](SVG-Shapes
 If *interpolate* is specified, sets the interpolation mode to the specified string. If *interpolate* is not specified, returns the current interpolation mode. The following modes are supported:
 
 * linear - piecewise linear segments, as in a polyline.
+* step - alternate between horizontal and vertical segments, as in a step function.
 * step-before - alternate between vertical and horizontal segments, as in a step function.
 * step-after - alternate between horizontal and vertical segments, as in a step function.
 * basis - a [B-spline](http://en.wikipedia.org/wiki/B-spline), with control point duplication on the ends.
@@ -293,7 +295,7 @@ If *tension* is specified, sets the Cardinal spline interpolation tension to the
 
 <a name="area_defined" href="#wiki-area_defined">#</a> area.<b>defined</b>([<i>defined</i>])
 
-Gets or sets or sets the accessor function that controls where the area is defined. If *defined* is specified, sets the new accessor function and returns the area. If *defined* is not specified, returns the current accessor which defaults to `function() { return true; }`. The defined accessor can be used to define where the area is defined and undefined, which is typically useful in conjunction with missing data; the generated path data will automatically be broken into multiple distinct subpaths, skipping undefined data. For example, if you want to ignore *y*-values that are not a number (or undefined), you can say:
+Gets or sets the accessor function that controls where the area is defined. If *defined* is specified, sets the new accessor function and returns the area. If *defined* is not specified, returns the current accessor which defaults to `function() { return true; }`. The defined accessor can be used to define where the area is defined and undefined, which is typically useful in conjunction with missing data; the generated path data will automatically be broken into multiple distinct subpaths, skipping undefined data. For example, if you want to ignore *y*-values that are not a number (or undefined), you can say:
 
 ```js
 area.defined(function(d) { return !isNaN(d[1]); });

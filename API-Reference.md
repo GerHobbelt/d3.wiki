@@ -29,7 +29,8 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 * [[selection.each|Selections#wiki-each]] - call a function for each selected element.
 * [[selection.call|Selections#wiki-call]] - call a function passing in the current selection.
 * [[selection.empty|Selections#wiki-empty]] - returns true if the selection is empty.
-* [[selection.node|Selections#wiki-node]] - access the first node in a selection.
+* [[selection.node|Selections#wiki-node]] - returns the first node in the selection.
+* [selection.size](Selections#wiki-size) - returns the number of elements in the selection.
 * [[selection.select|Selections#wiki-select]] - subselect a descendant element for each selected element.
 * [[selection.selectAll|Selections#wiki-selectAll]] - subselect multiple descendants for each selected element.
 * [[d3.selection|Selections#wiki-d3_selection]] - augment the selection prototype, or test instance types.
@@ -54,6 +55,9 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 * [[transition.filter|Transitions#wiki-filter]] - filter a transition based on data.
 * [[transition.transition|Transitions#wiki-transition]] - when this transition ends, start another one on the same elements.
 * [[transition.remove|Transitions#wiki-remove]] - remove selected elements at the end of a transition.
+* [transition.empty](Transitions#wiki-empty) - returns true if the transition is empty.
+* [transition.node](Transitions#wiki-node) - returns the first node in the transition.
+* [transition.size](Transitions#wiki-size) - returns the number of elements in the selection.
 * [[transition.each|Transitions#wiki-each]] - add a listener for transition end events.
 * [[transition.call|Transitions#wiki-call]] - call a function passing in the current transition.
 * [[d3.ease|Transitions#wiki-d3_ease]] - customize transition timing.
@@ -165,6 +169,7 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 * [[d3.tsv.parseRows|CSV#wiki-tsv_parseRows]] - parse a TSV string into tuples, ignoring the header row.
 * [[d3.tsv.format|CSV#wiki-tsv_format]] - format an array of objects into a TSV string.
 * [[d3.tsv.formatRows|CSV#wiki-tsv_formatRows]] - format an array of tuples into a TSV string.
+* [d3.dsv](CSV#wiki-dsv) - create a parser/formatter for the specified delimiter and mime type.
 
 ### [[Colors]]
 
@@ -198,9 +203,9 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 
 * [[d3.functor|Internals#wiki-functor]] - create a function that returns a constant.
 * [[d3.rebind|Internals#wiki-rebind]] - rebind an inherited getter/setter method to a subclass.
-* [[d3.dispatch|Internals#wiki-d3_dispatch]] - create custom event dispatchers.
-* [[dispatch.on|Internals#wiki-dispatch_on]] - register an event listener.
-* [[dispatch|Internals#wiki-_dispatch]] - dispatch an event to registered listeners.
+* [[d3.dispatch|Internals#wiki-d3_dispatch]] - create a custom event dispatcher.
+* [[dispatch.on|Internals#wiki-dispatch_on]] - register or unregister an event listener.
+* [[dispatch.type|Internals#wiki-_dispatch]] - dispatch an event to registered listeners.
 
 ## [d3.scale (Scales)](Scales)
 
@@ -246,16 +251,19 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 * [[log.copy|Quantitative-Scales#wiki-log_copy]] - create a new scale from an existing scale.
 * [[d3.scale.quantize|Quantitative-Scales#wiki-quantize]] - construct a linear quantitative scale with a discrete output range.
 * [[quantize|Quantitative-Scales#wiki-_quantize]] - get the range value corresponding to a given domain value.
+* [quantize.invertExtent](Quantitative-Scales#wiki-quantize_invertExtent) - get the domain values for the specified range value.
 * [[quantize.domain|Quantitative-Scales#wiki-quantize_domain]] - get or set the scale's input domain.
 * [[quantize.range|Quantitative-Scales#wiki-quantize_range]] - get or set the scale's output range (as discrete values).
 * [[quantize.copy|Quantitative-Scales#wiki-quantize_copy]] - create a new scale from an existing scale.
 * [[d3.scale.threshold|Quantitative-Scales#wiki-threshold]] - construct a threshold scale with a discrete output range.
 * [[threshold|Quantitative-Scales#wiki-_threshold]] - get the range value corresponding to a given domain value.
+* [threshold.invertExtent](Quantitative-Scales#wiki-threshold_invertExtent) - get the domain values for the specified range value.
 * [[threshold.domain|Quantitative-Scales#wiki-threshold_domain]] - get or set the scale's input domain.
 * [[threshold.range|Quantitative-Scales#wiki-threshold_range]] - get or set the scale's output range (as discrete values).
 * [[threshold.copy|Quantitative-Scales#wiki-threshold_copy]] - create a new scale from an existing scale.
 * [[d3.scale.quantile|Quantitative-Scales#wiki-quantile]] - construct a quantitative scale mapping to quantiles.
 * [[quantile|Quantitative-Scales#wiki-_quantile]] - get the range value corresponding to a given domain value.
+* [quantile.invertExtent](Quantitative-Scales#wiki-quantile_invertExtent) - get the domain values for the specified range value.
 * [[quantile.domain|Quantitative-Scales#wiki-quantile_domain]] - get or set the scale's input domain (as discrete values).
 * [[quantile.range|Quantitative-Scales#wiki-quantile_range]] - get or set the scale's output range (as discrete values).
 * [[quantile.quantiles|Quantitative-Scales#wiki-quantile_quantiles]] - get the scale's quantile bin thresholds.
@@ -389,6 +397,7 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 * [[scale|Time-Scales#wiki-_scale]] - get the range value corresponding to a given domain value.
 * [[scale.invert|Time-Scales#wiki-invert]] - get the domain value corresponding to a given range value.
 * [[scale.domain|Time-Scales#wiki-domain]] - get or set the scale's input domain.
+* [[scale.nice|Time-Scales#wiki-nice]] - extend the scale domain to nice round numbers.
 * [[scale.range|Time-Scales#wiki-range]] - get or set the scale's output range.
 * [[scale.rangeRound|Time-Scales#wiki-rangeRound]] - set the scale's output range, and enable rounding.
 * [[scale.interpolate|Time-Scales#wiki-interpolate]] - get or set the scale's output interpolator.
@@ -512,16 +521,17 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 * [[histogram.bins|Histogram-Layout#wiki-bins]] - specify how values are organized into bins.
 * [[histogram.frequency|Histogram-Layout#wiki-frequency]] - compute the distribution as counts or probabilities.
 
-### [[Pack|Pack-Layout]]
+### [Pack](Pack-Layout)
 
-* [[d3.layout.pack|Pack-Layout#wiki-pack]] - produce a hierarchical layout using recursive circle-packing.
-* [[pack.sort|Pack-Layout#wiki-sort]] - control the order in which sibling nodes are traversed.
-* [[pack.children|Pack-Layout#wiki-children]] - get or set the children accessor function.
-* [[pack.nodes|Pack-Layout#wiki-nodes]] - compute the pack layout and return the array of nodes.
-* [[pack.links|Pack-Layout#wiki-links]] - compute the parent-child links between tree nodes.
-* [[pack.value|Pack-Layout#wiki-value]] - get or set the value accessor used to size circles.
-* [[pack.size|Pack-Layout#wiki-size]] - specify the layout size in *x* and *y*.
-* [[pack.padding|Pack-Layout#wiki-padding]] - specify the layout padding in (approximate) pixels.
+* [d3.layout.pack](Pack-Layout#wiki-pack) - produce a hierarchical layout using recursive circle-packing.
+* [pack.sort](Pack-Layout#wiki-sort) - control the order in which sibling nodes are traversed.
+* [pack.children](Pack-Layout#wiki-children) - get or set the children accessor function.
+* [pack.nodes](Pack-Layout#wiki-nodes) - compute the pack layout and return the array of nodes.
+* [pack.links](Pack-Layout#wiki-links) - compute the parent-child links between tree nodes.
+* [pack.value](Pack-Layout#wiki-value) - get or set the value accessor used to size circles.
+* [pack.size](Pack-Layout#wiki-size) - specify the layout size in *x* and *y*.
+* [pack.radius](Pack-Layout#wiki-radius) - specify the node radius, rather than deriving it from value.
+* [pack.padding](Pack-Layout#wiki-padding) - specify the layout padding in (approximate) pixels.
 
 ### [[Partition|Partition-Layout]]
 
@@ -583,23 +593,26 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 
 * [d3.geo.path](Geo-Paths#wiki-path) - create a new geographic path generator.
 * [path](Geo-Paths#wiki-_path) - project the specified feature and render it to the context.
-* [path.projection](Geo-Paths#wiki-projection) - get or set the geographic projection.
-* [path.context](Geo-Paths#wiki-context) - get or set the render context.
-* [path.pointRadius](Geo-Paths#wiki-pointRadius) - get or set the radius to display point features.
-* [path.area](Geo-Paths#wiki-area) - compute the projected area of a given feature.
-* [path.centroid](Geo-Paths#wiki-centroid) - compute the projected centroid of a given feature.
-* [path.bounds](Geo-Paths#wiki-bounds) - compute the projected bounds of a given feature.
+* [path.projection](Geo-Paths#wiki-path_projection) - get or set the geographic projection.
+* [path.context](Geo-Paths#wiki-path_context) - get or set the render context.
+* [path.pointRadius](Geo-Paths#wiki-path_pointRadius) - get or set the radius to display point features.
+* [path.area](Geo-Paths#wiki-path_area) - compute the projected area of a given feature.
+* [path.centroid](Geo-Paths#wiki-path_centroid) - compute the projected centroid of a given feature.
+* [path.bounds](Geo-Paths#wiki-path_bounds) - compute the projected bounds of a given feature.
 * [d3.geo.circle](Geo-Paths#wiki-circle) - create a circle generator.
 * [circle](Geo-Paths#wiki-_circle) - generate a piecewise circle as a Polygon.
 * [circle.origin](Geo-Paths#wiki-circle_origin) - specify the origin in latitude and longitude.
 * [circle.angle](Geo-Paths#wiki-circle_angle) - specify the angular radius in degrees.
 * [circle.precision](Geo-Paths#wiki-circle_precision) - specify the precision of the piecewise circle.
-* [d3.geo.area](Geo-Paths#wiki-d3_geo_area) - compute the spherical area of a given feature.
-* [d3.geo.bounds](Geo-Paths#wiki-d3_geo_bounds) - compute the latitude-longitude bounding box for a given feature.
-* [d3.geo.centroid](Geo-Paths#wiki-d3_geo_centroid) - compute the spherical centroid of a given feature.
-* [d3.geo.distance](Geo-Paths#wiki-d3_geo_distance) - compute the great-arc distance between two points.
-* [d3.geo.interpolate](Geo-Paths#wiki-d3_geo_interpolate) - interpolate between two points along a great arc.
-* [d3.geo.length](Geo-Paths#wiki-d3_geo_length) - compute the length of a line string or the circumference of a polygon.
+* [d3.geo.area](Geo-Paths#wiki-area) - compute the spherical area of a given feature.
+* [d3.geo.bounds](Geo-Paths#wiki-bounds) - compute the latitude-longitude bounding box for a given feature.
+* [d3.geo.centroid](Geo-Paths#wiki-centroid) - compute the spherical centroid of a given feature.
+* [d3.geo.distance](Geo-Paths#wiki-distance) - compute the great-arc distance between two points.
+* [d3.geo.interpolate](Geo-Paths#wiki-interpolate) - interpolate between two points along a great arc.
+* [d3.geo.length](Geo-Paths#wiki-length) - compute the length of a line string or the circumference of a polygon.
+* [d3.geo.rotation](Geo-Paths#wiki-rotation) - create a rotation function for the specified angles [λ, φ, γ].
+* [rotation](Geo-Paths#wiki-_rotation) - rotate the given location around the sphere.
+* [rotation.invert](Geo-Paths#wiki-rotation_invert) - inverse-rotate the given location around the sphere.
 
 ### [[Projections|Geo-Projections]]
 
@@ -642,20 +655,25 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 
 ### [Streams](Geo-Streams)
 
-* [d3.geo.stream](Geo-Streams#d3_geo_stream) - convert a GeoJSON object to a geometry stream.
-* [stream.point](Geo-Streams#point) - indicate an *x*, *y* (and optionally *z*) coordinate.
-* [stream.lineStart](Geo-Streams#lineStart) - indicate the start of a line or ring.
-* [stream.lineEnd](Geo-Streams#lineEnd) - indicate the end of a line or ring.
-* [stream.polygonStart](Geo-Streams#polygonStart) - indicate the start of a polygon.
-* [stream.polygonEnd](Geo-Streams#polygonEnd) - indicate the end of a polygon.
-* [stream.sphere](Geo-Streams#sphere) - indicate a sphere.
+* [d3.geo.stream](Geo-Streams#wiki-stream) - convert a GeoJSON object to a geometry stream.
+* [stream.point](Geo-Streams#wiki-stream_point) - indicate an *x*, *y* (and optionally *z*) coordinate.
+* [stream.lineStart](Geo-Streams#wiki-stream_lineStart) - indicate the start of a line or ring.
+* [stream.lineEnd](Geo-Streams#wiki-stream_lineEnd) - indicate the end of a line or ring.
+* [stream.polygonStart](Geo-Streams#wiki-stream_polygonStart) - indicate the start of a polygon.
+* [stream.polygonEnd](Geo-Streams#wiki-stream_polygonEnd) - indicate the end of a polygon.
+* [stream.sphere](Geo-Streams#wiki-stream_sphere) - indicate a sphere.
 
 ## [d3.geom (Geometry)](Geometry)
 
 ### [[Voronoi|Voronoi-Geom]]
 
-* [[d3.geom.voronoi|Voronoi-Geom#wiki-voronoi]] - compute the Voronoi diagram for the specified points.
-* [[d3.geom.delaunay|Voronoi-Geom#wiki-delaunay]] - compute the Delaunay triangulation for the specified points.
+* [d3.geom.voronoi](Voronoi-Geom#wiki-voronoi) - create a Voronoi layout with default accessors.
+* [voronoi](Voronoi-Geom#wiki-_voronoi) - compute the Voronoi tessellation for the specified points.
+* [voronoi.x](Voronoi-Geom#wiki-x) - get or set the x-coordinate accessor for each point.
+* [voronoi.y](Voronoi-Geom#wiki-y) - get or set the y-coordinate accessor for each point.
+* [voronoi.clipExent](Voronoi-Geom#wiki-clipExtent) - get or set the clip extent for the tesselation.
+* [voronoi.links](Voronoi-Geom#wiki-links) - compute the Delaunay mesh as a network of links.
+* [voronoi.triangles](Voronoi-Geom#wiki-triangles) - compute the Delaunay mesh as a triangular tessellation.
 
 ### [[Quadtree|Quadtree-Geom]]
 
@@ -665,14 +683,17 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 
 ### [[Polygon|Polygon-Geom]]
 
-* [[d3.geom.polygon|Polygon-Geom#wiki-polygon]]
-* [[polygon.area|Polygon-Geom#wiki-area]]
-* [[polygon.centroid|Polygon-Geom#wiki-centroid]]
-* [[polygon.clip|Polygon-Geom#wiki-clip]]
+* [[d3.geom.polygon|Polygon-Geom#wiki-polygon]] - create a polygon from the specified array of points.
+* [[polygon.area|Polygon-Geom#wiki-area]] - compute the counterclockwise area of this polygon.
+* [[polygon.centroid|Polygon-Geom#wiki-centroid]] - compute the area centroid of this polygon.
+* [[polygon.clip|Polygon-Geom#wiki-clip]] - clip the specified polygon to this polygon.
 
 ### [[Hull|Hull-Geom]]
 
-* [[d3.geom.hull|Hull-Geom#wiki-hull]]
+* [d3.geom.hull](Hull-Geom#wiki-hull) - create a convex hull layout with default accessors.
+* [hull](Hull-Geom#wiki-_hull) - compute the convex hull for the given array of points.
+* [hull.x](Hull-Geom#wiki-x) - get or set the *x*-coordinate accessor.
+* [hull.y](Hull-Geom#wiki-y) - get or set the *y*-coordinate accessor.
 
 ## [[d3.behavior (Behaviors)|Behaviors]]
 

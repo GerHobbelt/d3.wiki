@@ -122,7 +122,7 @@ Welcome to the **D3 gallery**! Feel free to add links to your work! More example
   <tr height="207" valign="top">
     <td>Open Knowledge Festival<br><a href="http://okfestival.org/hashtag/#visualisation"><img src="http://floapps.com/lab/misc/oklogo/ok.png" width="202"></a></td>
     <td>Visual Hacker News<br><a href="http://fanfarefantastique.com/vishna/"><img src="http://fanfarefantastique.com/images/vhnthumb.png" width="202"></a></td>
-    <td>Hierarchical Classification Tree<br><a href="http://blog.bitjuice.com.au/2013/02/using-d3-js-to-visualise-hierarchical-classification/"><img src=http://blog.bitjuice.com.au/wp-content/uploads/2013/02/hierarchical_visualisation.png" width="202"></a></td>
+    <td>Hierarchical Classification Tree<br><a href="http://www.bitjuice.com.au/research/#hierarchicalclassificationexample"><img src="http://www.bitjuice.com.au/wp-content/uploads/2013/08/hierarchical_visualisation_example.png" width="202"></a></td>
     <td>Gene Expression<br><a href="http://sulab.org/2013/02/data-chart-plugin-beta/"><img src=http://sulab.org/wordpress/wp-content/uploads/2013/02/data_chart_icon_2.jpg" width="202"></a></td>  </tr>
   <tr height="207" valign="top">
     <td>d3 Analog Clock Dashboard<br><a href="http://www.infocaptor.com/dashboard/d3-javascript-visualization-to-build-world-analog-clocks"><img src="http://www.infocaptor.com/dashboard/wp-content/uploads/2013/02/image-217-small.jpg" width="202"></a></td>
@@ -141,7 +141,7 @@ Welcome to the **D3 gallery**! Feel free to add links to your work! More example
    <td>What makes us happy?<br><a href="http://prcweb.co.uk/lab/what-makes-us-happy"><img src="http://prcweb.co.uk/img/ext/what-makes-us-happy2.jpg" width="202"></a></td>
    <td>Simple SOM Animation<br><a href="http://bl.ocks.org/e-/5244131"><img
 src="https://gist.github.com/e-/5244131/raw/2b721ed08e2361731b4d45370c9c8ddec63304e0/thumbnail.png" width="202"></a></td>
-   <td>A mower demo<br><a href="http://htmlpreview.github.io/?https://github.com/BertrandDechoux/d3js-sandbox/blob/master/d3js-mower-demo.html"><img
+   <td>A mower demo<br><a href="http://bertranddechoux.github.io/d3js-sandbox/d3js-mower-demo.html"><img
 src="https://raw.github.com/BertrandDechoux/d3js-sandbox/master/d3js-mower-demo.png" width="202"></a></td>
   </tr>
   <tr height="207" valign="top">
@@ -190,7 +190,14 @@ src="https://raw.github.com/BertrandDechoux/d3js-sandbox/master/d3js-mower-demo.
   </tr>
  <tr>
     <td>Wikistalker - Wikipedia Visualization<br><a href="http://sepans.com/wikistalker"><img src="http://sepans.com/sp/wp-content/uploads/2013/07/wikistalker_history.png" width="202"></a></td>
+    <td>D3 Cesium - Health and Wealth of Nations<br><a href="http://cesium.agi.com/demos/d3.html"><img src="http://cesium.agi.com/demos/images/d3.png" width="202"></a></td>
+   <td>Starpaths<br><a href="http://www.cotrino.com/2013/05/starpaths/"><img src="https://raw.github.com/cotrino/experimentos/master/starpaths.png" width="200"></a></td>
+    <td>BT Hotspots mapped <br><a href="http://www.mapsnapps.com/storage/bt_hotspots/Index.html"><img src="http://giscope.squarespace.com/storage/bt_hotspots/Screenshot%20from%202013-08-12%20003543.png" width="200"></a></td>
  </tr>
+
+  
+
+ 
 </table>
 
 ## Basic Charts
@@ -218,6 +225,7 @@ src="https://raw.github.com/BertrandDechoux/d3js-sandbox/master/d3js-mower-demo.
     <td>Donut Multiples<br><a href="http://bl.ocks.org/3888852"><img src="https://raw.github.com/gist/3888852/thumbnail.png" width="202"></a></td>
     <td>Bar Chart with Negative Values<br><a href="http://bl.ocks.org/2368837"><img src="https://raw.github.com/gist/2368837/thumbnail.png" width="202"></a></td>
     <td>Gauge<br><a href="http://tomerdoron.blogspot.com/2011/12/google-style-gauges-using-d3js.html"><img src="https://raw.github.com/gist/1499279/thumbnail.png" width="202"></a></td>
+    <td>BulleT (a variant of mbostock's Bullet Charts) vertical or horizontal<br><a href="http://bl.ocks.org/CodeXmonk/6112167"><img src="https://gist.github.com/CodeXmonk/6112167/raw/bbd3c9b608ff8123c6664d1bf9a850dcc9ca1065/thumbnail.png" width="202"></a></td>
     <td></td>
   </tr>
 </table>
@@ -387,6 +395,8 @@ src="https://raw.github.com/BertrandDechoux/d3js-sandbox/master/d3js-mower-demo.
 * [Global Oil Production & Consumption since 1965](http://labs.wnstnsmth.net/worldoil) - [Timo Grossenbacher](http://wnstnsmth.net)
 * [Electrical field lines and Equipotential surfaces simulation](http://hsilomedus.me/wp-content/uploads/d3electricField/electricField.html) - Pance Cavkovski
 * [Artefacts of the Collective Unconscious](http://artefactsofthecollectiveunconscious.net) - [Noah Pedrini](http://looklisten.net) and [David Patman](http://www.createassociate.com.au/)
+* [Starpaths](http://www.cotrino.com/2013/05/starpaths/) - José Cotrino
+* [Most common birthdays](http://www.tageswoche.ch/de/2013_33/leben/569747/mit-wie-vielen-anderen-in-der-schweiz-teilen-sie-den-geburtstag.htm) - David Bauer
 
 ### Collections
 
@@ -527,6 +537,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Small Multiples](http://bl.ocks.org/1157787)
 * [[Sparklines|http://benjchristensen.com/2011/08/08/simple-sparkline-using-svg-path-and-d3-js/]]
 * [Interactive Line Graph](http://benjchristensen.com/2012/05/15/interactive-line-graph-using-d3-js/)
+* [Comprehensive Line Graph] (http://mpf.vis.ywng.cloudbees.net/)
 * [Dual scale line chart](http://benjchristensen.com/2012/05/02/line-graphs-using-d3-js/)
 * [Horizon Chart](http://bl.ocks.org/1483226)
 * [Line Chart with tooltips](http://bl.ocks.org/1629644)
@@ -584,7 +595,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Groups and Labels showing relations of football players participating in Euro 2012](http://www.torlaune.de/euro-2012/spieler-relationen/)
 * [Chicago Lobbyists](http://www.christophermanning.org/projects/chicago-lobbyists-force-directed-graph-visualization/)
 * [Hacker News Visualisation](http://fanfarefantastique.com/vishna/)
-* [Web performance](http://www.inmovi.net/howto/knowbase/internet/visualizing-web-performance/)
+* [Web performance](http://www.noslow.net/blog/performance/visualizing-web-performance/)
 * [2011 International Phone Traffic](http://fcc.github.io/calltraffic/traffic2011.html)
 * [Gravity by Disqus](http://disqus.com/gravity)
 * [Navigate site by tags focus](http://xliberation.com/googlecharts/d3nodefocustagsite.html)
@@ -642,6 +653,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Choropleth with interactive parameters for NYC data visualization](http://code.leakingalpha.com/visionyc/), [code](https://github.com/kpeng/visionyc)
 * [Mercator](http://bl.ocks.org/1653763) and [Albers](http://bl.ocks.org/2005817) to Orthographic Projection
 * [Non-Contiguous Cartogram](http://bl.ocks.org/4055908)
+* [Reusable non-contiguous cartogram with force layout](http://bl.ocks.org/dgerber/6185526)
 * [Flows of refugees between the world countries in 2008](http://bl.ocks.org/2209220)
 * [Interactive azimuthal projection simulating a 3D earth with stars] (http://marcneuwirth.com/blog/2012/06/24/creating-the-earth-with-d3-js/)
 * [Calculating quadtree bounding boxes, veronoi polygons, delaunay polygons and displaying them in leaflet](http://calvinmetcalf.github.com/leaflet.demos/)
@@ -823,7 +835,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [CSSdeck: Repulsion example](http://cssdeck.com/labs/d3-repulsive)
 
 #### Products
-
+* [Ubiq: Track your business growth in real time without coding](https://www.ubiq.co)
 * [DropTask: Visual task management application using D3 for visuals](https://www.droptask.com)
 * [Bitdeli: Custom analytics with Python and GitHub](https://bitdeli.com/)
 * [Cube: Time Series Data Collection & Analysis](http://square.github.com/cube/)

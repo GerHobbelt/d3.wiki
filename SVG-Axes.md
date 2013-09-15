@@ -2,6 +2,22 @@
 
 D3’s [axis component](http://bl.ocks.org/1166403) displays reference lines for scales automatically. This lets you focus on displaying the data, while the axis component takes care of the tedious task of drawing axes and labeled ticks.
 
+[![Axis Component](http://bl.ocks.org/mbostock/raw/1166403/thumbnail.png)](http://bl.ocks.org/mbostock/1166403)
+[![6186172](http://bl.ocks.org/mbostock/raw/6186172/thumbnail.png)](http://bl.ocks.org/mbostock/6186172)
+[![5537697](http://bl.ocks.org/mbostock/raw/5537697/thumbnail.png)](http://bl.ocks.org/mbostock/5537697)
+[![4573883](http://bl.ocks.org/mbostock/raw/4573883/thumbnail.png)](http://bl.ocks.org/mbostock/4573883)
+[![4403522](http://bl.ocks.org/mbostock/raw/4403522/thumbnail.png)](http://bl.ocks.org/mbostock/4403522)
+[![4349486](http://bl.ocks.org/mbostock/raw/4349486/thumbnail.png)](http://bl.ocks.org/mbostock/4349486)
+[![3892919](http://bl.ocks.org/mbostock/raw/3892919/thumbnail.png)](http://bl.ocks.org/mbostock/3892919)
+[![3371592](http://bl.ocks.org/mbostock/raw/3371592/thumbnail.png)](http://bl.ocks.org/mbostock/3371592)
+[![3259783](http://bl.ocks.org/mbostock/raw/3259783/thumbnail.png)](http://bl.ocks.org/mbostock/3259783)
+[![3212294](http://bl.ocks.org/mbostock/raw/3212294/thumbnail.png)](http://bl.ocks.org/mbostock/3212294)
+[![2983699](http://bl.ocks.org/mbostock/raw/2983699/thumbnail.png)](http://bl.ocks.org/mbostock/2983699)
+[![2996766](http://bl.ocks.org/mbostock/raw/2996766/thumbnail.png)](http://bl.ocks.org/mbostock/2996766)
+[![2996785](http://bl.ocks.org/mbostock/raw/2996785/thumbnail.png)](http://bl.ocks.org/mbostock/2996785)
+[![1849162](http://bl.ocks.org/mbostock/raw/1849162/thumbnail.png)](http://bl.ocks.org/mbostock/1849162)
+[![4323929](http://bl.ocks.org/mbostock/raw/4323929/thumbnail.png)](http://bl.ocks.org/mbostock/4323929)
+
 ## Axis
 
 The axis component is designed to work with D3’s [quantitative](Quantitative-Scales), [time](Time-Scales) and [ordinal](Ordinal-Scales) scales.
@@ -35,7 +51,7 @@ If *orientation* is specified, sets the orientation and returns the axis. If *or
 * top - horizontal axis with ticks above the domain path
 * bottom - horizontal axis with ticks below the domain path
 * left - vertical axis with ticks to the left of the domain path
-* right - vertical axis with ticks to right right of the domain path
+* right - vertical axis with ticks to the right of the domain path
 
 If the specified *orientation* is not one of the supported values, the axis reverts to the default orientation. Changing the orientation affects the position of the ticks and their labels in relation to the axis path, but does not change the position of the axis itself; to change the position of the axis with respect to the plot, specify a [[transform|http://www.w3.org/TR/SVG/coords.html#TransformAttribute]] attribute on the containing `g` element.
 
@@ -57,22 +73,17 @@ var xAxis = d3.svg.axis()
 
 The explicit tick values take precedent over the tick arguments set by [axis.ticks](#wiki-ticks). However, any  tick arguments will still be passed to the scale's [tickFormat](Quantitative-Scales#wiki-linear_tickFormat) function if a tick format is not also set; thus, it may be valid to set both axis.ticks and axis.tickValues.
 
-<a name="tickSubdivide" href="#wiki-tickSubdivide">#</a> axis.<b>tickSubdivide</b>([<i>count</i>])
+<a name="tickSize" href="#wiki-tickSize">#</a> axis.<b>tickSize</b>([<i>size</i>])
 
-If *count* is specified, sets the number minor ticks to insert between major ticks and returns the axis. If *count* is not specified, returns the current subdivision count, which defaults to zero. For example, `axis.tickSubdivide(true)` produces one minor tick per major tick, thus cutting the space between each major tick in two. As another example, decimal subdivision is specified as `axis.tickSubdivide(9)`.
+If *size* is specified, sets the [inner](#wiki-innerTickSize) and [outer](#wiki-outerTickSize) tick sizes to the specified value and returns the axis. If *size* is not specified, returns the current inner tick size, which defaults to 6.
 
-<a name="tickSize" href="#wiki-tickSize">#</a> axis.<b>tickSize</b>([<i>major</i>[​[, <i>minor</i>], <i>end</i>]])
+<a name="innerTickSize" href="#wiki-innerTickSize">#</a> axis.<b>innerTickSize</b>([<i>size</i>])
 
-If *major* is specified, sets the major tick size and returns the axis. If *major* and *end* are specified, sets the major and minor tick sizes to *major*, the end tick size to *end*, and returns the axis. If *major*, *minor* and *end* are specified, sets the respective tick sizes and returns the axis. If no arguments are specified, returns the current major tick size, which defaults to 6. For example:
+If *size* is specified, sets the inner tick size to the specified value and returns the axis. If *size* is not specified, returns the current inner tick size, which defaults to 6. The inner tick size controls the length of the tick lines, offset from the native position of the axis.
 
-```js
-axis.tickSize(); // returns the current major tick size
-axis.tickSize(6); // sets the major, minor and end to 6
-axis.tickSize(6, 0); // sets major and minor to 6, end to 0
-axis.tickSize(6, 3, 0); // sets major to 6, minor to 3, and end to 0
-```
+<a name="outerTickSize" href="#wiki-outerTickSize">#</a> axis.<b>outerTickSize</b>([<i>size</i>])
 
-Note that the end ticks are actually part of the domain path rather than discrete tick elements; their position is determined by the associated scale's domain extent rather than the scale’s tick generator (or the axis’s tick values if specified explicitly). Thus, end ticks may overlap with the first or last tick. An end tick size of 0 suppresses end ticks, producing a straight line for the domain path.
+If *size* is specified, sets the outer tick size to the specified value and returns the axis. If *size* is not specified, returns the current outer tick size, which defaults to 6. The outer tick size controls the length of the square ends of the domain path, offset from the native position of the axis. Thus, the “outer ticks” are not actually ticks but part of the domain path, and their position is determined by the associated scale's domain extent. Thus, outer ticks may overlap with the first or last inner tick. An outer tick size of 0 suppresses the square ends of the domain path, instead producing a straight line.
 
 <a name="tickPadding" href="#wiki-tickPadding">#</a> axis.<b>tickPadding</b>([<i>padding</i>])
 

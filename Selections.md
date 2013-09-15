@@ -84,6 +84,8 @@ If *value* is specified, sets the inner HTML content to the specified value on a
 
 If *value* is not specified, returns the inner HTML content for the first non-null element in the selection. This is generally useful only if you know the selection contains exactly one element.
 
+Note: as its name suggests, selection.html is only supported on HTML elements. SVG elements and other non-HTML elements do not support the innerHTML property, and thus are incompatible with selection.html. Consider using [XMLSerializer](https://developer.mozilla.org/en-US/docs/XMLSerializer) to convert a DOM subtree to text. See also the [innersvg polyfill](https://code.google.com/p/innersvg/), which provides a shim to support the innerHTML property on SVG elements.
+
 <a name="append" href="Selections#wiki-append">#</a> selection.<b>append</b>(<i>name</i>)
 
 Appends a new element with the specified *name* as the last child of each element in the current selection, returning a new selection containing the appended elements. Each new element inherits the data of the current elements, if any, in the same manner as [select](Selections#wiki-select) for subselections.
@@ -267,7 +269,7 @@ If *value* is not specified, returns the bound datum for the first non-null elem
 
 Note: this method was previously called "map". The old name is deprecated.
 
-The `datum` method is useful for accessing HTML5 [custom data attributes](http://www.w3.org/TR/html5/global-attributes.html#custom-data-attribute) with D3. For example, given the following elements:
+The `datum` method is useful for accessing HTML5 [custom data attributes](http://www.w3.org/TR/html5/dom.html#custom-data-attribute) with D3. For example, given the following elements:
 
 ```html
 <ul id="list">
@@ -316,13 +318,23 @@ The `d3.event` object is a [[DOM event|https://developer.mozilla.org/en-US/docs/
 
 Returns the *x* and *y* coordinates of the current [d3.event](#wiki-d3_event), relative to the specified *container*. The container may be an HTML or SVG container element, such as an [[svg:g|http://www.w3.org/TR/SVG/struct.html#Groups]] or [[svg:svg|http://www.w3.org/TR/SVG/struct.html#SVGElement]]. The coordinates are returned as a two-element array [ *x*, *y*].
 
-<a name="d3_touches" href="#wiki-d3_touches">#</a> d3.<b>touches</b>(<i>container</i>)
+<a name="d3_touches" href="#wiki-d3_touches">#</a> d3.<b>touches</b>(<i>container</i>[, <i>touches</i>])
 
-Returns the *x* and *y* coordinates of each touch associated with the current [d3.event](#wiki-d3_event), based on the [[touches|http://developer.apple.com/library/safari/documentation/UserExperience/Reference/TouchEventClassReference/TouchEvent/TouchEvent.html#//apple_ref/javascript/instp/TouchEvent/touches]] attribute, relative to the specified *container*. The container may be an HTML or SVG container element, such as an svg:g or svg:svg. The coordinates are returned as an array of two-element arrays [ [ *x1*, *y1*], [ *x2*, *y2*], … ].
+Returns the *x* and *y* coordinates of each touch associated with the current [d3.event](#wiki-d3_event), based on the [[touches|http://developer.apple.com/library/safari/documentation/UserExperience/Reference/TouchEventClassReference/TouchEvent/TouchEvent.html#//apple_ref/javascript/instp/TouchEvent/touches]] attribute, relative to the specified *container*. The container may be an HTML or SVG container element, such as an svg:g or svg:svg. The coordinates are returned as an array of two-element arrays [ [ *x1*, *y1*], [ *x2*, *y2*], … ]. If *touches* is specified, returns the positions of the specified touches; if *touches* is not specified, it defaults to the `touches` property on the current event.
 
 <a name="transition" href="Selections#wiki-transition">#</a> selection.<b>transition</b>()
 
 Starts a [[transition|Transitions]] for the current selection. Transitions behave much like selections, except operators animate smoothly over time rather than applying instantaneously.
+
+<a name="interrupt" href="#wiki-interrupt">#</a> selection.<b>interrupt</b>()
+
+Immediately interrupts the current [transition](Transitions), if any. Does not cancel any scheduled transitions that have not yet started. To cancel scheduled transitions as well, simply create a new zero-delay transition after interrupting the current transition:
+
+```js
+selection
+    .interrupt() // cancel the current transition
+    .transition(); // preempt any scheduled transitions
+```
 
 ### Subselections
 

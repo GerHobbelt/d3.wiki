@@ -141,8 +141,8 @@ Welcome to the **D3 gallery**! Feel free to add links to your work! More example
    <td>What makes us happy?<br><a href="http://prcweb.co.uk/lab/what-makes-us-happy"><img src="http://prcweb.co.uk/img/ext/what-makes-us-happy2.jpg" width="202"></a></td>
    <td>Simple SOM Animation<br><a href="http://bl.ocks.org/e-/5244131"><img
 src="https://gist.github.com/e-/5244131/raw/2b721ed08e2361731b4d45370c9c8ddec63304e0/thumbnail.png" width="202"></a></td>
-   <td>A mower demo<br><a href="http://bertranddechoux.github.io/d3js-sandbox/d3js-mower-demo.html"><img
-src="https://raw.github.com/BertrandDechoux/d3js-sandbox/master/d3js-mower-demo.png" width="202"></a></td>
+   <td>A mower demo<br><a href="http://bertranddechoux.github.io/d3js-sandbox/mower-demo/index.html"><img
+src="https://raw.github.com/BertrandDechoux/d3js-sandbox/gh-pages/mower-demo/screenshot.png" width="202"></a></td>
   </tr>
   <tr height="207" valign="top">
    <td>Map and context with brushing<br><a href="http://rbspd3.herokuapp.com"><img src="https://raw.github.com/sdelarquier/rbspd3/master/snapshot.png" width="202"></a></td>
@@ -184,8 +184,8 @@ src="https://raw.github.com/BertrandDechoux/d3js-sandbox/master/d3js-mower-demo.
   <tr>
     <td>Choropleth on canvas<br><a href="http://ssz.fr/parite"><img src="https://ssz.fr/brdl/parite.png" width="202"></a></td>
     <td>Google calendar like visualization<br><a href="http://bl.ocks.org/6007521"><img src="https://raw.github.com/gist/6007521/thumbnail.png" width="202"></a></td>
-    <td>Real-time Interactive Cloud<br><a href="https://live.zoomdata.com/zoomdata/visualization?streamSourceId=51dc2cc3e4b048929db35251&visId=51dc81bbe4b01ebca5d6b198&__target=embedded&user=user"><img src="https://dl.dropboxusercontent.com/u/56332995/sss.png" width="202" height="180"></a></td>
-    <td>Interactive Sales Data Pie Chart<br><a href="https://live.zoomdata.com/zoomdata/visualization?streamSourceId=51db7ad4e4b04caf9ab346db&visId=51db7ad4e4b04caf9ab346d6&user=user&__target=embedded"><img src="https://dl.dropboxusercontent.com/u/56332995/sales%20interactive%20pie%20d3js.png" width="202"></a></td>
+    <td>Real-time Interactive Cloud<br><a href="https://live.zoomdata.com/zoomdata/visualization?__target=embedded&key=52265abb6abdbcaa8c217789#51dc2cc3e4b048929db35251-51db7ad4e4b04caf9ab346d3"><img src="https://dl.dropboxusercontent.com/u/56332995/sss.png" width="202" height="180"></a></td>
+    <td>Interactive Sales Data Pie Chart<br><a href="https://live.zoomdata.com/zoomdata/visualization?__target=embedded&key=52265abb6abdbcaa8c217789#51db7ad4e4b04caf9ab346db-51db7ad4e4b04caf9ab346d5"><img src="https://dl.dropboxusercontent.com/u/56332995/sales%20interactive%20pie%20d3js.png" width="202"></a></td>
 
   </tr>
  <tr>
@@ -195,8 +195,26 @@ src="https://raw.github.com/BertrandDechoux/d3js-sandbox/master/d3js-mower-demo.
     <td>BT Hotspots mapped <br><a href="http://www.mapsnapps.com/storage/bt_hotspots/Index.html"><img src="http://giscope.squarespace.com/storage/bt_hotspots/Screenshot%20from%202013-08-12%20003543.png" width="200"></a></td>
  </tr>
 
-  
+  <tr>
+    <td>CoreNLP Sentence Parse Tree<br><a href="http://nlpviz.bpodgursky.com/home"><img src="http://bpodgursky.files.wordpress.com/2013/08/nlp-screenshot-cropped.png" width="202"></a></td>
+    <td>Publications in journals over time<br><a href="http://neuralengr.com/asifr/journals"><img src="http://neuralengr.com/asifr/journals/journals.png" width="202"></a></td>
+    <td>Another state budget visualization with open api<br><a href="http://budzet.aws.af.cm"><img src="http://www.demodems.org/gtt/otvoreni-budzet-d3.png" width="202"></a></td>
+<td>Real-time Interactive Zoomable Map running 4B records<br><a href="https://demo.zoomdata.com/zoomdata/visualization?__target=embedded&key=5227b672dd325c5f60cef034#5228a52de4b077266da50eea-5227af98e4b077266d98076b"><img src="https://www.dropbox.com/s/loala85c1dwfla4/map.png" width="202" height="180"></a></td>
+  </tr>
+  <tr>
+    <td>
+      Interactive Bible contradictions & bar charts [<a href="https://github.com/danielgtaylor/bibviz">source</a>]
+      <br/>
+      <a href="http://bibviz.com/"><img src="http://bibviz.com/img/square.png"/></a>
+    </td>
+    
+    <td>Force Edge Bundling For Graphs <br>
+       <a href="http://bl.ocks.org/upphiminn/6515478">
+       <img src="https://raw.github.com/upphiminn/d3.ForceBundle/master/readme_img/thumbnail.png"></a>
+       [<a href="https://github.com/upphiminn/d3.ForceBundle">Source & Docs</a>]
+    </td>
 
+  </tr>
  
 </table>
 
@@ -226,7 +244,13 @@ src="https://raw.github.com/BertrandDechoux/d3js-sandbox/master/d3js-mower-demo.
     <td>Bar Chart with Negative Values<br><a href="http://bl.ocks.org/2368837"><img src="https://raw.github.com/gist/2368837/thumbnail.png" width="202"></a></td>
     <td>Gauge<br><a href="http://tomerdoron.blogspot.com/2011/12/google-style-gauges-using-d3js.html"><img src="https://raw.github.com/gist/1499279/thumbnail.png" width="202"></a></td>
     <td>BulleT (a variant of mbostock's Bullet Charts) vertical or horizontal<br><a href="http://bl.ocks.org/CodeXmonk/6112167"><img src="https://gist.github.com/CodeXmonk/6112167/raw/bbd3c9b608ff8123c6664d1bf9a850dcc9ca1065/thumbnail.png" width="202"></a></td>
-    <td></td>
+    </tr>
+    <tr height="146" valign="top">
+    <td>Arc Axis<br><a href="http://bl.ocks.org/metormote/6392996"><img src="https://raw.github.com/gist/6392996/thumbnail.png" width="202"></a></td>
+    <td>
+      Bar chart with tooltips<br/>
+      <a href="http://bl.ocks.org/Caged/6476579"><img src="http://bl.ocks.org/Caged/raw/6476579/thumbnail.png" width="202" /></a>
+    </td>
   </tr>
 </table>
 
@@ -254,12 +278,13 @@ src="https://raw.github.com/BertrandDechoux/d3js-sandbox/master/d3js-mower-demo.
   <tr height="146" valign="top">
     <td>Spline Interpolation<br><a href="http://bl.ocks.org/4342190"><img src="https://raw.github.com/gist/4342190/thumbnail.png" width="202"></a></td>
     <td>Dispatching Events<br><a href="http://bl.ocks.org/5872848"><img src="https://raw.github.com/gist/5872848/thumbnail.png" width="202"></a></td>
-    <td></td>
-    <td></td>
+    <td>Better force layout selection<br><a href="http://bl.ocks.org/6420534"><img src="https://gist.github.com/couchand/6420534/raw/84a16303101dbe8adc0ecc298471d95ebac4356e/thumbnail.png" width="200"></a></td>
+<td></td>
   </tr>
 </table>
 
 ## Examples
+* [Hurricane #Sandy Twitter DataViz] (http://geo-odyssey.com/links/sandy/) - Chris Cantey, Caroline Rose, Morgan Jarocki, UW-Madison
 * [Distribution of Grant Awards in Fiscal Year 2013](http://www.visualizing.org/sprint/launch/50407), ([github](https://github.com/artzub/wbgds/tree/v23)), [global-development-sprint version 23](http://www.visualizing.org/sprint/global-development-sprint) - [Artem Zubkov] (https://github.com/artzub)
 * [Commuting Scales, Lausanne Campus commuters] (http://choros.ch/cs/) - Boris Beaude and Luc Guillemot
 * [Disk Space Visualization] (http://wheresmydiskspace.com/) - Lou Montulli
@@ -368,7 +393,7 @@ src="https://raw.github.com/BertrandDechoux/d3js-sandbox/master/d3js-mower-demo.
 * [How educated are world leaders?](http://skyrill.com/leaders/) - Ali Almossawi
 * [Dynamic charts](http://bl.ocks.org/4340039) and [dynamically populated charts](http://bl.ocks.org/4339162) - Marcello La Rocca
 * [Radial Line Chart](http://anilomanwar.github.com/RedialLine/Redial%20Line.html) and [Chart Wheel](http://anilomanwar.github.com/d3jsExperiments/ChartWheel.html) - Anil Omanwar
-* [Indo-European concepts, cognates, and etymologies](http://joenoodles.com/2013/01/the-last-slice-of-pie/) - Joseph Nudell
+* [Indo-European concepts, cognates, and etymologies](http://joenoodles.com/2013/01/the-last-slice-of-pie/) - [Joseph Nudell](http://joenoodles.com/)
 * [Remix of the Century](http://www.remixofthecentury.com/) - Henrik Pettersson, David Vella, and Tom Hannen
 * [Displaying real-time data](http://bl.ocks.org/4339162) - Marcello La Rocca
 * [“Decide the Czech 2013 Presidential Election” interactive visualization](http://prezidenti.databoutique.cz/index.en.html) - Vojtech Hyza, Karel Minarik, Josef Slerka ([about](http://ephemera.karmi.cz/post/41370777074/decide-the-election-interactive-visualization), [source](http://bl.ocks.org/4626240))
@@ -385,7 +410,7 @@ src="https://raw.github.com/BertrandDechoux/d3js-sandbox/master/d3js-mower-demo.
 * [2002-2011 International Phone Call Traffic bar chart with time series](http://fcc.github.io/calltraffic/trafficbyyear.html)
 * [Influence Map: Women &amp; Leadership](http://traackr.com/women-leadership/) - Dane Lyons
 * [The State of Do Not Track](https://dnt-dashboard.mozilla.org/) - Mozilla
-* [Personal texting trends demo (using dc.js)](http://joenoodles.com/widgets/attlog/) - Joseph Nudell
+* [Personal texting trends demo (using dc.js)](http://joenoodles.com/widgets/attlog/) - [Joseph Nudell](http://joenoodles.com/)
 * [Worldwide remittance flows](http://remittances.herokuapp.com/?en) - David Bauer, Ilya Boyandin und René Stalder
 * [Evolution of the Firefox Codebase](http://almossawi.com/firefox) - Ali Almossawi
 * [Language Network](http://www.cotrino.com/2012/11/language-network/) - José Cotrino
@@ -397,6 +422,7 @@ src="https://raw.github.com/BertrandDechoux/d3js-sandbox/master/d3js-mower-demo.
 * [Artefacts of the Collective Unconscious](http://artefactsofthecollectiveunconscious.net) - [Noah Pedrini](http://looklisten.net) and [David Patman](http://www.createassociate.com.au/)
 * [Starpaths](http://www.cotrino.com/2013/05/starpaths/) - José Cotrino
 * [Most common birthdays](http://www.tageswoche.ch/de/2013_33/leben/569747/mit-wie-vielen-anderen-in-der-schweiz-teilen-sie-den-geburtstag.htm) - David Bauer
+* [Premier League Transfers, 1992-2013](http://sauce.joenoodles.com/pltransfers/) - [Joseph Nudell](http://joenoodles.com/)
 
 ### Collections
 
@@ -639,6 +665,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Static] (http://bl.ocks.org/1308257)
 * [Chord Layout Transitions](http://fleetinbeing.net/d3e/chord.html)
 * [Co-Authors Chords] (http://www.rjbaxley.com/p/publications.html)
+* [Visualizing Overlapping Sets] (http://radialsets.org) - [Bernd Landauer] (http://syrenio.com/)
 
 #### Maps
 
@@ -677,6 +704,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [All 2012 US flights from Google Fusion](http://xliberation.com/googlecharts/d3flights.html)
 * [San Francisco Contours](http://bl.ocks.org/karmadude/5820393) - Liji Jinaraj
 * [Global Oil Production & Consumption since 1965](http://labs.wnstnsmth.net/worldoil) - [Timo Grossenbacher](http://wnstnsmth.net)
+* [Nielsen Media Markets](http://bl.ocks.org/simzou/6459889) - Simon Zou
 
 #### Misc Charts
 
@@ -735,6 +763,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Life expectancy: small multiples](http://bl.ocks.org/d/2361485/)
 * [Semi-manual force layout of cablegate reference graphs](http://bl.ocks.org/4589092)
 * [Digital Clock By Virtual Force](http://jklabz.com/d3/digital_clock/digital_clock.html)
+* [Radar Chart or Spider Chart](http://bl.ocks.org/nbremer/raw/6506614/)
 
 
 #### Charts using the [reusable API](http://bost.ocks.org/mike/chart/)
@@ -863,6 +892,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [VisualSedimentation.js: visualizing streaming data, inspired by the process of physical sedimentation](http://www.visualsedimentation.org/)
 * [Insights: Interactive Force Graph Component](https://github.com/ignacioola/insights)
 * [Lepracursor](http://sepans.com/sp/postes/lepracursor/), a d3.js based library which adds a virtual pointer to the page that grows in number with every click 
+* [iopctrl.js: User interface controls and gauges](http://iop.io/iopctrl)
 
 ### Wish List
 

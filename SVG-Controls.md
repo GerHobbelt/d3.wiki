@@ -2,15 +2,24 @@
 
 ## Brush
 
+[![6452972](http://bl.ocks.org/mbostock/raw/6452972/thumbnail.png)](http://bl.ocks.org/mbostock/6452972)
+[![4063663](http://bl.ocks.org/mbostock/raw/4063663/thumbnail.png)](http://bl.ocks.org/mbostock/4063663)
+[![6232620](http://bl.ocks.org/mbostock/raw/6232620/thumbnail.png)](http://bl.ocks.org/mbostock/6232620)
+[![6232537](http://bl.ocks.org/mbostock/raw/6232537/thumbnail.png)](http://bl.ocks.org/mbostock/6232537)
+[![6216724](http://bl.ocks.org/mbostock/raw/6216724/thumbnail.png)](http://bl.ocks.org/mbostock/6216724)
+[![4560481](http://bl.ocks.org/mbostock/raw/4560481/thumbnail.png)](http://bl.ocks.org/mbostock/4560481)
+[![4565798](http://bl.ocks.org/mbostock/raw/4565798/thumbnail.png)](http://bl.ocks.org/mbostock/4565798)
+[![4349545](http://bl.ocks.org/mbostock/raw/4349545/thumbnail.png)](http://bl.ocks.org/mbostock/4349545)
+[![4349509](http://bl.ocks.org/mbostock/raw/4349509/thumbnail.png)](http://bl.ocks.org/mbostock/4349509)
+[![4343214](http://bl.ocks.org/mbostock/raw/4343214/thumbnail.png)](http://bl.ocks.org/mbostock/4343214)
+
 <a name="brush" href="#wiki-brush">#</a> d3.svg.<b>brush</b>()
 
 Constructs a new brush with no default *x*- and *y*-scale, and an empty extent.
 
 <a name="_brush" href="#wiki-_brush">#</a> <b>brush</b>(<i>selection</i>)
 
-Draws or redraws this brush into the specified *selection* of elements. The brush may be drawn into multiple elements simultaneously, but note that these brushes would share the same backing extent; typically, a brush is drawn into only one element at a time.
-
-The *selection* can also be a [transition](Transitions); however, the brush does not yet support automatic transitions, so the redraw will happen instantaneously. In a subsequent release, the brush will smoothly transition to the new extent when redrawn after the [extent](#wiki-brush_extent) is set.
+Draws or redraws this brush into the specified *selection* of elements. The brush may be drawn into multiple elements simultaneously, but note that these brushes would share the same backing extent; typically, a brush is drawn into only one element at a time. The *selection* can also be a [transition](Transitions), in which case the brush will perform an [automatic transition](http://bl.ocks.org/mbostock/6216724). Use [brush.event](#wiki-brush_event) to dispatch brush events during the transition for animated brushing.
 
 <a name="brush_x" href="#wiki-brush_x">#</a> brush.<b>x</b>([<i>scale</i>])
 
@@ -22,11 +31,11 @@ Gets or sets the *y*-scale associated with the brush. If *scale* is specified, s
 
 <a name="brush_extent" href="#wiki-brush_extent">#</a> brush.<b>extent</b>([<i>values</i>])
 
-Gets or sets the current brush extent. If *values* is specified, sets the extent to the specified values and returns the brush; if *values* is not specified, returns the current extent. The definition of the extent depends on the associated scales. If both an *x*- and *y*-scale are available, then the extent is the two-dimensional array [‍[ *x0*, *y0* ], [ *x1*, *y1* ]], where *x0* and *y0* are the lower bounds of the extent, and *x1* and *y1* are the upper bounds of the extent. If only the *x*-scale is available, then the extent is defined as the one-dimensional array [ *x0*, *x1* ]; likewise, if only the *y*-scale is available, then the extent is [ *y0*, *y1* ]. If neither scale is available, then the extent is null.
+Gets or sets the current brush extent. If *values* is specified, sets the extent to the specified values and returns the brush; if *values* is not specified, returns the current extent. The definition of the extent depends on the associated scales. If both an *x*- and *y*-scale are available, then the extent is the two-dimensional array [‍​[<i>x0</i>, <i>y0</i>], [<i>x1</i>, <i>y1</i>]​], where *x0* and *y0* are the lower bounds of the extent, and *x1* and *y1* are the upper bounds of the extent. If only the *x*-scale is available, then the extent is defined as the one-dimensional array [<i>x0</i>, <i>x1</i>]; likewise, if only the *y*-scale is available, then the extent is [<i>y0</i>, <i>y1</i>]. If neither scale is available, then the extent is null.
 
 When the extent is set to *values*, the resulting extent is preserved exactly. However, as soon as the brush is moved by the user (on mousemove following a mousedown), then the extent must be recomputed by calling [scale.invert](Quantitative-Scales#wiki-linear_invert). Note that the values may be slightly imprecise due to the limited precision of pixels.
 
-Note that this does not automatically redraw the brush or dispatch any events to listeners. To redraw the brush, call [brush](#wiki-_brush) on a selection or transition.
+Note that this does not automatically redraw the brush or dispatch any events to listeners. To redraw the brush, call [brush](#wiki-_brush) on a selection or transition; to dispatch events, use [brush.event](#wiki-brush_event).
 
 <a name="brush_clamp" href="#wiki-brush_clamp">#</a> brush.<b>clamp</b>([<i>clamp</i>])
 
@@ -44,8 +53,12 @@ Returns true if and only if the brush extent is empty. When a brush is created, 
 
 Gets or sets the *listener* for the specified event *type*. Brushes support three types of events:
 
-* brushstart - on mousedown
-* brush - on mousemove, if the brush extent has changed
-* brushend - on mouseup
+* _brushstart_ - on mousedown
+* _brush_ - on mousemove, if the brush extent has changed
+* _brushend_ - on mouseup
 
 Note that when clicking on the background, a mousedown also triggers a "brush" event, since the brush extent is immediately cleared to start a new extent.
+
+<a name="brush_event" href="#wiki-brush_event">#</a> brush.<b>event</b>(<i>selection</i>)
+
+If *selection* is a selection, immediately dispatches a brush gesture to registered listeners, as the three event sequence _brushstart_, _brush_ and _brushend_. This can be useful in triggering listeners after setting the [brush extent](#wiki-brush_extent) programatically. If *selection* is a transition, registers the appropriate tweens so that the brush dispatches events over the course of the transition: a _brushstart_ event when the transition starts from the previously-set extent, _brush_ events for each tick of the transition, and finally a _brushend_ event when the transition ends. Note that the transition will be [interrupted](Selections#wiki-interrupt) if the user starts brushing before the transition ends.

@@ -169,7 +169,7 @@ Welcome to the **D3 gallery**! Feel free to add links to your work! More example
     </td>
   </tr>
   <tr>
-    <td>GitHub Visualizer<br/><a href="http://artzub.com/ghv/#repo=d3&climit=100&user=mbostock&run"><img src="https://raw.github.com/artzub/GitHubCodeSwarm/master/ss_d3.png" width="200"></a></td>
+    <td>GitHub Visualizer<br/><a href="http://artzub.com/ghv/#repo=d3&climit=100&user=mbostock&run"><img src="https://f.cloud.github.com/assets/134249/1274358/39cb552a-2d96-11e3-9936-c892a2f81bb6.gif" width="200"></a></td>
     <td>WorldBank Contract Awards<br/><a href="http://artzub.com/d3/wbca/"><img src="http://img442.imageshack.us/img442/4673/g1k.png" width="200"></a></td>
     <td>Site or blog concept browser<br/><a href="http://xliberation.com/googlecharts/d3concept.html"><img src="http://xliberation.com/googlecharts/1774.png" width="200"></a></td>
     <td>Global power structure<br/><a href="http://WhoDoTheyServe.com"><img src="http://dizzib.github.io/wdts/asset/d3-thumb-200x200.png" width="200"></a></td>
@@ -197,6 +197,11 @@ Welcome to the **D3 gallery**! Feel free to add links to your work! More example
     <td>Bullet Charts<br><a href="http://bl.ocks.org/CodeXmonk/6112167"><img src="https://gist.github.com/CodeXmonk/6112167/raw/bbd3c9b608ff8123c6664d1bf9a850dcc9ca1065/thumbnail.png" width="202"></a></td>
     <td>Arc Axis<br><a href="http://bl.ocks.org/metormote/6392996"><img src="http://bl.ocks.org/metormote/raw/6392996/thumbnail.png" width="202"></a></td>
     <td>Bar chart with tooltips<br><a href="http://bl.ocks.org/Caged/6476579"><img src="http://bl.ocks.org/Caged/raw/6476579/thumbnail.png" width="202"></a></td>
+  </tr>
+  <tr>
+    <td>Tokyo Wind Map<br><a href="http://air.nullschool.net"><img src="https://raw.github.com/wiki/cambecc/air/tokyowind.png" width="202"></a></td>
+    <td>Dependency Wheel<br><a href="http://redotheweb.com/DependencyWheel/"><img src="http://redotheweb.com/DependencyWheel/img/dependency_chord.gif" width="202"></a></td>
+    <td>60 years of french first names<br><a href="http://dataaddict.fr/prenoms/"><img src="http://dataaddict.fr/wp-content/uploads/2013/06/prenom_img_home.png" width="202"></a></td>
   </tr>
 </table>
 
@@ -252,11 +257,12 @@ Welcome to the **D3 gallery**! Feel free to add links to your work! More example
     <td>Spline Interpolation<br><a href="http://bl.ocks.org/mbostock/4342190"><img src="http://bl.ocks.org/mbostock/raw/4342190/thumbnail.png" width="202"></a></td>
     <td>Dispatching Events<br><a href="http://bl.ocks.org/mbostock/5872848"><img src="http://bl.ocks.org/mbostock/raw/5872848/thumbnail.png" width="202"></a></td>
     <td>Better force layout selection<br><a href="http://bl.ocks.org/couchand/6420534"><img src="https://gist.github.com/couchand/6420534/raw/84a16303101dbe8adc0ecc298471d95ebac4356e/thumbnail.png" width="200"></a></td>
-<td></td>
+<td>v45 web theme using SVG<br><a href="http://twistedhardware.github.io/theme-v45"><img src="http://twistedhardware.github.io/theme-v45/images/v45_snap_small.jpg" width="200"></a></td>
   </tr>
 </table>
 
 ## Examples
+* [50 Years of Change (map, matrix, and block bar chart)] (http://50yearsofchange.com/) - Erin Hamilton, Rashauna Mead, and Vanessa Knoppke-Wetzel, UW-Madison
 * [Hurricane #Sandy Twitter DataViz] (http://geo-odyssey.com/links/sandy/) - Chris Cantey, Caroline Rose, Morgan Jarocki, UW-Madison
 * [Distribution of Grant Awards in Fiscal Year 2013](http://www.visualizing.org/sprint/launch/50407), ([github](https://github.com/artzub/wbgds/tree/v23)), [global-development-sprint version 23](http://www.visualizing.org/sprint/global-development-sprint) - [Artem Zubkov] (https://github.com/artzub)
 * [Commuting Scales, Lausanne Campus commuters] (http://choros.ch/cs/) - Boris Beaude and Luc Guillemot
@@ -639,6 +645,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Chord Layout Transitions](http://fleetinbeing.net/d3e/chord.html)
 * [Co-Authors Chords] (http://www.rjbaxley.com/p/publications.html)
 * [Visualizing Overlapping Sets] (http://radialsets.org) - [Bernd Landauer] (http://syrenio.com/)
+* [Visualizing Package Dependencies](http://redotheweb.com/DependencyWheel/)
 
 #### Maps
 
@@ -671,7 +678,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Hexbins in Leaflet](http://bl.ocks.org/mbostock/5669650)
 * [Interactive svg map using D3 circles and transitions] (http://www.incont.ro/infografice/judet-bogat-judet-sarac-unde-se-castiga-cei-mai-multi-bani-in-romania-si-in-ce-domeniu.html) - Vlad Moldoveanu
 * [ZipDecode](http://www.somebits.com/zipdecode-js/) - Nelson Minar (after Ben Fry)
-* [Interactive choropleth: San Francisco voter turnout and the 1989 earthquake](http://www.polsci.ucsb.edu/faculty/glasgow/research/d3/sfintmap.html) - Garrett Glasgow
+* [Interactive choropleth: San Francisco voter turnout and the 1989 earthquake](http://www.polsci.ucsb.edu/faculty/glasgow/research/d3/sfturnout.html) - Garrett Glasgow
 * [Visualizing transit data](http://busrac.es)
 * [Asia's Deadliest Conflicts (interactive map with timeline)](http://conflictstudy.asiafoundation.org/)
 * [All 2012 US flights from Google Fusion](http://xliberation.com/googlecharts/d3flights.html)
@@ -745,11 +752,9 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Chernoff faces, Fisheye, Geodesic grid, Hive plot, Horizon chart, Sankey diagram, ](https://github.com/d3/d3-plugins)
 * [Parallel Sets](https://github.com/jasondavies/d3-parsets)
 * [Word Cloud](https://github.com/jasondavies/d3-cloud/blob/master/d3.layout.cloud.js)
-* [NVD3](http://nvd3.org/)
 * [MathJax label](http://bl.ocks.org/mbostock/3391642)
 * [Simple table](http://jsfiddle.net/christopheviau/v6VMf/)
 * [Legend](http://bl.ocks.org/mbostock/3918369)
-* [Dc.js](http://nickqizhu.github.com/dc.js/)
 * [Simple Reusable Bar Chart](http://jsfiddle.net/johnwun/8hSGP/)
 * [Polygonal Lasso Selection](http://bl.ocks.org/mbostock/3732612)
 * [Floor Plan Map](http://dciarletta.github.com/d3-floorplan/)
@@ -859,7 +864,11 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 
 #### Libraries
 
+* [Dc.js](http://nickqizhu.github.com/dc.js/)
+* [NVD3](http://nvd3.org/)
+* [Dimple](http://dimplejs.org/)
 * [Cubism.js: Time Series Visualization](http://square.github.com/cubism/)
+* [Crossfilter](http://square.github.com/crossfilter/)
 * [Rickshaw: JavaScript toolkit for creating interactive real-time graphs](https://github.com/shutterstock/rickshaw)
 * [Dynamic Visualization LEGO](https://github.com/vogievetsky/DVL)
 * [xCharts: a D3-based library for building custom charts and graphs](http://tenxer.github.com/xcharts/)

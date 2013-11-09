@@ -6,13 +6,14 @@ A flexible force-directed graph layout implementation using position [Verlet int
 
 Some fun examples:
 
-* [divergent forces](http://bl.ocks.org/1021841)
-* [multiple foci](http://bl.ocks.org/1021953)
-* [graph constructor](http://bl.ocks.org/929623)
-* [force-directed tree](http://bl.ocks.org/1062288)
-* [force-directed symbols](http://bl.ocks.org/1062383)
-* [force-directed images and labels](http://bl.ocks.org/950642)
-* [force-directed states](http://bl.ocks.org/1073373)
+* [divergent forces](http://bl.ocks.org/mbostock/1021841)
+* [multiple foci](http://bl.ocks.org/mbostock/1021953)
+* [graph constructor](http://bl.ocks.org/mbostock/929623)
+* [force-directed tree](http://bl.ocks.org/mbostock/1062288)
+* [force-directed symbols](http://bl.ocks.org/mbostock/1062383)
+* [force-directed images and labels](http://bl.ocks.org/mbostock/950642)
+* [force-directed states](http://bl.ocks.org/mbostock/1073373)
+* [sticky force layout](http://bl.ocks.org/mbostock/3750558)
 
 Like other classes in D3, layouts follow the method chaining pattern where setter methods return the layout itself, allowing multiple setters to be invoked in a concise statement. Unlike some of the other layout implementations which are stateless, the force layout keeps a reference to the associated nodes and links internally; thus, a given force layout instance can only be used with a single dataset.
 
@@ -30,11 +31,11 @@ var force = d3.layout.force()
     .start();
 ```
 
-Note that, like D3's other layouts, the force-directed layout doesn't mandate a particular visual representation. Most commonly, nodes are mapped to SVG circle elements, and links are mapped to SVG line elements. But you might also display nodes as [symbols](http://bl.ocks.org/1062383) or [images](http://bl.ocks.org/950642).
+Note that, like D3's other layouts, the force-directed layout doesn't mandate a particular visual representation. Most commonly, nodes are mapped to SVG circle elements, and links are mapped to SVG line elements. But you might also display nodes as [symbols](http://bl.ocks.org/mbostock/1062383) or [images](http://bl.ocks.org/mbostock/950642).
 
 <a name="size" href="Force-Layout#wiki-size">#</a> force.<b>size</b>([<i>size</i>])
 
-If *size* is specified, sets the available layout size to the specified two-element array of numbers representing *x* and *y*. If *size* is not specified, returns the current size, which defaults to 1×1. The size affects two aspects of the force-directed layout: the gravitational center, and the initial random position. The center of gravity is simply [*x* / 2, *y* / 2]. When nodes are added to the force layout, if they do not have *x* and *y* attributes already set, then these attributes are initialized using a uniform random distribution in the range [0, *x*] and [0, *y*], respectively.
+If *size* is specified, sets the available layout size to the specified two-element array of numbers representing *x* and *y*. If *size* is not specified, returns the current size, which defaults to 1×1. The size affects two aspects of the force-directed layout: the gravitational center, and the initial random position. The center of gravity is simply [ *x* / 2, *y* / 2 ]. When nodes are added to the force layout, if they do not have *x* and *y* attributes already set, then these attributes are initialized using a uniform random distribution in the range [0, *x*] and [0, *y*], respectively.
 
 <a name="linkDistance" href="Force-Layout#wiki-linkDistance">#</a> force.<b>linkDistance</b>([<i>distance</i>])
 
@@ -179,8 +180,15 @@ The "end" event is dispatched when the simulations internal alpha cooling parame
 
 <a name="drag" href="Force-Layout#wiki-drag">#</a> force.<b>drag</b>()
 
-Bind a behavior to nodes to allow interactive dragging. Use this in conjunction with the [call](Selections#wiki-call) operator on the nodes; for example, say `node.call(force.drag)` on initialization. The drag event sets the *fixed* attribute of nodes on mouseover, such that as soon as the mouse is over a node, it stops moving. Fixing on mouseover, rather than on mousedown, makes it easier to catch moving nodes. When a mousedown event is received, and on each subsequent mousemove until mouseup, the node center is set to the current mouse position. In addition, each mousemove triggers a [resume](Force-Layout#wiki-resume) of the force layout, reheating the simulation. This behavior also supports touch events for iOS.
+Bind a behavior to nodes to allow interactive dragging, either using the mouse or touch. Use this in conjunction with the [call](Selections#wiki-call) operator on the nodes; for example, say `node.call(force.drag)` on initialization. The drag event sets the *fixed* attribute of nodes on mouseover, such that as soon as the mouse is over a node, it stops moving. Fixing on mouseover, rather than on mousedown, makes it easier to catch moving nodes. When a mousedown event is received, and on each subsequent mousemove until mouseup, the node center is set to the current mouse position. In addition, each mousemove triggers a [resume](Force-Layout#wiki-resume) of the force layout, reheating the simulation. If you want dragged nodes to remain fixed after dragging, set the *fixed* attribute to true on _dragstart_, as in the [sticky force layout](http://bl.ocks.org/mbostock/3750558) example.
 
-Implementation note: the mousemove and mouseup event listeners are registered on the current window, such that when the user starts dragging a node, they can continue to drag the node even if the mouse leaves the window. Each event listener uses the "force" namespace, so as to avoid collision with other event listeners you may wish to bind to nodes or to the window. If a node is moved by the drag behavior, the subsequent click event that would be triggered by the final mouseup is captured and stopped from propagating. This allows you to register click event handlers on nodes that will only be triggered if nodes are clicked *without* dragging. 
+Implementation note: the mousemove and mouseup event listeners are registered on the current window, such that when the user starts dragging a node, they can continue to drag the node even if the mouse leaves the window. Each event listener uses the "force" namespace, so as to avoid collision with other event listeners you may wish to bind to nodes or to the window. If a node is moved by the drag behavior, the subsequent click event that would be triggered by the final mouseup is captured and the default behavior prevented. If you register a click event listener, you can ignore these clicks on drag by seeing if the default behavior was prevented:
 
-Warning: Behaviour changed since v3.2.2, [TBD if it's a bug or docu needs update](https://github.com/mbostock/d3/pull/1341).
+```js
+selection.on("click", function(d) {
+  if (d3.event.defaultPrevented) return; // ignore drag
+  otherwiseDoAwesomeThing();
+});
+```
+
+See the [collapsible force layout](http://bl.ocks.org/mbostock/1093130) and [divergent forces](http://bl.ocks.org/mbostock/1021841) for examples.

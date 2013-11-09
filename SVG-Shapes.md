@@ -163,7 +163,7 @@ svg.selectAll("path")
     .attr("d", function(d) { return line.tension(d)(data); });
 ```
 
-In this example (see the [live version](http://bl.ocks.org/1016220)), the tension is set before each invocation of the line generator, thus resulting in lines with the same data but different paths.
+In this example (see the [live version](http://bl.ocks.org/mbostock/1016220)), the tension is set before each invocation of the line generator, thus resulting in lines with the same data but different paths.
 
 <a name="line_defined" href="#wiki-line_defined">#</a> line.<b>defined</b>([<i>defined</i>])
 
@@ -369,7 +369,7 @@ function outerRadius(d) {
 }
 ```
 
-Typically, a *outerRadius*-accessor is specified because the input data is in a different format, because you want to apply a [[scale|Quantitative Scales]], or because you want to specify a constant inner radius for a donut chart.
+Typically, a *outerRadius*-accessor is specified because the input data is in a different format, because you want to apply a [[scale|Quantitative Scales]], or because you want to specify a constant outer radius for a donut chart.
 
 The *outerRadius*-accessor is invoked in the same manner as other value functions in D3. The function is passed two arguments, the current datum (d) and the current index (i). It is also possible to specify the *outerRadius*-accessor as a constant rather than a function.
 

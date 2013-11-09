@@ -5,22 +5,22 @@ Please feel free to add links to your work!
 ### Introductions & Core Concepts
 
 * [Introduction](http://mbostock.github.com/d3/)
+* [Let’s Make a Bar Chart, Parts I](http://bost.ocks.org/mike/bar/) & [II](http://bost.ocks.org/mike/bar/2/)
 * [Three Little Circles](http://mbostock.github.com/d3/tutorial/circle.html)
 * [Thinking with Joins](http://bost.ocks.org/mike/join/)
 * [How Selections Work](http://bost.ocks.org/mike/selection/)
-* [General Update Pattern, Parts I](http://bl.ocks.org/3808218), [II](http://bl.ocks.org/3808221) & [III](http://bl.ocks.org/3808234)
+* [General Update Pattern, Parts I](http://bl.ocks.org/mbostock/3808218), [II](http://bl.ocks.org/mbostock/3808221) & [III](http://bl.ocks.org/mbostock/3808234)
 * [Nested Selections](http://bost.ocks.org/mike/nest/)
 * [Object Constancy](http://bost.ocks.org/mike/constancy/)
 * [Working with Transitions](http://bost.ocks.org/mike/transition/)
 * [D3 Tutorials](http://alignedleft.com/tutorials/d3/) - Scott Murray
 * [Try D3 Now](http://christopheviau.com/d3_tutorial/) - Christophe Viau
 * [D3 for Mere Mortals](http://www.recursion.org/d3-for-mere-mortals/) - Luke Francl
+* [D3, Conceptually](http://code.hazzens.com/d3tut/) - Mikey Levine
 * [Introduction to D3](http://dealloc.me/2011/06/24/d3-is-not-a-graphing-library.html) - Justin Palmer
 * [D3.js experiments in the console](http://www.ultrasaurus.com/sarahblog/2012/03/d3-js-experiments-in-the-console/) - Sarah Allen
 * [Creating Basic Charts using d3.js](http://www.verisi.com/resources/d3-tutorial-basic-charts.htm) - Ben Lorica
 * [Get dirty with data using d3.js](http://2011.12devsofxmas.co.uk/2012/01/data-visualisation/) - Clinton Montague
-* [A Bar Chart, Part 1](http://mbostock.github.com/d3/tutorial/bar-1.html)
-* [A Bar Chart, Part 2](http://mbostock.github.com/d3/tutorial/bar-2.html)
 * [For Protovis Users](http://mbostock.github.com/d3/tutorial/protovis.html)
 * [Manipulating data like a boss with d3](http://www.jeromecukier.net/blog/2012/05/28/manipulating-data-like-a-boss-with-d3/) - Jerome Cukier
 * [Creating Animations and Transitions With D3](http://blog.visual.ly/creating-animations-and-transitions-with-d3-js/) - Jerome Cukier
@@ -30,7 +30,6 @@ Please feel free to add links to your work!
 * [Learn how to make Data Visualizations with D3.js](http://www.dashingd3js.com/) - Dashingd3js
 * [Introduction to d3.js and data-driven visualizations](http://www.skillshare.com/Introduction-to-d3js-and-data-driven-visualizations/1912580409) - Kenny Peng
 * [http://nowherenearithaca.blogspot.com/2012/06/annotating-d3-example-with-docco.html](http://nowherenearithaca.github.com/empires/empires.html) - Brad Flyon
-* [D3, Conceptually](http://code.hazzens.com/d3tut/) - Mikey Levine
 * [D3.js Tips and Tricks Blog](http://www.d3noob.org/) and [pdf book version](https://leanpub.com/D3-Tips-and-Tricks) and [read full text online](https://leanpub.com/D3-Tips-and-Tricks/read) - D3noob
 * [Introduction to D3.js Geo](http://hashbang.co.nz/blog/2013/2/25/d3_js_geo_fun) - Graham Jenson
 * [learning D3.js(2)(Chinese)](http://www.civn.cn/p/12402.html) - jtyjty99999
@@ -38,8 +37,11 @@ Please feel free to add links to your work!
 * [First glance on D3.js (codecademy course)](http://www.codecademy.com/courses/web-beginner-en-kcP9b) - Jiecheng
 * [Creating Interactive Charts with D3.js](http://blog.ilukwe.com/post/52094586400/creating-interactive-charts-with-d3-js) - Anthony Ilukwe
 * [A simple walkthrough of D3's enter-update-exit Data Pattern with Google Maps](http://informatics.unep-wcmc.org/blog/blog/2013/06/18/a-simple-walkthrough-of-d3-s-enter-update-exit-data-pattern-with-google-maps/) - Decio Battaglia
+* [How to handle dynamic JSON Data (enter/exit)](http://pothibo.com/2013/09/d3-js-how-to-handle-dynamic-json-data/) - Pier-Olivier Thibault
 * [Understanding Selections](http://prcweb.co.uk/lab/selection/) - Peter Cook
 * [Visualize with d3js](http://hsilomedus.me/wp-content/uploads/javadayd3/index.html) - Pance Cavkovski
+* [Drawing a many-to-many relationship with a simple blog-post-tag example](http://vijayrc.com/vectorclocks/vrc/post/d3) - Vijay Chakravarthy
+* [Rapid D3.js Tutorials](http://www.youtube.com/watch?v=xMSykYiq3SY&list=PLRJOPJMJE3OTcg5TNV6ZdbIDbFITu2OXu) - Phuoc Do of [vida.io](http://vida.io)
 
 ### Specific Techniques
 
@@ -99,9 +101,11 @@ Also checkout [D3.js on Hacker Notes](http://www.thehackernotes.com/mbostock/d3)
 * [NYC D3.js](http://www.meetup.com/NYC-D3-JS/)
 * [London d3.js User Group] (http://lanyrd.com/series/london-d3-js/)
 * [Boston d3.js User Group](http://www.meetup.com/Boston-d3-js-User-Group/)
+* [Berlin Visualization Group](http://www.meetup.com/Data-Visualization-Berlin/)
 
 ## Publications
 
 * [[D3: Data-Driven Documents|http://vis.stanford.edu/papers/d3]]<br>Michael Bostock, Vadim Ogievetsky, Jeffrey Heer<br>*IEEE Trans. Visualization & Comp. Graphics (Proc. InfoVis)*, 2011
 * [Getting Started with D3](http://shop.oreilly.com/product/0636920025429.do)<br>Mike Dewar, O'Reilly Media, June 2012
 * [Interactive Data Visualization for the Web](http://ofps.oreilly.com/titles/9781449339739/)<br>Scott Murray, O'Reilly Media, November 2012
+* [Data Visualization with d3.js](http://www.packtpub.com/data-visualization-with-d3js/book)<br>Swizec Teller, Packt Publishing, October 2013

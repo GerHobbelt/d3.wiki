@@ -20,7 +20,7 @@ By default, most browsers do not allow cross-domain requests. To [enable cross-d
 
 <a name="d3_xhr" href="#wiki-d3_xhr">#</a> d3.<b>xhr</b>(<i>url</i>[, <i>mimeType</i>][, <i>callback</i>])
 
-Creates an asynchronous request for specified *url*. An optional *mime type* may be specified as the second argument, such as "text/plain". If a *callback* is specified, the request is immediately issued with the GET method and the callback is invoked asynchronously when the resource is loaded or the request fails; the callback is invoked with two arguments: the error, if any, and the XMLHttpRequest object. The response object is undefined if an error occurs. If no callback is specified, the returned request can be issued using [xhr.get](#wiki-get), [xhr.post](#wiki-post) or similar, and handled using [xhr.on](#wiki-on).
+Creates an asynchronous request for specified *url*. An optional *mime type* may be specified as the second argument, such as "text/plain". If a *callback* is specified, the request is immediately issued with the GET method and the callback is invoked asynchronously when the resource is loaded or the request fails; the callback is invoked with two arguments: the error, if any, and the XMLHttpRequest object representing the response. The response is undefined if an error occurs. If the response has an unsuccessful status code, the error is the XMLHttpRequest object. If no callback is specified, the returned request can be issued using [xhr.get](#wiki-get), [xhr.post](#wiki-post) or similar, and handled using [xhr.on](#wiki-on).
 
 <a name="header" href="#wiki-header">#</a> xhr.<b>header</b>(<i>name</i>[, <i>value</i>])
 
@@ -58,9 +58,10 @@ Aborts this request, if it is currently in-flight. See [XMLHttpRequest’s abort
 
 Adds or removes an event *listener* to this request for the specified *type*. The type must be one of the following:
 
-* progress - to monitor the [progress of the request](http://www.w3.org/TR/progress-events/).
-* load - when the request completes successfully.
-* error - when the request completes unsuccessfully; this includes 4xx and 5xx response codes.
+* _beforestart_ - before the request is sent, to allow custom headers and the like to be set.
+* _progress_ - to monitor the [progress of the request](http://www.w3.org/TR/progress-events/).
+* _load_ - when the request completes successfully.
+* _error_ - when the request completes unsuccessfully; this includes 4xx and 5xx response codes.
 
 If an event listener was already registered for the same type, the existing listener is removed before the new listener is added. To register multiple listeners for the same event type, the type may be followed by an optional namespace, such as "load.foo" and "load.bar". To remove a listener, pass null as the listener.
 

@@ -26,6 +26,7 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 * [[selection.order|Selections#wiki-order]] - reorders elements in the document to match the selection.
 * [[selection.on|Selections#wiki-on]] - add or remove event listeners for interaction.
 * [[selection.transition|Selections#wiki-transition]] - start a transition on the selected elements.
+* [selection.interrupt](Selections#wiki-interrupt) - immediately interrupt the current transition, if any.
 * [[selection.each|Selections#wiki-each]] - call a function for each selected element.
 * [[selection.call|Selections#wiki-call]] - call a function passing in the current selection.
 * [[selection.empty|Selections#wiki-empty]] - returns true if the selection is empty.
@@ -38,45 +39,46 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 * [[d3.mouse|Selections#wiki-d3_mouse]] - gets the mouse position relative to a specified container.
 * [[d3.touches|Selections#wiki-d3_touches]] - gets the touch positions relative to a specified container.
 
-### [[Transitions]]
+### [Transitions](Transitions)
 
-* [[d3.transition|Transitions#wiki-d3_transition]] - start an animated transition.
-* [[transition.delay|Transitions#wiki-delay]] - specify per-element delay in milliseconds.
-* [[transition.duration|Transitions#wiki-duration]] - specify per-element duration in milliseconds.
-* [[transition.ease|Transitions#wiki-ease]] - specify transition easing function.
-* [[transition.attr|Transitions#wiki-attr]] - smoothly transition to the new attribute value.
-* [[transition.attrTween|Transitions#wiki-attrTween]] - smoothly transition between two attribute values.
-* [[transition.style|Transitions#wiki-style]] - smoothly transition to the new style property value.
-* [[transition.styleTween|Transitions#wiki-styleTween]] - smoothly transition between two style property values.
-* [[transition.text|Transitions#wiki-text]] - set the text content when the transition starts.
-* [[transition.tween|Transitions#wiki-tween]] - specify a custom tween operator to run as part of the transition.
-* [[transition.select|Transitions#wiki-select]] - start a transition on a descendant element for each selected element.
-* [[transition.selectAll|Transitions#wiki-selectAll]] - start a transition on multiple descendants for each selected element.
-* [[transition.filter|Transitions#wiki-filter]] - filter a transition based on data.
-* [[transition.transition|Transitions#wiki-transition]] - when this transition ends, start another one on the same elements.
-* [[transition.remove|Transitions#wiki-remove]] - remove selected elements at the end of a transition.
+* [d3.transition](Transitions#wiki-d3_transition) - start an animated transition.
+* [transition.delay](Transitions#wiki-delay) - specify per-element delay in milliseconds.
+* [transition.duration](Transitions#wiki-duration) - specify per-element duration in milliseconds.
+* [transition.ease](Transitions#wiki-ease) - specify transition easing function.
+* [transition.attr](Transitions#wiki-attr) - smoothly transition to the new attribute value.
+* [transition.attrTween](Transitions#wiki-attrTween) - smoothly transition between two attribute values.
+* [transition.style](Transitions#wiki-style) - smoothly transition to the new style property value.
+* [transition.styleTween](Transitions#wiki-styleTween) - smoothly transition between two style property values.
+* [transition.text](Transitions#wiki-text) - set the text content when the transition starts.
+* [transition.tween](Transitions#wiki-tween) - specify a custom tween operator to run as part of the transition.
+* [transition.select](Transitions#wiki-select) - start a transition on a descendant element for each selected element.
+* [transition.selectAll](Transitions#wiki-selectAll) - start a transition on multiple descendants for each selected element.
+* [transition.filter](Transitions#wiki-filter) - filter a transition based on data.
+* [transition.transition](Transitions#wiki-transition) - when this transition ends, start another one on the same elements.
+* [transition.remove](Transitions#wiki-remove) - remove selected elements at the end of a transition.
 * [transition.empty](Transitions#wiki-empty) - returns true if the transition is empty.
 * [transition.node](Transitions#wiki-node) - returns the first node in the transition.
 * [transition.size](Transitions#wiki-size) - returns the number of elements in the selection.
-* [[transition.each|Transitions#wiki-each]] - add a listener for transition end events.
-* [[transition.call|Transitions#wiki-call]] - call a function passing in the current transition.
-* [[d3.ease|Transitions#wiki-d3_ease]] - customize transition timing.
-* [[ease|Transitions#wiki-_ease]] - a parametric easing function.
-* [[d3.timer|Transitions#wiki-d3_timer]] - start a custom animation timer.
-* [[d3.timer.flush|Transitions#wiki-d3_timer_flush]] - immediately execute any zero-delay timers.
-* [[d3.interpolate|Transitions#wiki-d3_interpolate]] - interpolate two values.
-* [[interpolate|Transitions#wiki-_interpolate]] - a parametric interpolation function.
-* [[d3.interpolateNumber|Transitions#wiki-d3_interpolateNumber]] - interpolate two numbers.
-* [[d3.interpolateRound|Transitions#wiki-d3_interpolateRound]] - interpolate two integers.
-* [[d3.interpolateString|Transitions#wiki-d3_interpolateString]] - interpolate two strings.
-* [[d3.interpolateRgb|Transitions#wiki-d3_interpolateRgb]] - interpolate two RGB colors.
-* [[d3.interpolateHsl|Transitions#wiki-d3_interpolateHsl]] - interpolate two HSL colors.
-* [[d3.interpolateLab|Transitions#wiki-d3_interpolateLab]] - interpolate two L\*a\*b\* colors.
-* [[d3.interpolateHcl|Transitions#wiki-d3_interpolateHcl]] - interpolate two HCL colors.
-* [[d3.interpolateArray|Transitions#wiki-d3_interpolateArray]] - interpolate two arrays of values.
-* [[d3.interpolateObject|Transitions#wiki-d3_interpolateObject]] - interpolate two arbitrary objects.
-* [[d3.interpolateTransform|Transitions#wiki-d3_interpolateTransform]] - interpolate two 2D matrix transforms.
-* [[d3.interpolators|Transitions#wiki-d3_interpolators]] - register a custom interpolator.
+* [transition.each](Transitions#wiki-each) - add a listener for transition end events.
+* [transition.call](Transitions#wiki-call) - call a function passing in the current transition.
+* [d3.ease](Transitions#wiki-d3_ease) - customize transition timing.
+* [ease](Transitions#wiki-_ease) - a parametric easing function.
+* [d3.timer](Transitions#wiki-d3_timer) - start a custom animation timer.
+* [d3.timer.flush](Transitions#wiki-d3_timer_flush) - immediately execute any zero-delay timers.
+* [d3.interpolate](Transitions#wiki-d3_interpolate) - interpolate two values.
+* [interpolate](Transitions#wiki-_interpolate) - a parametric interpolation function.
+* [d3.interpolateNumber](Transitions#wiki-d3_interpolateNumber) - interpolate two numbers.
+* [d3.interpolateRound](Transitions#wiki-d3_interpolateRound) - interpolate two integers.
+* [d3.interpolateString](Transitions#wiki-d3_interpolateString) - interpolate two strings.
+* [d3.interpolateRgb](Transitions#wiki-d3_interpolateRgb) - interpolate two RGB colors.
+* [d3.interpolateHsl](Transitions#wiki-d3_interpolateHsl) - interpolate two HSL colors.
+* [d3.interpolateLab](Transitions#wiki-d3_interpolateLab) - interpolate two L\*a\*b\* colors.
+* [d3.interpolateHcl](Transitions#wiki-d3_interpolateHcl) - interpolate two HCL colors.
+* [d3.interpolateArray](Transitions#wiki-d3_interpolateArray) - interpolate two arrays of values.
+* [d3.interpolateObject](Transitions#wiki-d3_interpolateObject) - interpolate two arbitrary objects.
+* [d3.interpolateTransform](Transitions#wiki-d3_interpolateTransform) - interpolate two 2D matrix transforms.
+* [d3.interpolateZoom](Transitions#wiki-d3_interpolateZoom) - zoom and pan between two points smoothly.
+* [d3.interpolators](Transitions#wiki-d3_interpolators) - register a custom interpolator.
 
 ### [[Working with Arrays|Arrays]]
 
@@ -97,6 +99,7 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 * [[d3.permute|Arrays#wiki-d3_permute]] - reorder an array of elements according to an array of indexes.
 * [[d3.zip|Arrays#wiki-d3_zip]] - transpose a variable number of arrays.
 * [[d3.transpose|Arrays#wiki-d3_transpose]] - transpose an array of arrays.
+* [[d3.pairs|Arrays#wiki-d3_pairs]] - returns an array of adjacent pairs of elements.
 * [[d3.keys|Arrays#wiki-d3_keys]] - list the keys of an associative array.
 * [[d3.values|Arrays#wiki-d3_values]] - list the values of an associated array.
 * [[d3.entries|Arrays#wiki-d3_entries]] - list the key-value entries of an associative array.
@@ -365,21 +368,23 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 * [[axis.orient|SVG-Axes#wiki-orient]] - get or set the axis orientation.
 * [[axis.ticks|SVG-Axes#wiki-ticks]] - control how ticks are generated for the axis.
 * [[axis.tickValues|SVG-Axes#wiki-tickValues]] - specify tick values explicitly.
-* [[axis.tickSubdivide|SVG-Axes#wiki-tickSubdivide]] - optionally subdivide ticks uniformly.
 * [[axis.tickSize|SVG-Axes#wiki-tickSize]] - specify the size of major, minor and end ticks.
+* [[axis.innerTickSize|SVG-Axes#wiki-innerTickSize]] - specify the size of inner ticks.
+* [[axis.outerTickSize|SVG-Axes#wiki-outerTickSize]] - specify the size of outer ticks.
 * [[axis.tickPadding|SVG-Axes#wiki-tickPadding]] - specify padding between ticks and tick labels.
 * [[axis.tickFormat|SVG-Axes#wiki-tickFormat]] - override the tick formatting for labels.
 
-### [[Controls|SVG-Controls]]
+### [Controls](SVG-Controls)
 
-* [[d3.svg.brush|SVG-Controls#wiki-brush]] - click and drag to select one- or two-dimensional regions.
-* [[brush|SVG-Controls#wiki-_brush]] - creates or updates a brush for the given selection or transition.
-* [[brush.x|SVG-Controls#wiki-brush_x]] - get or set the brush’s x-scale.
-* [[brush.y|SVG-Controls#wiki-brush_y]] - get or set the brush’s y-scale.
-* [[brush.extent|SVG-Controls#wiki-brush_extent]] - get or set the brush’s extent.
-* [[brush.clear|SVG-Controls#wiki-brush_clear]] - reset the brush extent.
-* [[brush.empty|SVG-Controls#wiki-brush_empty]] - returns true if the brush extent is empty.
-* [[brush.on|SVG-Controls#wiki-brush_on]] - respond to events when the brush is moved.
+* [d3.svg.brush](SVG-Controls#wiki-brush) - click and drag to select one- or two-dimensional regions.
+* [brush](SVG-Controls#wiki-_brush) - apply a brush to the given selection or transition.
+* [brush.x](SVG-Controls#wiki-brush_x) - the brush’s <i>x</i>-scale, for horizontal brushing.
+* [brush.y](SVG-Controls#wiki-brush_y) - the brush’s <i>y</i>-scale, for vertical brushing.
+* [brush.extent](SVG-Controls#wiki-brush_extent) - the brush’s extent in zero, one or two dimensions.
+* [brush.clear](SVG-Controls#wiki-brush_clear) - reset the brush extent.
+* [brush.empty](SVG-Controls#wiki-brush_empty) - whether or not the brush extent is empty.
+* [brush.on](SVG-Controls#wiki-brush_on) - listeners for when the brush is moved.
+* [brush.event](SVG-Controls#wiki-brush_event) - dispatch brush events after setting the extent.
 
 ## [d3.time (Time)](Time)
 
@@ -472,15 +477,17 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 * [[chord.chords|Chord-Layout#wiki-chords]] - retrieve the computed chord angles.
 * [[chord.groups|Chord-Layout#wiki-groups]] - retrieve the computed group angles.
 
-### [[Cluster|Cluster-Layout]]
+### [Cluster](Cluster-Layout)
 
-* [[d3.layout.cluster|Cluster-Layout#wiki-cluster]] - cluster entities into a dendrogram.
-* [[cluster.sort|Cluster-Layout#wiki-sort]] - get or set the comparator function for sibling nodes.
-* [[cluster.children|Cluster-Layout#wiki-children]] - get or set the accessor function for child nodes.
-* [[cluster.nodes|Cluster-Layout#wiki-nodes]] - compute the cluster layout and return the array of nodes.
-* [[cluster.links|Cluster-Layout#wiki-links]] - compute the parent-child links between tree nodes.
-* [[cluster.separation|Cluster-Layout#wiki-separation]] - get or set the spacing function between neighboring nodes.
-* [[cluster.size|Cluster-Layout#wiki-size]] - get or set the layout size in *x* and *y*.
+* [d3.layout.cluster](Cluster-Layout#wiki-cluster) - cluster entities into a dendrogram.
+* [cluster](Cluster-Layout#wiki-_cluster) - alias for cluster.nodes.
+* [cluster.nodes](Cluster-Layout#wiki-nodes) - compute the cluster layout and return the array of nodes.
+* [cluster.links](Cluster-Layout#wiki-links) - compute the parent-child links between tree nodes.
+* [cluster.children](Cluster-Layout#wiki-children) - get or set the accessor function for child nodes.
+* [cluster.sort](Cluster-Layout#wiki-sort) - get or set the comparator function for sibling nodes.
+* [cluster.separation](Cluster-Layout#wiki-separation) - get or set the spacing function between neighboring nodes.
+* [cluster.size](Cluster-Layout#wiki-size) - get or set the layout size in *x* and *y*.
+* [cluster.nodeSize](Cluster-Layout#wiki-nodeSize) - specify a fixed size for each node.
 
 ### [[Force|Force-Layout]]
 
@@ -502,15 +509,16 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 * [[force.tick|Force-Layout#wiki-tick]] - run the layout simulation one step.
 * [[force.drag|Force-Layout#wiki-drag]] - bind a behavior to nodes to allow interactive dragging.
 
-### [[Hierarchy|Hierarchy-Layout]]
+### [Hierarchy](Hierarchy-Layout)
 
-* [[d3.layout.hierarchy|Hierarchy-Layout#wiki-hierarchy]] - derive a custom hierarchical layout implementation.
-* [[hierarchy.sort|Hierarchy-Layout#wiki-sort]] - get or set the comparator function for sibling nodes.
-* [[hierarchy.children|Hierarchy-Layout#wiki-children]] - get or set the accessor function for child nodes.
-* [[hierarchy.nodes|Hierarchy-Layout#wiki-nodes]] - compute the layout and return the array of nodes.
-* [[hierarchy.links|Hierarchy-Layout#wiki-links]] - compute the parent-child links between tree nodes.
-* [[hierarchy.value|Hierarchy-Layout#wiki-value]] - get or set the value accessor function.
-* [[hierarchy.revalue|Hierarchy-Layout#wiki-revalue]] - recompute the hierarchy values.
+* [d3.layout.hierarchy](Hierarchy-Layout#wiki-hierarchy) - derive a custom hierarchical layout implementation.
+* [hierarchy](Hierarchy-Layout#wiki-_hierarchy) - alias for hierarchy.nodes.
+* [hierarchy.nodes](Hierarchy-Layout#wiki-nodes) - compute the layout and return the array of nodes.
+* [hierarchy.links](Hierarchy-Layout#wiki-links) - compute the parent-child links between tree nodes.
+* [hierarchy.children](Hierarchy-Layout#wiki-children) - get or set the accessor function for child nodes.
+* [hierarchy.sort](Hierarchy-Layout#wiki-sort) - get or set the comparator function for sibling nodes.
+* [hierarchy.value](Hierarchy-Layout#wiki-value) - get or set the value accessor function.
+* [hierarchy.revalue](Hierarchy-Layout#wiki-revalue) - recompute the hierarchy values.
 
 ### [[Histogram|Histogram-Layout]]
 
@@ -524,24 +532,26 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 ### [Pack](Pack-Layout)
 
 * [d3.layout.pack](Pack-Layout#wiki-pack) - produce a hierarchical layout using recursive circle-packing.
-* [pack.sort](Pack-Layout#wiki-sort) - control the order in which sibling nodes are traversed.
-* [pack.children](Pack-Layout#wiki-children) - get or set the children accessor function.
+* [pack](Pack-Layout#wiki-_pack) - alias for pack.nodes.
 * [pack.nodes](Pack-Layout#wiki-nodes) - compute the pack layout and return the array of nodes.
 * [pack.links](Pack-Layout#wiki-links) - compute the parent-child links between tree nodes.
+* [pack.children](Pack-Layout#wiki-children) - get or set the children accessor function.
+* [pack.sort](Pack-Layout#wiki-sort) - control the order in which sibling nodes are traversed.
 * [pack.value](Pack-Layout#wiki-value) - get or set the value accessor used to size circles.
 * [pack.size](Pack-Layout#wiki-size) - specify the layout size in *x* and *y*.
 * [pack.radius](Pack-Layout#wiki-radius) - specify the node radius, rather than deriving it from value.
 * [pack.padding](Pack-Layout#wiki-padding) - specify the layout padding in (approximate) pixels.
 
-### [[Partition|Partition-Layout]]
+### [Partition](Partition-Layout)
 
-* [[d3.layout.partition|Partition-Layout#wiki-partition]] - recursively partition a node tree into a sunburst or icicle.
-* [[partition.sort|Partition-Layout#wiki-sort]] - control the order in which sibling nodes are traversed.
-* [[partition.children|Partition-Layout#wiki-children]] - get or set the children accessor function.
-* [[partition.nodes|Partition-Layout#wiki-nodes]] - compute the partition layout and return the array of nodes.
-* [[partition.links|Partition-Layout#wiki-links]] - compute the parent-child links between tree nodes.
-* [[partition.value|Partition-Layout#wiki-value]] - get or set the value accessor used to size circles.
-* [[partition.size|Partition-Layout#wiki-size]] - specify the layout size in *x* and *y*.
+* [d3.layout.partition](Partition-Layout#wiki-partition) - recursively partition a node tree into a sunburst or icicle.
+* [partition](Partition-Layout#wiki-_partition) - alias for partition.nodes.
+* [partition.nodes](Partition-Layout#wiki-nodes) - compute the partition layout and return the array of nodes.
+* [partition.links](Partition-Layout#wiki-links) - compute the parent-child links between tree nodes.
+* [partition.children](Partition-Layout#wiki-children) - get or set the children accessor function.
+* [partition.sort](Partition-Layout#wiki-sort) - control the order in which sibling nodes are traversed.
+* [partition.value](Partition-Layout#wiki-value) - get or set the value accessor used to size circles.
+* [partition.size](Partition-Layout#wiki-size) - specify the layout size in *x* and *y*.
 
 ### [[Pie|Pie-Layout]]
 
@@ -563,28 +573,31 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 * [[stack.y|Stack-Layout#wiki-y]] - get or set the *y*-dimension accessor function.
 * [[stack.out|Stack-Layout#wiki-out]] - get or set the output function for storing the baseline.
 
-### [[Tree|Tree-Layout]]
+### [Tree](Tree-Layout)
 
-* [[d3.layout.tree|Tree-Layout#wiki-tree]] - position a tree of nodes tidily.
-* [[tree.sort|Tree-Layout#wiki-sort]] - control the order in which sibling nodes are traversed.
-* [[tree.children|Tree-Layout#wiki-children]] - get or set the children accessor function.
-* [[tree.nodes|Tree-Layout#wiki-nodes]] - compute the tree layout and return the array of nodes.
-* [[tree.links|Tree-Layout#wiki-links]] - compute the parent-child links between tree nodes.
-* [[tree.separation|Tree-Layout#wiki-separation]] - get or set the spacing function between neighboring nodes.
-* [[tree.size|Tree-Layout#wiki-size]] - specify the layout size in *x* and *y*.
+* [d3.layout.tree](Tree-Layout#wiki-tree) - position a tree of nodes tidily.
+* [tree](Tree-Layout#wiki-_tree) - alias for tree.nodes.
+* [tree.nodes](Tree-Layout#wiki-nodes) - compute the tree layout and return the array of nodes.
+* [tree.links](Tree-Layout#wiki-links) - compute the parent-child links between tree nodes.
+* [tree.children](Tree-Layout#wiki-children) - get or set the children accessor function.
+* [tree.sort](Tree-Layout#wiki-sort) - control the order in which sibling nodes are traversed.
+* [tree.separation](Tree-Layout#wiki-separation) - get or set the spacing function between neighboring nodes.
+* [tree.size](Tree-Layout#wiki-size) - specify the layout size in *x* and *y*.
+* [tree.nodeSize](Tree-Layout#wiki-nodeSize) - specify a fixed size for each node.
 
-### [[Treemap|Treemap-Layout]]
+### [Treemap](Treemap-Layout)
 
-* [[d3.layout.treemap|Treemap-Layout#wiki-treemap]] - use recursive spatial subdivision to display a tree of nodes.
-* [[treemap.sort|Treemap-Layout#wiki-sort]] - control the order in which sibling nodes are traversed.
-* [[treemap.children|Treemap-Layout#wiki-children]] - get or set the children accessor function.
-* [[treemap.nodes|Treemap-Layout#wiki-nodes]] - compute the treemap layout and return the array of nodes.
-* [[treemap.links|Treemap-Layout#wiki-links]] - compute the parent-child links between tree nodes.
-* [[treemap.value|Treemap-Layout#wiki-value]] - get or set the value accessor used to size treemap cells.
-* [[treemap.size|Treemap-Layout#wiki-size]] - specify the layout size in *x* and *y*.
-* [[treemap.padding|Treemap-Layout#wiki-padding]] - specify the padding between a parent and its children.
-* [[treemap.round|Treemap-Layout#wiki-round]] - enable or disable rounding to exact pixels.
-* [[treemap.sticky|Treemap-Layout#wiki-sticky]] - make the layout sticky for stable updates.
+* [d3.layout.treemap](Treemap-Layout#wiki-treemap) - use recursive spatial subdivision to display a tree of nodes.
+* [treemap](Treemap-Layout#wiki-_treemap) - alias for treemap.nodes.
+* [treemap.nodes](Treemap-Layout#wiki-nodes) - compute the treemap layout and return the array of nodes.
+* [treemap.links](Treemap-Layout#wiki-links) - compute the parent-child links between tree nodes.
+* [treemap.children](Treemap-Layout#wiki-children) - get or set the children accessor function.
+* [treemap.sort](Treemap-Layout#wiki-sort) - control the order in which sibling nodes are traversed.
+* [treemap.value](Treemap-Layout#wiki-value) - get or set the value accessor used to size treemap cells.
+* [treemap.size](Treemap-Layout#wiki-size) - specify the layout size in *x* and *y*.
+* [treemap.padding](Treemap-Layout#wiki-padding) - specify the padding between a parent and its children.
+* [treemap.round](Treemap-Layout#wiki-round) - enable or disable rounding to exact pixels.
+* [treemap.sticky](Treemap-Layout#wiki-sticky) - make the layout sticky for stable updates.
 * [treemap.mode](Treemap-Layout#wiki-mode) - change the treemap layout algorithm.
 
 ## [d3.geo (Geography)](Geo)
@@ -599,6 +612,17 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 * [path.area](Geo-Paths#wiki-path_area) - compute the projected area of a given feature.
 * [path.centroid](Geo-Paths#wiki-path_centroid) - compute the projected centroid of a given feature.
 * [path.bounds](Geo-Paths#wiki-path_bounds) - compute the projected bounds of a given feature.
+* [d3.geo.graticule](Geo-Paths#wiki-graticule) - create a graticule generator.
+* [graticule](Geo-Paths#wiki-_graticule) - generate a MultiLineString of meridians and parallels.
+* [graticule.lines](Geo-Paths#wiki-graticule_lines) - generate an array of LineStrings of meridians and parallels.
+* [graticule.outline](Geo-Paths#wiki-graticule_outline) - generate a Polygon of the graticule’s extent.
+* [graticule.extent](Geo-Paths#wiki-graticule_extent) - get or set the major & minor extents.
+* [graticule.majorExtent](Geo-Paths#wiki-graticule_majorExtent) - get or set the major extent.
+* [graticule.minorExtent](Geo-Paths#wiki-graticule_minorExtent) - get or set the minor extent.
+* [graticule.step](Geo-Paths#wiki-graticule_step) - get or set the major & minor step intervals.
+* [graticule.majorStep](Geo-Paths#wiki-graticule_majorStep) - get or set the major step intervals.
+* [graticule.minorStep](Geo-Paths#wiki-graticule_minorStep) - get or set the minor step intervals.
+* [graticule.precision](Geo-Paths#wiki-graticule_precision) - get or set the latitudinal precision.
 * [d3.geo.circle](Geo-Paths#wiki-circle) - create a circle generator.
 * [circle](Geo-Paths#wiki-_circle) - generate a piecewise circle as a Polygon.
 * [circle.origin](Geo-Paths#wiki-circle_origin) - specify the origin in latitude and longitude.
@@ -662,6 +686,10 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 * [stream.polygonStart](Geo-Streams#wiki-stream_polygonStart) - indicate the start of a polygon.
 * [stream.polygonEnd](Geo-Streams#wiki-stream_polygonEnd) - indicate the end of a polygon.
 * [stream.sphere](Geo-Streams#wiki-stream_sphere) - indicate a sphere.
+* [d3.geo.transform](Geo-Streams#wiki-transform) - transform streaming geometries.
+* [transform.stream](Geo-Streams#wiki-transform_stream) - wraps a given stream.
+* [d3.geo.clipExtent](Geo-Streams#wiki-clipExtent) - a stream transform that clips geometries to a given axis-aligned rectangle.
+* [clipExtent.extent](Geo-Streams#wiki-clipExtent_extent) - sets the clip extent.
 
 ## [d3.geom (Geometry)](Geometry)
 
@@ -703,12 +731,16 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 * [[drag.origin|Drag-Behavior#wiki-origin]]
 * [[drag.on|Drag-Behavior#wiki-on]]
 
-### [[Zoom|Zoom-Behavior]]
+### [Zoom](Zoom-Behavior)
 
-* [[d3.behavior.zoom|Zoom-Behavior#wiki-zoom]]
-* [[zoom.on|Zoom-Behavior#wiki-on]]
-* [[zoom.scale|Zoom-Behavior#wiki-scale]]
-* [[zoom.translate|Zoom-Behavior#wiki-translate]]
-* [[zoom.scaleExtent|Zoom-Behavior#wiki-scaleExtent]]
-* [[zoom.x|Zoom-Behavior#wiki-x]]
-* [[zoom.y|Zoom-Behavior#wiki-y]]
+* [d3.behavior.zoom](Zoom-Behavior#wiki-zoom) - create a zoom behavior.
+* [zoom](Zoom-Behavior#wiki-_zoom) - apply the zoom behavior to the selected elements.
+* [zoom.scale](Zoom-Behavior#wiki-scale) - the current scale factor.
+* [zoom.translate](Zoom-Behavior#wiki-translate) - the current translate offset.
+* [zoom.scaleExtent](Zoom-Behavior#wiki-scaleExtent) - optional limits on the scale factor.
+* [zoom.center](Zoom-Behavior#wiki-center) - an optional focal point for mousewheel zooming.
+* [zoom.size](Zoom-Behavior#wiki-size) - the dimensions of the viewport.
+* [zoom.x](Zoom-Behavior#wiki-x) - an optional scale whose domain is bound to the _x_ extent of the viewport.
+* [zoom.y](Zoom-Behavior#wiki-y) - an optional scale whose domain is bound to the _y_ extent of the viewport.
+* [zoom.on](Zoom-Behavior#wiki-on) - listeners for when the scale or translate changes.
+* [zoom.event](Zoom-Behavior#wiki-event) - dispatch zoom events after setting the scale or translate.

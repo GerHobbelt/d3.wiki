@@ -1,7 +1,7 @@
 > [Wiki](Home) ▸ **Gallery**
 
 Welcome to the **D3 gallery**! Feel free to add links to your work! More examples are available on [bl.ocks.org/mbostock](http://bl.ocks.org/mbostock). If you want to share an example and don't have your own hosting, consider using [Gist](http://gist.github.com) and [bl.ocks.org](http://bl.ocks.org).
-
+dua
 ## Visual Index
 
 <table>
@@ -55,7 +55,7 @@ Welcome to the **D3 gallery**! Feel free to add links to your work! More example
 </tr>
 <tr height="207" valign="top">
     <td>Zoomable Area Chart<br><a href="http://mbostock.github.com/d3/talk/20111018/area-gradient.html"><img src="http://d3js.org/ex/area-gradient.png" width="202"></a></td>
-    <td>Calendar View<br><a href="http://mbostock.github.com/d3/talk/20111018/calendar.html"><img src="http://d3js.org/ex/flight-calendar.png" width="202"></a></td>
+    <td></td>
     <td>Rotating Cluster Layout<br><a href="http://mbostock.github.com/d3/talk/20111018/cluster.html"><img src="http://d3js.org/ex/cluster-radial.png" width="202"></a></td>
     <td>Sankey Diagram<br><a href="http://bost.ocks.org/mike/sankey/"><img src="http://d3js.org/ex/sankey.png" width="202"></a></td>
 </tr>
@@ -87,7 +87,7 @@ Welcome to the **D3 gallery**! Feel free to add links to your work! More example
     <td>Koalas to the Max<br><a href="http://www.koalastothemax.com/"><img src="http://d3js.org/ex/koalas.png" width="202"></a></td>
     <td>Particles<br><a href="http://bl.ocks.org/mbostock/1062544"><img src="http://d3js.org/ex/particles.png" width="202"></a></td>
     <td>Indented Tree<br><a href="http://bl.ocks.org/mbostock/1093025"><img src="http://d3js.org/ex/indented-tree.png" width="202"></a></td>
-    <td>Rounded Rect<br><a href="http://bl.ocks.org/mbostock/1123639"><img src="http://d3js.org/ex/ronded-rect.png" width="202"></a></td>
+    <td>Rounded Rect<br><a href="http://bl.ocks.org/mbostock/1123639"><img src="http://d3js.org/ex/rounded-rect.png" width="202"></a></td>
 </tr>
 <tr height="207" valign="top">
     <td>Tadpoles<br><a href="http://bl.ocks.org/mbostock/1136236"><img src="http://d3js.org/ex/sperm.png" width="202"></a></td>
@@ -214,7 +214,7 @@ Welcome to the **D3 gallery**! Feel free to add links to your work! More example
     <td>Compare time series with irregular interval<br><a href="http://bl.ocks.org/marufbd/7191340"><img src="https://gist.github.com/marufbd/7191340/raw/ab057eef9227e5498431c030c6ad5048cb326a3a/thumbnail.png" width="202"></a></td>
     <td>Table with Embedded Line Chart<br><a href="http://bl.ocks.org/llimllib/841dd138e429bb0545df"><img src="https://gist.github.com/llimllib/841dd138e429bb0545df/raw/a63c01b974e8e6e3be9a06eb1f67567cd7b4c322/table.jpg" width="202"></a></td>
     <td>Dual-scale Bar Chart<br><a href="https://github.com/liufly/Dual-scale-D3-Bar-Chart"><img src="https://raw.github.com/liufly/Dual-scale-D3-Bar-Chart/master/preview/thumbnail.png" width="202"></a></td>
-    <td></td>
+    <td>Animated Pie and Line Chart<br><a href="http://codepen.io/stefanjudis/full/gkHwJ"><img src="http://stefanjudis.de/share/animatedPieAndLineChart.jpg" width="202"></a></td>
 </tr>
 </table>
 
@@ -704,6 +704,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [San Francisco Contours](http://bl.ocks.org/karmadude/5820393) - Liji Jinaraj
 * [Global Oil Production & Consumption since 1965](http://labs.wnstnsmth.net/worldoil) - [Timo Grossenbacher](http://wnstnsmth.net)
 * [Nielsen Media Markets](http://bl.ocks.org/simzou/6459889) - Simon Zou
+* [d3.micromaps](https://github.com/jazzido/d3micromaps) — An implementation of [Linked Micromaps Plots](http://mason.gmu.edu/~dcarr/lib/v9n1.pdf) (D. Carr et al.) by [Manuel Aristarán](http://jazzido.com)
 
 #### Misc Charts
 

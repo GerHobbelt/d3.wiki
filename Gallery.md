@@ -218,6 +218,7 @@ dua
 </tr>
 <tr>
     <td>Matrix Data Visualization with Scatterplots<br><a href="http://benjiec.github.io/scatter-matrix/demo/demo.html"><img src="http://d3js.org/ex/iris-splom.png" width="202"></a></td>
+		<td>Live Power Outages In Maine<br><a href="http://rud.is/outage/"><img src="http://rud.is/outage/thumb.png" width="202"></a></td>
 </tr>
 </table>
 
@@ -730,6 +731,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 
 * [Superformula Explorer](http://bl.ocks.org/mbostock/1021103)
 * [Superformula Tweening](http://bl.ocks.org/mbostock/1020902)
+* [LTE Protocol visualization](http://mohdaslam.com/lte-rrc-rlc-mac-visualization-using-bubble-pack-layout/ )
 * [OMG Particles!](http://bl.ocks.org/mbostock/1062544)
 * [Line Tension](http://bl.ocks.org/mbostock/1016220)
 * [Segmented Lines and Slope Coloring](http://bl.ocks.org/mbostock/1117287)

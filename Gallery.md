@@ -1,7 +1,7 @@
 > [Wiki](Home) ▸ **Gallery**
 
 Welcome to the **D3 gallery**! Feel free to add links to your work! More examples are available on [bl.ocks.org/mbostock](http://bl.ocks.org/mbostock). If you want to share an example and don't have your own hosting, consider using [Gist](http://gist.github.com) and [bl.ocks.org](http://bl.ocks.org).
-dua
+
 ## Visual Index
 
 <table>
@@ -78,9 +78,9 @@ dua
     <td>Facebook IPO<br><a href="http://www.nytimes.com/interactive/2012/05/17/business/dealbook/how-the-facebook-offering-compares.html"><img src="http://d3js.org/ex/facebook-ipo.png" width="202"></a></td>
 </tr>
 <tr height="207" valign="top">
-    <td>Political Influence<br><a href="http://www.brightpointinc.com/interactive/political_influence/index.html"><img src="http://www.brightpointinc.com/interactive/images/influence.jpg" width="202"></a></td>
-    <td>Federal Budget<br><a href="http://www.brightpointinc.com/interactive/budget/index.html"><img src="http://www.brightpointinc.com/interactive/images/budget.jpg" width="202"></a></td>
-    <td>US Trade Deficit<br><a href="http://www.brightpointinc.com/interactive/ustrade/index.html"><img src="http://www.brightpointinc.com/interactive/images/ustrade.jpg" width="202"></a></td>
+    <td>Political Influence<br><a href="http://www.brightpointinc.com/interactive/political_influence/index.html?source=d3js"><img src="http://www.brightpointinc.com/interactive/images/influence.jpg" width="202"></a></td>
+    <td>Federal Budget<br><a href="http://www.brightpointinc.com/interactive/budget/index.html?source=d3js"><img src="http://www.brightpointinc.com/interactive/images/budget.jpg" width="202"></a></td>
+    <td>US Trade Deficit<br><a href="http://www.brightpointinc.com/interactive/ustrade/index.html?source=d3js"><img src="http://www.brightpointinc.com/interactive/images/ustrade.jpg" width="202"></a></td>
     <td>Sequences sunburst<br><a href="http://bl.ocks.org/kerryrodden/7090426"><img src="https://gist.github.com/kerryrodden/7090426/raw/thumbnail.png" width="202"></a></td>
 </tr>
 <tr height="207" valign="top">
@@ -126,7 +126,7 @@ dua
     <td>Force Layout Editor<br><a href="http://bl.ocks.org/benzguo/4370043"><img src="http://bl.ocks.org/benzguo/raw/4362310/thumbnail.png" width="202"></a></td>
 </tr>
 <tr height="207" valign="top">
-    <td>Open Knowledge Festival<br><a href="http://okfestival.org/hashtag/#visualisation"><img src="http://floapps.com/lab/misc/oklogo/ok.png" width="202"></a></td>
+    <td>Open Knowledge Festival<br><a href="http://www.floapps.com/cases/open-knowledge-festival/"><img src="http://floapps.com/lab/misc/oklogo/ok.png" width="202"></a></td>
     <td>Visual Hacker News<br><a href="http://fanfarefantastique.com/vishna/"><img src="http://fanfarefantastique.com/images/vhnthumb.png" width="202"></a></td>
     <td>Hierarchical Classification Tree<br><a href="http://www.bitjuice.com.au/research/#hierarchicalclassificationexample"><img src="http://www.bitjuice.com.au/wp-content/uploads/2013/08/hierarchical_visualisation_example.png" width="202"></a></td>
     <td>Gene Expression<br><a href="http://sulab.org/2013/02/data-chart-plugin-beta/"><img src="http://sulab.org/wordpress/wp-content/uploads/2013/02/data_chart_icon_2.jpg" width="202"></a></td>
@@ -219,7 +219,18 @@ dua
 <tr>
     <td>Matrix Data Visualization with Scatterplots<br><a href="http://benjiec.github.io/scatter-matrix/demo/demo.html"><img src="http://d3js.org/ex/iris-splom.png" width="202"></a></td>
 		<td>Live Power Outages In Maine<br><a href="http://rud.is/outage/"><img src="http://rud.is/outage/thumb.png" width="202"></a></td>
+<td>Relative Size Of The Planets<br><a href="http://www.ununpentium.co.uk/pages/planets.jsp"><img src="http://i39.tinypic.com/ngsoj8.png" width="202"></a></td>
+<td>Bitcoin Price Trends<br><a href="http://bitcointrends.herokuapp.com/"><img src="https://s3.amazonaws.com/bitcointrends/graphcaptured.PNG" width="202" height="202"></a></td>
+
 </tr>
+<tr height="207" valign="top">
+    <td>Hurricane Forecast Path Evolution<br><a href="http://www.weather.com/news/weather-hurricanes/sandy-path-evolution-20121026"><img src="http://i.imwx.com/web/multimedia/images/sandy-cones-thumbnail.png" width="200"></a></td>
+    <td>Sandy's Storm Surge<br><a href="http://www.weather.com/news/weather-hurricanes/sandy-surge-interactive-20121105"><img src="http://i.imwx.com/web/multimedia/images/sandy-surge-thumbnail.png" width="200"></a></td>
+    <td>Monthly NCDC Climate Summary<br><a href="http://www.weather.com/news/april-ncdc-report-20130515"><img src="http://i.imwx.com/web/multimedia/images/ncdc-april-thumbnail.png" width="200"></a></td>
+
+     <td>Epidemic Game <a href="http://vax.herokuapp.com"><img src="http://imgur.com/h3anuVg.gif" width="202"></a></td>
+</tr>
+
 </table>
 
 ## Basic Charts
@@ -422,6 +433,7 @@ dua
 * [Starpaths](http://www.cotrino.com/2013/05/starpaths/) - José Cotrino
 * [Most common birthdays](http://www.tageswoche.ch/de/2013_33/leben/569747/mit-wie-vielen-anderen-in-der-schweiz-teilen-sie-den-geburtstag.htm) - David Bauer
 * [Premier League Transfers, 1992-2013](http://sauce.joenoodles.com/pltransfers/) - [Joseph Nudell](http://joenoodles.com/)
+* [Relative Size Of The Planets](http://www.ununpentium.co.uk/pages/planets.jsp) - Keith Watson (best in Safari, where I can get the drop shadow to work)
 
 ### Collections
 

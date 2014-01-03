@@ -17,7 +17,6 @@ Some fun examples:
 
 Like other classes in D3, layouts follow the method chaining pattern where setter methods return the layout itself, allowing multiple setters to be invoked in a concise statement. Unlike some of the other layout implementations which are stateless, the force layout keeps a reference to the associated nodes and links internally; thus, a given force layout instance can only be used with a single dataset.
 
-Note: this layout depends on [d3.geom.quadtree](Quadtree-Geom), so you must load d3.geom.js, or build a custom d3.js that includes d3.geom.quadtree.
 
 <a name="force" href="Force-Layout#wiki-force">#</a> d3.layout.<b>force</b>()
 
@@ -41,7 +40,7 @@ If *size* is specified, sets the available layout size to the specified two-elem
 
 If *distance* is specified, sets the target distance between linked nodes to the specified value. If *distance* is not specified, returns the layout's current link distance, which defaults to 20. If *distance* is a constant, then all links are the same distance. Otherwise, if *distance* is a function, then the function is evaluated for each link (in order), being passed the link and its index, with the `this` context as the force layout; the function's return value is then used to set each link's distance. The function is evaluated whenever the layout [starts](Force-Layout#wiki-start). Typically, the distance is specified in pixels; however, the units are arbitrary relative to the layout's [size](Force-Layout#wiki-size).
 
-Links are not implemented as "spring forces", as in common in other force-directed layouts, but as weak geometric constraints. For each tick of the layout, the distance between each pair of linked nodes is computed and compared to the target distance; the links are then moved towards each other, or away from each other, so as to converge on the desired distance. This method of constraints relaxation on top of position Verlet integration is vastly more stable than previous methods using spring forces, and also allows for the flexible implementation of [other constraints](http://www.csse.monash.edu.au/~tdwyer/Dwyer2009FastConstraints.pdf) in the tick event listener, such as hierarchical layering.
+Links are not implemented as "spring forces", as is common in other force-directed layouts, but as weak geometric constraints. For each tick of the layout, the distance between each pair of linked nodes is computed and compared to the target distance; the links are then moved towards each other, or away from each other, so as to converge on the desired distance. This method of constraints relaxation on top of position Verlet integration is vastly more stable than previous methods using spring forces, and also allows for the flexible implementation of [other constraints](http://www.csse.monash.edu.au/~tdwyer/Dwyer2009FastConstraints.pdf) in the tick event listener, such as hierarchical layering.
 
 <a name="linkStrength" href="Force-Layout#wiki-linkStrength">#</a> force.<b>linkStrength</b>([<i>strength</i>])
 
@@ -112,7 +111,7 @@ Equivalent to:
 force.alpha(.1);
 ```
 
-Sets the cooling parameter *alpha* to 0.1. This method sets the internal *alpha* parameter to 0.1, and then restarts the [timer](Transitions#wiki-d3_timer). Typically, you don't need to call this method directly; it is called automatically by [start](Force-Layout#wiki-start). It is also called automatically by [drag](Force-Layout#wiki-drag) on mouseover.
+Sets the cooling parameter *alpha* to 0.1. This method sets the internal *alpha* parameter to 0.1, and then restarts the [timer](Transitions#wiki-d3_timer). Typically, you don't need to call this method directly; it is called automatically by [start](Force-Layout#wiki-start). It is also called automatically by [drag](Force-Layout#wiki-drag) during a drag gesture.
 
 <a name="stop" href="Force-Layout#wiki-stop">#</a> force.<b>stop</b>()
 

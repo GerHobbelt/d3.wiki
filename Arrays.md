@@ -56,11 +56,11 @@ Note that if no comparator function is specified to the built-in sort method, th
 
 <a name="d3_min" href="Arrays#wiki-d3_min">#</a> d3.<b>min</b>(<i>array</i>[, <i>accessor</i>])
 
-Returns the minimum value in the given *array* using natural order. If the array is empty, returns undefined. An optional *accessor* function may be specified, which is equivalent to calling *array.map(accessor)* before computing the minimum value. Unlike the built-in [Math.min](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Math/min), this method ignores undefined values; this is useful for computing the domain of a [[scale|Scales]] while only considering the defined region of the data. In addition, elements are compared using natural order rather than numeric order. For example, the maximum of ["20", "3"] is "20", while the minimum of [20, 3] is 3.
+Returns the minimum value in the given *array* using natural order. If the array is empty, returns undefined. An optional *accessor* function may be specified, which is equivalent to calling *array.map(accessor)* before computing the minimum value. Unlike the built-in [Math.min](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Math/min), this method ignores undefined values; this is useful for computing the domain of a [[scale|Scales]] while only considering the defined region of the data. In addition, elements are compared using natural order rather than numeric order. For example, the minimum of ["20", "3"] is "20", while the minimum of [20, 3] is 3.
 
 <a name="d3_max" href="Arrays#wiki-d3_max">#</a> d3.<b>max</b>(<i>array</i>[, <i>accessor</i>])
 
-Returns the maximum value in the given *array* using natural order. If the array is empty, returns undefined. An optional *accessor* function may be specified, which is equivalent to calling *array.map(accessor)* before computing the maximum value. Unlike the built-in [Math.max](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Math/max), this method ignores undefined values; this is useful for computing the domain of a [[scale|Scales]] while only considering the defined region of the data. In addition, elements are compared using natural order rather than numeric order. For example, the minimum of ["20", "3"] is "3", while the maximum of [20, 3] is 20.
+Returns the maximum value in the given *array* using natural order. If the array is empty, returns undefined. An optional *accessor* function may be specified, which is equivalent to calling *array.map(accessor)* before computing the maximum value. Unlike the built-in [Math.max](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Math/max), this method ignores undefined values; this is useful for computing the domain of a [[scale|Scales]] while only considering the defined region of the data. In addition, elements are compared using natural order rather than numeric order. For example, the maximum of ["20", "3"] is "3", while the maximum of [20, 3] is 20.
 
 <a name="d3_extent" href="Arrays#wiki-d3_extent">#</a> d3.<b>extent</b>(<i>array</i>[, <i>accessor</i>])
 
@@ -131,6 +131,10 @@ Returns an array containing the property values of the specified object (an asso
 <a name="d3_entries" href="Arrays#wiki-d3_entries">#</a> d3.<b>entries</b>(<i>object</i>)
 
 Returns an array containing the property keys and values of the specified object (an associative array). Each entry is an object with a key and value attribute, such as {key: "foo", value: 42}. The order of the returned array is undefined.
+
+```js
+var entry = d3.entries({ foo: 42 }); // returns [{key: "foo", value: 42}]
+```
 
 ### Maps
 
@@ -210,6 +214,10 @@ Calls the specified *function* for each value in this set, passing the value as 
 
 Merges the specified *arrays* into a single array. This method is similar to the built-in array concat method; the only difference is that it is more convenient when you have an array of arrays.
 
+```js
+d3.merge([ [1], [2, 3] ]); // returns [1, 2, 3]
+```
+
 <a name="d3_range" href="Arrays#wiki-d3_range">#</a> d3.<b>range</b>([<i>start</i>, ]<i>stop</i>[, <i>step</i>])
 
 Generates an array containing an arithmetic progression, similar to the Python built-in [[range|http://docs.python.org/library/functions.html#range]]. This method is often used to iterate over a sequence of numeric or integer values, such as the indexes into an array. Unlike the Python version, the arguments are not required to be integers, though the results are more predictable if they are due to floating point precision. If *step* is omitted, it defaults to 1. If *start* is omitted, it defaults to 0. The *stop* value is not included in the result. The full form returns an array of numbers [*start*, *start* + *step*, *start* + 2 \* *step*, …]. If *step* is positive, the last element is the largest *start* + *i* \* *step* less than *stop*; if *step* is negative, the last element is the smallest *start* + *i* \* *step* greater than *stop*. If the returned array would contain an infinite number of values, an error is thrown rather than causing an infinite loop.
@@ -233,6 +241,10 @@ tbody.selectAll('tr').data(yields)
 <a name="d3_zip" href="Arrays#wiki-d3_zip">#</a> d3.<b>zip</b>(<i>arrays…</i>)
 
 Returns an array of arrays, where the ith array contains the ith element from each of the argument *arrays*. The returned array is truncated in length to the shortest array in *arrays*. If *arrays* contains only a single array, the returned array contains one-element arrays. With no arguments, the returned array is empty.
+
+```js
+d3.zip([1, 2], [3, 4]); // returns [[1, 3], [2, 4]]
+```
 
 <a name="d3_transpose" href="#wiki-d3_transpose">#</a> d3.<b>transpose</b>(<i>matrix</i>)
 
@@ -287,7 +299,7 @@ The nested form allows easy iteration and generation of hierarchical structures 
 
 <a name="d3_nest" href="Arrays#wiki-d3_nest">#</a> d3.<b>nest</b>()
 
-Creates a new nest operator. The set of keys is initially empty. If the [map](Arrays#wiki-nest_map) or [entries](Arrays#wiki-nest_entries) operator is invoked before any key functions are registered, the nest operator simply returns the input array.
+Creates a new nest operator. The set of keys is initially empty. If the [map](Arrays#wiki-nest_map) or [entries](Arrays#wiki-nest_entries) operator is invoked before any key functions are registered, the nest operator simply returns the input array. Examples of nest: [http://bl.ocks.org/phoebebright/raw/3176159/](http://bl.ocks.org/phoebebright/raw/3176159/) 
 
 <a name="nest_key" href="Arrays#wiki-nest_key">#</a> nest.<b>key</b>(<i>function</i>)
 
@@ -323,3 +335,5 @@ Using d3.map rather than an object offers conveniences (e.g., the returned map h
 <a name="nest_entries" href="Arrays#wiki-nest_entries">#</a> nest.<b>entries</b>(<i>array</i>)
 
 Applies the nest operator to the specified *array*, returning an array of key-values entries. Conceptually, this is similar to applying [d3.entries](Arrays#wiki-d3_entries) to the associative array returned by [map](Arrays#wiki-nest_map), but it applies to every level of the hierarchy rather than just the first (outermost) level. Each entry in the returned array corresponds to a distinct key value returned by the first key function. The entry value depends on the number of registered key functions: if there is an additional key, the value is another nested array of entries; otherwise, the value is the array of elements filtered from the input *array* that have the given key value.
+
+nest examples: [http://bl.ocks.org/phoebebright/raw/3176159/](http://bl.ocks.org/phoebebright/raw/3176159/) 

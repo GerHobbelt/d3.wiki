@@ -5,7 +5,7 @@ Please feel free to add links to your work!
 ### Introductions & Core Concepts
 
 * [Introduction](http://mbostock.github.com/d3/)
-* [Let’s Make a Bar Chart, Parts I](http://bost.ocks.org/mike/bar/) & [II](http://bost.ocks.org/mike/bar/2/)
+* [Let’s Make a Bar Chart, Parts I](http://bost.ocks.org/mike/bar/), [II](http://bost.ocks.org/mike/bar/2/) & [III](http://bost.ocks.org/mike/bar/3/)
 * [Three Little Circles](http://mbostock.github.com/d3/tutorial/circle.html)
 * [Thinking with Joins](http://bost.ocks.org/mike/join/)
 * [How Selections Work](http://bost.ocks.org/mike/selection/)
@@ -32,8 +32,8 @@ Please feel free to add links to your work!
 * [http://nowherenearithaca.blogspot.com/2012/06/annotating-d3-example-with-docco.html](http://nowherenearithaca.github.com/empires/empires.html) - Brad Flyon
 * [D3.js Tips and Tricks Blog](http://www.d3noob.org/) and [pdf book version](https://leanpub.com/D3-Tips-and-Tricks) and [read full text online](https://leanpub.com/D3-Tips-and-Tricks/read) - D3noob
 * [Introduction to D3.js Geo](http://hashbang.co.nz/blog/2013/2/25/d3_js_geo_fun) - Graham Jenson
-* [learning D3.js(2)(Chinese)](http://www.civn.cn/p/12402.html) - jtyjty99999
-* [learning D3.js(1)(Chinese)](http://www.civn.cn/p/12311.html) - jtyjty99999
+* [learning D3.js(2)(Chinese)](http://www.d3js.cn/?p=24) - jtyjty99999
+* [learning D3.js(1)(Chinese)](http://www.d3js.cn/?p=41) - jtyjty99999
 * [First glance on D3.js (codecademy course)](http://www.codecademy.com/courses/web-beginner-en-kcP9b) - Jiecheng
 * [Creating Interactive Charts with D3.js](http://blog.ilukwe.com/post/52094586400/creating-interactive-charts-with-d3-js) - Anthony Ilukwe
 * [A simple walkthrough of D3's enter-update-exit Data Pattern with Google Maps](http://informatics.unep-wcmc.org/blog/blog/2013/06/18/a-simple-walkthrough-of-d3-s-enter-update-exit-data-pattern-with-google-maps/) - Decio Battaglia
@@ -94,6 +94,7 @@ Also checkout [D3.js on Hacker Notes](http://www.thehackernotes.com/mbostock/d3)
 * [Design process of The Electoral Map](http://shancarter.com/talk/2012/visualized/)<br>Shan Carter, Big Data Think Tank December 2012
 * [D3.js - Data Visualisation in the Browser](http://prcweb.co.uk/slides/d3/)<br>Peter Cook, Async Brighton, January 2013
 * [An Intro to D3.js - Data-Driven Delight](http://anna.ps/talks/fel/)<br>Anna Powell-Smith, Front-End London, January 2013
+* [Building apps with D3.js](http://www.youtube.com/watch?v=hhSlX_r7GZA)<br>Nathan Vander Wilt, CascadiaJS, November 2013
 
 ## Meetups
 
@@ -109,3 +110,4 @@ Also checkout [D3.js on Hacker Notes](http://www.thehackernotes.com/mbostock/d3)
 * [Getting Started with D3](http://shop.oreilly.com/product/0636920025429.do)<br>Mike Dewar, O'Reilly Media, June 2012
 * [Interactive Data Visualization for the Web](http://ofps.oreilly.com/titles/9781449339739/)<br>Scott Murray, O'Reilly Media, November 2012
 * [Data Visualization with d3.js](http://www.packtpub.com/data-visualization-with-d3js/book)<br>Swizec Teller, Packt Publishing, October 2013
+* [Data Visualization with D3.js Cookbook](http://www.packtpub.com/data-visualization-with-d3-js-cookbook/book)<br>Nick Qi Zhu, Packt Publishing, October 2013

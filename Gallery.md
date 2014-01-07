@@ -342,7 +342,7 @@ Welcome to the **D3 gallery**! Feel free to add links to your work! More example
 * [Colony - Visualising Javascript projects and their dependencies](http://hughsk.github.com/colony) - Hugh Kennedy
 * [Euro Debt Crisis](http://bl.ocks.org/mbostock/1308257)
 * [Fuzzy Link-Bot](http://www.atomodo.com/flb/?e=13839,25793#) - Entity co-occurrence in music news by Andrew Collins.
-* [Job Flow](https://github.com/fod/job_flow_vis)
+* [Job Flow](https://github.com/fod/jobflow)
 * [Visualizing a newborn's feeding and diaper activity](http://jerseyshots.com/viz/newborn.html) - Jimmie Yoo
 * [Inequality in America](http://visual.ly/vizbox/inequality-in-america/) - EJ Fox for Visual.ly
 * [Current Article Popularity Trends on Hacker News](http://hn.metamx.com/) -  Vadim Ogievetsky

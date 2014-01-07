@@ -893,7 +893,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [DropTask: Visual task management application using D3 for visuals](https://www.droptask.com)
 * [Bitdeli: Custom analytics with Python and GitHub](https://bitdeli.com/)
 * [Cube: Time Series Data Collection & Analysis](http://square.github.com/cube/)
-* [Fast Multidimensional Filtering for Coordinated Views](http://square.github.com/tesseract/)
+* [Fast Multidimensional Filtering for Coordinated Views](http://square.github.com/crossfilter/)
 * [Polychart: A browser-based platform for exploring data and creating charts](http://polychart.com/)
 * [Plot.io (swallowed by Platfora)](http://plot.io/)
 * [Chart.io: The Easiest Business Dashboard You'll Ever Use](http://chart.io/)
@@ -918,7 +918,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Crossfilter](http://square.github.com/crossfilter/)
 * [Rickshaw: JavaScript toolkit for creating interactive real-time graphs](https://github.com/shutterstock/rickshaw)
 * [Dynamic Visualization LEGO](https://github.com/vogievetsky/DVL)
-* [xCharts: a D3-based library for building custom charts and graphs](http://tenxer.github.com/xcharts/)
+* [xCharts: a D3-based library for building custom charts and graphs](http://tenXer.github.com/xcharts/)
 * [VisualSedimentation.js: visualizing streaming data, inspired by the process of physical sedimentation](http://www.visualsedimentation.org/)
 * [Insights: Interactive Force Graph Component](https://github.com/ignacioola/insights)
 * [Lepracursor](http://sepans.com/sp/postes/lepracursor/), a d3.js based library which adds a virtual pointer to the page that grows in number with every click

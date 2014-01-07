@@ -12,7 +12,7 @@ d3 库所提供的所有 API 都在 d3 命名空间下。d3 库使用[[语义版
 * [[d3.selectAll|Selections#wiki-d3_selectAll]] - 从当前文档中选择多项元素。
 * [[selection.attr|Selections#wiki-attr]] - 设置或获取指定属性。
 * [[selection.classed|Selections#wiki-classed]] - 添加或删除选定元素的 CSS 类（CSS class）。
-* [[selection.style|Selections#wiki-style]] - 设置或删除 CSS 属性。
+* [[selection.style|Selections#wiki-style]] - 设置或删除 CSS 属性。style优先级高于attr。
 * [[selection.property|Selections#wiki-property]] - 设置或获原生的属性值（raw property）。
 * [[selection.text|Selections#wiki-text]] - 设置或获取选定元素的标签体文本内容。
 * [[selection.html|Selections#wiki-html]] - 设置或获取选定元素的 HTML 内容（类似 innerHTML ）
@@ -21,7 +21,7 @@ d3 库所提供的所有 API 都在 d3 命名空间下。d3 库使用[[语义版
 * [[selection.remove|Selections#wiki-remove]] - 从当前文档对象中删除选定的元素。
 * [[selection.data|Selections#wiki-data]] - 设置或获取一组元素的绑定数据（get or set data for a group of elements, while computing a relational join.）
 * [[selection.enter|Selections#wiki-enter]] - 返回缺失元素的占位对象（placeholder），指向绑定的数据中比选定元素集多出的一部分元素。
-* [[selection.exit|Selections#wiki-exit]] - 返回多余元素的元素集，即选择元素中比绑定数据多出的一部分。
+* [[selection.exit|Selections#wiki-exit]] - 返回多余元素的元素集，即选择元素中比绑定数据多出的一部分。(关于data, enter, exit原理的[示例1](http://bost.ocks.org/mike/join/)， [示例2](http://bl.ocks.org/mbostock/3808218))
 * [[selection.datum|Selections#wiki-datum]] - 设置或获取单独元素的数据，不进行关联。（get or set data for individual elements, without computing a join.）
 * [[selection.filter|Selections#wiki-filter]] - 根据绑定的数据过滤选择集。
 * [[selection.sort|Selections#wiki-sort]] - 根据绑定的数据对选择的元素进行排序。
@@ -34,7 +34,7 @@ d3 库所提供的所有 API 都在 d3 命名空间下。d3 库使用[[语义版
 * [[selection.empty|Selections#wiki-empty]] - 测试选择集是否为空。
 * [[selection.node|Selections#wiki-node]] - 返回选择集中的第一个元素。
 * [selection.size](Selections#wiki-size) - 返回选择集中的元素个数。
-* [[selection.select|Selections#wiki-select]] - 选择所选的元素中的子元素组成新的选择集。
+* [[selection.select|Selections#wiki-select]] - 选择所选的元素中的第一个子元素组成新的选择集。
 * [[selection.selectAll|Selections#wiki-selectAll]] - 选择所选的元素中的多个子元素组成新的选择集。
 * [[d3.selection|Selections#wiki-d3_selection]] - 选择集对象原型（可通过 `d3.selection.prototype` 为选择集增强功能）。
 * [[d3.event|Selections#wiki-d3_event]] - 获取当前交互的用户事件。

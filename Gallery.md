@@ -911,7 +911,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 
 #### Libraries
 
-* [Dc.js](http://nickqizhu.github.com/dc.js/)
+* [Dc.js](http://NickQiZhu.github.com/dc.js/)
 * [NVD3](http://nvd3.org/)
 * [Dimple](http://dimplejs.org/)
 * [Cubism.js: Time Series Visualization](http://square.github.com/cubism/)

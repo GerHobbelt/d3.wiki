@@ -450,6 +450,7 @@ src="https://s3.amazonaws.com/vida-production/thumbnails/N4jSip7n68yQ48DXp" widt
 * [Arapahoe Basin Ski Slopes Vizualized](http://davidwilson.me/viz/abasin.html) - David Wilson
 * [D3-dateline](https://github.com/pbinkley/D3-dateline) - horizontal timeline, force-directed - Peter Binkley
 * [Visualizing K-Means Clustering](http://www.naftaliharris.com/blog/visualizing-k-means-clustering/) - Naftali Harris
+* [Australian Election Preferences](http://peterneish.github.io/preferences/) - Peter Neish
 
 ### Collections
 
@@ -599,6 +600,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Stacked layout with time axis](http://bl.ocks.org/mbostock/1314483)
 * [Multiple Area Charts with D3.JS](http://tympanus.net/codrops/2012/08/29/multiple-area-charts-with-d3-js/)
 * [Multiple time-series with object constancy](http://bl.ocks.org/mbostock/4175202) - Nikhil Sonnad
+* [Overlapped distribution Area chart] (http://bl.ocks.org/nswamy14/083a1e3181c81428f817)
 
 #### Pie Chart
 
@@ -809,6 +811,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Chernoff faces, Fisheye, Geodesic grid, Hive plot, Horizon chart, Sankey diagram, ](https://github.com/d3/d3-plugins)
 * [Parallel Sets](https://github.com/jasondavies/d3-parsets)
 * [Word Cloud](https://github.com/jasondavies/d3-cloud/blob/master/d3.layout.cloud.js)
+* [Progressive Word Cloud visualising Bloomberg financial news](http://mktinsight.ywng.cloudbees.net/)
 * [MathJax label](http://bl.ocks.org/mbostock/3391642)
 * [Simple table](http://jsfiddle.net/christopheviau/v6VMf/)
 * [Legend](http://bl.ocks.org/mbostock/3918369)
@@ -852,6 +855,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 
 * [IPython-Notebook with d3.js](http://blogs.infoecho.net/echo/2012/02/05/ipython-notebook-d3-js-mashup/)
 * [Plotting library for python based on d3](https://github.com/mikedewar/d3py)
+* [mpld3: d3 visualizations of matplotlib (python) plots](http://github.com/jakevdp/mpld3)
 * [Visualizing NetworkX graphs in the browser using D3](http://www.drewconway.com/zia/?p=2765)
 * [Pushing d3 commands to the browser from iPython](https://github.com/hhuuggoo/pushd3)
 * [Dance.js: D3 with Backbone and Data.js](http://quasipartikel.at/2012/04/25/dancing-with-data/)

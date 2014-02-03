@@ -238,6 +238,10 @@ src="https://s3.amazonaws.com/vida-production/thumbnails/s5qo5Gwrct5HNxAD2" widt
     <td>3D Force Layout<br><a href="https://vida.io/documents/N4jSip7n68yQ48DXp"><img 
 src="https://s3.amazonaws.com/vida-production/thumbnails/N4jSip7n68yQ48DXp" width="202"></a></td>
 </tr>
+<tr height="207" valign="top">
+    <td>Rotating Arcs<br><a href="http://vyacheslavryabinin.com/datavis/absind"><img src="http://vyacheslavryabinin.com/datavis/absind/absind.png" width="202"></a></td>
+    <td>Lifespan<br><a href="http://www.cotrino.com/2014/02/lifespan-longevidad-animal/"><img src="https://raw.github.com/cotrino/experimentos/master/lifespan.png" width="200"></a></td>
+</tr>
 
 </table>
 
@@ -451,6 +455,10 @@ src="https://s3.amazonaws.com/vida-production/thumbnails/N4jSip7n68yQ48DXp" widt
 * [D3-dateline](https://github.com/pbinkley/D3-dateline) - horizontal timeline, force-directed - Peter Binkley
 * [Visualizing K-Means Clustering](http://www.naftaliharris.com/blog/visualizing-k-means-clustering/) - Naftali Harris
 * [Australian Election Preferences](http://peterneish.github.io/preferences/) - Peter Neish
+* [Lifespan](http://www.cotrino.com/2014/02/lifespan-longevidad-animal/) - José Cotrino
+* [Millennium Development Goals and Economic Growth](http://helenjacksonanalytic.co.uk/MDG.html) - Helen Jackson
+* [Weather and UK agricultural yields regression results](http://helenjacksonanalytic.co.uk/agri.html) - Helen Jackson
+* [Simple Schelling Model of urban segregation](http://helenjacksonanalytic.co.uk/schelling.html) - Helen Jackson
 
 ### Collections
 
@@ -616,6 +624,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Scatterplot and Heatmap](http://jsfiddle.net/indiemaps/gzPDU/)
 * [Scatterplot: Social trust vs ease of doing business](http://bl.ocks.org/mbostock/4481531) - Nikhil Sonnad
 * [Explore Matrix Data with Scatterplots](http://benjiec.github.io/scatter-matrix/demo/demo.html)
+* [k-Nearest-Neighbor Search with Quadtree](http://bl.ocks.org/llb4ll/8709363)
 
 #### Parallel Coordinates, Parallel sets and Sankey
 

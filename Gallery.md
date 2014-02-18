@@ -462,6 +462,7 @@ src="https://s3.amazonaws.com/vida-production/thumbnails/N4jSip7n68yQ48DXp" widt
 * [New Years Resolutions and Search Trends] (http://www.bytemuse.com/post/resolutions-and-search-trends/) - Chris Polis
 * [Geometric Proof of the Pythagorean theorem] (http://www.bytemuse.com/post/geometric-proof-of-the-pythagorean-theorem-in-d3-js/) - Chris Polis
 * [NHL Cap Hits] (http://caphits.com) - Joe Meissler
+* [Top words and the words they frequently appear with in American Hip-Hop] (http://hiphop.laserdeathstehr.com/) - Nathan Stehr
 
 ### Collections
 
@@ -611,7 +612,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Stacked layout with time axis](http://bl.ocks.org/mbostock/1314483)
 * [Multiple Area Charts with D3.JS](http://tympanus.net/codrops/2012/08/29/multiple-area-charts-with-d3-js/)
 * [Multiple time-series with object constancy](http://bl.ocks.org/mbostock/4175202) - Nikhil Sonnad
-* [Overlapped distribution Area chart] (http://bl.ocks.org/nswamy14/083a1e3181c81428f817)
+* [Overlapped distribution Area chart] (http://bl.ocks.org/nswamy14/083a1e3181c81428f817) - Narayana Swamy
 
 #### Pie Chart
 

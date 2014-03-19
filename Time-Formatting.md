@@ -4,7 +4,7 @@ D3 includes a helper module for parsing and formatting dates modeled after the v
 
 <a name="format" href="Time-Formatting#wiki-format">#</a> d3.time.<b>format</b>(<i>specifier</i>)
 
-Constructs a new local time formatter using the given *specifier*. The specifier string may contain the following directives.
+Constructs a new local time formatter using the given *specifier*. (Equivalent to [locale.timeFormat](Localization#wiki-locale_timeFormat) for the default U.S. English locale.) The specifier string may contain the following directives.
 
 * `%a` - abbreviated weekday name.
 * `%A` - full weekday name.
@@ -66,9 +66,30 @@ Parses the specified *string*, returning the corresponding date object. If the p
 
 The `%d` and `%e` format specifiers are considered equivalent for parsing.
 
+<a name="format_multi" href="#wiki-format_multi">#</a> d3.time.format.<b>multi</b>(<i>formats</i>)
+
+Returns a new multi-resolution time format given the specified array of predicated *formats*. Each format is a two-element array consisting of a format specifier string (such as that passed to the [d3.time.format](#wiki-format) constructor) and a predicate function. For any date that is passed to the returned time format, the first predicate function that returns true will determine how the specified date is formatted. For example, the default time format used by [d3.time.scale](Time-Scales) is implemented as:
+
+```js
+var format = d3.time.format.multi([
+  [".%L", function(d) { return d.getMilliseconds(); }],
+  [":%S", function(d) { return d.getSeconds(); }],
+  ["%I:%M", function(d) { return d.getMinutes(); }],
+  ["%I %p", function(d) { return d.getHours(); }],
+  ["%a %d", function(d) { return d.getDay() && d.getDate() != 1; }],
+  ["%b %d", function(d) { return d.getDate() != 1; }],
+  ["%B", function(d) { return d.getMonth(); }],
+  ["%Y", function() { return true; }]
+]);
+```
+
+Thus, if the specified date is not a round second, the milliseconds format (`".%L"`) is used; otherwise, if the specified date is not a round minute, the seconds format (`":%S"`) is used, and so on. See [bl.ocks.org/4149176](http://bl.ocks.org/mbostock/4149176) for an example.
+
+The **multi** method is available on any d3.time.format constructor. For example, [d3.time.format.utc](#wiki-format_utc).multi returns a multi-resolution UTC time format, and [locale.timeFormat](Localization#wiki-timeFormat).multi returns a multi-resolution time format for the specified locale.
+
 <a name="format_utc" href="Time-Formatting#wiki-format_utc">#</a> d3.time.format.<b>utc</b>(<i>specifier</i>)
 
-Constructs a new UTC time formatter using the given *specifier*. The specifier may contain the same directives as the local time [format](Time-Formatting#wiki-format). Internally, this time formatter is implemented using the UTC methods on the Date object, such as [getUTCDate](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Date/getUTCDate) and [setUTCDate](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Date/setUTCDate) in place of [getDate](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Date/getDate) and [setDate](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Date/setDate).
+Constructs a new UTC time formatter using the given *specifier*. (Equivalent to [locale.timeFormat.utc](Localization#wiki-locale_timeFormat_utc) for the default U.S. English locale.) The specifier may contain the same directives as the local time [format](Time-Formatting#wiki-format). Internally, this time formatter is implemented using the UTC methods on the Date object, such as [getUTCDate](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Date/getUTCDate) and [setUTCDate](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Date/setUTCDate) in place of [getDate](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Date/getDate) and [setDate](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Date/setDate).
 
 <a name="format_iso" href="Time-Formatting#wiki-format_iso">#</a> d3.time.format.<b>iso</b>
 

@@ -208,13 +208,14 @@ Welcome to the **D3 gallery**! Feel free to add links to your work! More example
     <td>Tokyo Wind Map<br><a href="http://air.nullschool.net"><img src="https://raw.github.com/wiki/cambecc/air/tokyowind.png" width="202"></a></td>
     <td>Dependency Wheel<br><a href="http://redotheweb.com/DependencyWheel/"><img src="http://redotheweb.com/DependencyWheel/img/dependency_chord.gif" width="202"></a></td>
     <td>60 years of french first names<br><a href="http://dataaddict.fr/prenoms/"><img src="http://dataaddict.fr/wp-content/uploads/2013/06/prenom_img_home.png" width="202"></a></td>
-    <td>Hip Replacement by State<br><a href="http://vida.io/discussion/s5qo5Gwrct5HNxAD2"><img src="https://s3.amazonaws.com/vida-production/thumbnails/s5qo5Gwrct5HNxAD2" width="202"></a></td>
+    <td>Hip Replacement by State<br><a href="https://vida.io/discussion/s5qo5Gwrct5HNxAD2"><img 
+src="https://s3.amazonaws.com/vida-production/thumbnails/s5qo5Gwrct5HNxAD2" width="202"></a></td>
 </tr>
 <tr>
     <td>Compare time series with irregular interval<br><a href="http://bl.ocks.org/marufbd/7191340"><img src="https://gist.github.com/marufbd/7191340/raw/ab057eef9227e5498431c030c6ad5048cb326a3a/thumbnail.png" width="202"></a></td>
     <td>Table with Embedded Line Chart<br><a href="http://bl.ocks.org/llimllib/841dd138e429bb0545df"><img src="https://gist.github.com/llimllib/841dd138e429bb0545df/raw/a63c01b974e8e6e3be9a06eb1f67567cd7b4c322/table.jpg" width="202"></a></td>
     <td>Dual-scale Bar Chart<br><a href="https://github.com/liufly/Dual-scale-D3-Bar-Chart"><img src="https://raw.github.com/liufly/Dual-scale-D3-Bar-Chart/master/preview/thumbnail.png" width="202"></a></td>
-    <td>Animated Pie and Line Chart<br><a href="http://codepen.io/stefanjudis/full/gkHwJ"><img src="http://stefanjudis.de/share/animatedPieAndLineChart.jpg" width="202"></a></td>
+    <td>Animated Pie and Line Chart<br><a href="http://codepen.io/stefanjudis/full/gkHwJ"><img src="http://stefanjudis.de/share/animatedChart.jpg" width="202"></a></td>
 </tr>
 <tr>
     <td>Multivariate Data Exploration with Scatterplots<br><a href="http://benjiec.github.io/scatter-matrix/demo/demo.html"><img src="http://benjiec.github.io/scatter-matrix/demo/demo.png" width="202"></a></td>
@@ -234,7 +235,14 @@ Welcome to the **D3 gallery**! Feel free to add links to your work! More example
     <td>UK Temperature Graphs<br><a href="http://charts.animateddata.co.uk/uktemperaturelines"><img src="http://animateddata.co.uk/img/d3-gallery/uktemperaturelines3.jpg" width="202"></a></td>
     <td>Data Heatmap with Sorting Functions<br><a href="http://bl.ocks.org/ianyfchang/8119685"><img src="http://bl.ocks.org/ianyfchang/raw/8119685/thumbnail.png" width="202"></a></td>
     <td>Node-Link Tree Showing Branches of Government<br><a href="http://greencracker.net/wp-content/uploads/2013/11/final-cafe-press-dimensions-1106.jpg"><img src="http://greencracker.net/wp-content/uploads/2013/12/tree_thumb.jpg" width="202"></a></td>
-
+    <td>3D Force Layout<br><a href="https://vida.io/documents/N4jSip7n68yQ48DXp"><img 
+src="https://s3.amazonaws.com/vida-production/thumbnails/N4jSip7n68yQ48DXp" width="202"></a></td>
+</tr>
+<tr height="207" valign="top">
+    <td>Rotating Arcs<br><a href="http://vyacheslavryabinin.com/datavis/absind"><img src="http://vyacheslavryabinin.com/datavis/absind/absind.png" width="202"></a></td>
+    <td>Lifespan<br><a href="http://www.cotrino.com/2014/02/lifespan-longevidad-animal/"><img src="https://raw.github.com/cotrino/experimentos/master/lifespan.png" width="200"></a></td>
+    <td>spacetime<br><a href="http://bl.ocks.org/clayzermk1/9142407"><img src="https://gist.githubusercontent.com/clayzermk1/9142407/raw/thumbnail.png"></a></td>
+    <td>AWS EC2 Price Comparison Chart<br><a href="http://kenlin.com/x/aws-price-comparison-chart/"><img src="https://raw2.github.com/kenklin/aws-price-comparison-chart/master/aws-price-comparison-chart-small.png" width="202"></a></td>
 </tr>
 
 </table>
@@ -297,6 +305,7 @@ Welcome to the **D3 gallery**! Feel free to add links to your work! More example
 </table>
 
 ## Examples
+* [World Inequality Database on Education] (http://www.education-inequalities.org/) - UNESCO
 * [Are global CO2 emissions still rising?] (http://infographics.pbl.nl/website/globalco2/) - Allard Warrink and Jeroen Dolmans
 * [BLOSUM Substitution Matrices as a Dynamic Network (force layout)] (http://ahmetrasit.com/blosum/) - Ahmet R. Ozturk, Ankara
 * [50 Years of Change (map, matrix, and block bar chart)] (http://50yearsofchange.com/) - Erin Hamilton, Rashauna Mead, and Vanessa Knoppke-Wetzel, UW-Madison
@@ -350,6 +359,7 @@ Welcome to the **D3 gallery**! Feel free to add links to your work! More example
 * [AFL Brownlow Medalists](http://www.vislives.com/2011/09/brownlow-medal-winners-visualization.html), [Summer Olympics Home Ground Advantage](http://www.vislives.com/2012/10/summer-olympics-home-ground-advantage.html), [Formula 1 Lap Chart](http://www.vislives.com/2012/05/d3js-transitions-zoom-zoom.html), [When is Easter?](http://www.vislives.com/2012/04/when-is-easter-sunday.html) and [David Foster Wallace's "Infinite Jest"](http://www.vislives.com/2011/12/infinite-jest-visualization.html), and [more...](http://www.vislives.com/search/label/d3.js) - Chris Pudney (VisLives!)
 * [Uber Rides by Neighborhood](http://bost.ocks.org/mike/uberdata/)
 * [Les Misérables Co-occurrence](http://bost.ocks.org/mike/miserables/)
+* [Les Misérables 'Gap Heat Map' Co-occurrence](http://joshua-gould.github.io/public/examples/miserables/)
 * [US Elections 2012 / Twitter](http://hotspots.io/election)
 * [Major League Baseball Home Runs, 1995-2010](http://visual-baseball.com/d3/baseball/Drillable_Bar_Charts/HR.html) - Ken Cherven (Visual-Baseball.com)
 * [Color: a color matching game](http://color.method.ac/) - Maria Munuera and Mark MacKay
@@ -442,6 +452,20 @@ Welcome to the **D3 gallery**! Feel free to add links to your work! More example
 * [Relative Size Of The Planets](http://www.ununpentium.co.uk/pages/planets.jsp) - Keith Watson (best in Safari, where I can get the drop shadow to work)
 * [Most Expensive Football Transfers: How the Money Flows](http://transfers.torlaune.de/) - Ramiro Gómez
 * [User-Specific LinkedIn Social Network Visualization and Analysis](http://socilab.com/) - Craig Tutterow
+* [Interactive Stacked Bar Chart of US Population](http://bl.ocks.org/yuuniverse4444/8b0e53f29e24e2bdb265) - Zhou Yu
+* [Arapahoe Basin Ski Slopes Vizualized](http://davidwilson.me/viz/abasin.html) - David Wilson
+* [D3-dateline](https://github.com/pbinkley/D3-dateline) - horizontal timeline, force-directed - Peter Binkley
+* [Visualizing K-Means Clustering](http://www.naftaliharris.com/blog/visualizing-k-means-clustering/) - Naftali Harris
+* [Australian Election Preferences](http://peterneish.github.io/preferences/) - Peter Neish
+* [Lifespan](http://www.cotrino.com/2014/02/lifespan-longevidad-animal/) - José Cotrino
+* [Millennium Development Goals and Economic Growth](http://helenjacksonanalytic.co.uk/MDG.html) - Helen Jackson
+* [Weather and UK agricultural yields regression results](http://helenjacksonanalytic.co.uk/agri.html) - Helen Jackson
+* [Simple Schelling Model of urban segregation](http://helenjacksonanalytic.co.uk/schelling.html) - Helen Jackson
+* [New Years Resolutions and Search Trends] (http://www.bytemuse.com/post/resolutions-and-search-trends/) - Chris Polis
+* [Geometric Proof of the Pythagorean theorem] (http://www.bytemuse.com/post/geometric-proof-of-the-pythagorean-theorem-in-d3-js/) - Chris Polis
+* [NHL Cap Hits] (http://caphits.com) - Joe Meissler
+* [Top words and the words they frequently appear with in American Hip-Hop] (http://hiphop.laserdeathstehr.com/) - Nathan Stehr
+* [Sochi Winter Olympics Medals by Country and Sport] (http://www.bytemuse.com/post/sochi-winter-olympics-medals-by-country-sport/) - Chris Polis
 
 ### Collections
 
@@ -591,6 +615,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Stacked layout with time axis](http://bl.ocks.org/mbostock/1314483)
 * [Multiple Area Charts with D3.JS](http://tympanus.net/codrops/2012/08/29/multiple-area-charts-with-d3-js/)
 * [Multiple time-series with object constancy](http://bl.ocks.org/mbostock/4175202) - Nikhil Sonnad
+* [Overlapped distribution Area chart] (http://bl.ocks.org/nswamy14/083a1e3181c81428f817) - Narayana Swamy
 
 #### Pie Chart
 
@@ -606,6 +631,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Scatterplot and Heatmap](http://jsfiddle.net/indiemaps/gzPDU/)
 * [Scatterplot: Social trust vs ease of doing business](http://bl.ocks.org/mbostock/4481531) - Nikhil Sonnad
 * [Explore Matrix Data with Scatterplots](http://benjiec.github.io/scatter-matrix/demo/demo.html)
+* [k-Nearest-Neighbor Search with Quadtree](http://bl.ocks.org/llb4ll/8709363)
 
 #### Parallel Coordinates, Parallel sets and Sankey
 
@@ -671,6 +697,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Treemap Layout in SVG](http://bl.ocks.org/mbostock/972398)
 * [Circular tree of d3 src using burrow() for recursive nesting](http://bl.ocks.org/mbostock/4092944)
 * [Circular tree comparing the src directory for three versions of d3](http://bl.ocks.org/mbostock/4092944)
+* [Interactive visualization that shows changes in the internal node tree of a quadtree as points are added](http://jimkang.com/quadtreevis/)
 
 #### Chord Layout (Circular Network)
 
@@ -690,6 +717,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Co-Authors Chords] (http://www.rjbaxley.com/p/publications.html)
 * [Visualizing Overlapping Sets] (http://radialsets.org) - [Bernd Landauer] (http://syrenio.com/)
 * [Visualizing Package Dependencies](http://redotheweb.com/DependencyWheel/)
+* [Switching behavior between phone brands of the Dutch ](http://nbremer.blogspot.nl/2014/02/switching-behavior-between-phone-brands.html) and [Code](http://bl.ocks.org/nbremer/raw/6540350/)
 
 #### Maps
 
@@ -731,6 +759,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Nielsen Media Markets](http://bl.ocks.org/simzou/6459889) - Simon Zou
 * [d3.micromaps](https://github.com/jazzido/d3micromaps) — An implementation of [Linked Micromaps Plots](http://mason.gmu.edu/~dcarr/lib/v9n1.pdf) (D. Carr et al.) by [Manuel Aristarán](http://jazzido.com)
 * [Voronoi Temperature Map](http://graftdata.com/visualizations/voronoitemps)
+* [Visualization of the Persecution of the Baha'i community in Iran using d3.js, leaflet and Crossfilter](http://threatwiki.thesentinelproject.org/iranvisualization) - Jérôme Gagnon-Voyer 
 
 #### Misc Charts
 
@@ -799,6 +828,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Chernoff faces, Fisheye, Geodesic grid, Hive plot, Horizon chart, Sankey diagram, ](https://github.com/d3/d3-plugins)
 * [Parallel Sets](https://github.com/jasondavies/d3-parsets)
 * [Word Cloud](https://github.com/jasondavies/d3-cloud/blob/master/d3.layout.cloud.js)
+* [Progressive Word Cloud visualising Bloomberg financial news](http://mktinsight.ywng.cloudbees.net/)
 * [MathJax label](http://bl.ocks.org/mbostock/3391642)
 * [Simple table](http://jsfiddle.net/christopheviau/v6VMf/)
 * [Legend](http://bl.ocks.org/mbostock/3918369)
@@ -842,6 +872,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 
 * [IPython-Notebook with d3.js](http://blogs.infoecho.net/echo/2012/02/05/ipython-notebook-d3-js-mashup/)
 * [Plotting library for python based on d3](https://github.com/mikedewar/d3py)
+* [mpld3: d3 visualizations of matplotlib (python) plots](http://github.com/jakevdp/mpld3)
 * [Visualizing NetworkX graphs in the browser using D3](http://www.drewconway.com/zia/?p=2765)
 * [Pushing d3 commands to the browser from iPython](https://github.com/hhuuggoo/pushd3)
 * [Dance.js: D3 with Backbone and Data.js](http://quasipartikel.at/2012/04/25/dancing-with-data/)

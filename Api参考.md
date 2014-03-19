@@ -21,7 +21,7 @@ d3 库所提供的所有 API 都在 d3 命名空间下。d3 库使用[[语义版
 * [[selection.remove|Selections#wiki-remove]] - 从当前文档对象中删除选定的元素。
 * [[selection.data|Selections#wiki-data]] - 设置或获取一组元素的绑定数据（get or set data for a group of elements, while computing a relational join.）
 * [[selection.enter|Selections#wiki-enter]] - 返回缺失元素的占位对象（placeholder），指向绑定的数据中比选定元素集多出的一部分元素。
-* [[selection.exit|Selections#wiki-exit]] - 返回多余元素的元素集，即选择元素中比绑定数据多出的一部分。(关于data, enter, exit原理的[示例1](http://bost.ocks.org/mike/join/)， [示例2](http://bl.ocks.org/mbostock/3808218))
+* [[selection.exit|Selections#wiki-exit]] - 返回多余元素的元素集，即选择元素中比绑定数据多出的一部分。(关于data, enter, exit原理的[示例1](http://bost.ocks.org/mike/join/), [示例2](http://bl.ocks.org/mbostock/3808218), [示例3](http://bl.ocks.org/mbostock/5779690))
 * [[selection.datum|Selections#wiki-datum]] - 设置或获取单独元素的数据，不进行关联。（get or set data for individual elements, without computing a join.）
 * [[selection.filter|Selections#wiki-filter]] - 根据绑定的数据过滤选择集。
 * [[selection.sort|Selections#wiki-sort]] - 根据绑定的数据对选择的元素进行排序。
@@ -43,46 +43,46 @@ d3 库所提供的所有 API 都在 d3 命名空间下。d3 库使用[[语义版
 
 ### [过渡效果](Transitions)
 
-* [d3.transition](Transitions#wiki-d3_transition) - 开始一个动态过渡。
-* [transition.delay](Transitions#wiki-delay) - 指定每个单位延迟时间（单位：毫秒ms）。
-* [transition.duration](Transitions#wiki-duration) - specify per-element duration in milliseconds.
-* [transition.ease](Transitions#wiki-ease) - specify transition easing function.
-* [transition.attr](Transitions#wiki-attr) - smoothly transition to the new attribute value.
-* [transition.attrTween](Transitions#wiki-attrTween) - smoothly transition between two attribute values.
-* [transition.style](Transitions#wiki-style) - smoothly transition to the new style property value.
-* [transition.styleTween](Transitions#wiki-styleTween) - smoothly transition between two style property values.
-* [transition.text](Transitions#wiki-text) - set the text content when the transition starts.
-* [transition.tween](Transitions#wiki-tween) - specify a custom tween operator to run as part of the transition.
-* [transition.select](Transitions#wiki-select) - start a transition on a descendant element for each selected element.
-* [transition.selectAll](Transitions#wiki-selectAll) - start a transition on multiple descendants for each selected element.
-* [transition.filter](Transitions#wiki-filter) - filter a transition based on data.
-* [transition.transition](Transitions#wiki-transition) - when this transition ends, start another one on the same elements.
-* [transition.remove](Transitions#wiki-remove) - remove selected elements at the end of a transition.
-* [transition.empty](Transitions#wiki-empty) - returns true if the transition is empty.
-* [transition.node](Transitions#wiki-node) - returns the first node in the transition.
-* [transition.size](Transitions#wiki-size) - returns the number of elements in the selection.
-* [transition.each](Transitions#wiki-each) - add a listener for transition end events.
-* [transition.call](Transitions#wiki-call) - call a function passing in the current transition.
-* [d3.ease](Transitions#wiki-d3_ease) - customize transition timing.
-* [ease](Transitions#wiki-_ease) - a parametric easing function.
-* [d3.timer](Transitions#wiki-d3_timer) - start a custom animation timer.
-* [d3.timer.flush](Transitions#wiki-d3_timer_flush) - immediately execute any zero-delay timers.
-* [d3.interpolate](Transitions#wiki-d3_interpolate) - interpolate two values.
-* [interpolate](Transitions#wiki-_interpolate) - a parametric interpolation function.
-* [d3.interpolateNumber](Transitions#wiki-d3_interpolateNumber) - interpolate two numbers.
-* [d3.interpolateRound](Transitions#wiki-d3_interpolateRound) - interpolate two integers.
-* [d3.interpolateString](Transitions#wiki-d3_interpolateString) - interpolate two strings.
-* [d3.interpolateRgb](Transitions#wiki-d3_interpolateRgb) - interpolate two RGB colors.
-* [d3.interpolateHsl](Transitions#wiki-d3_interpolateHsl) - interpolate two HSL colors.
-* [d3.interpolateLab](Transitions#wiki-d3_interpolateLab) - interpolate two L\*a\*b\* colors.
-* [d3.interpolateHcl](Transitions#wiki-d3_interpolateHcl) - interpolate two HCL colors.
-* [d3.interpolateArray](Transitions#wiki-d3_interpolateArray) - interpolate two arrays of values.
-* [d3.interpolateObject](Transitions#wiki-d3_interpolateObject) - interpolate two arbitrary objects.
-* [d3.interpolateTransform](Transitions#wiki-d3_interpolateTransform) - interpolate two 2D matrix transforms.
-* [d3.interpolateZoom](Transitions#wiki-d3_interpolateZoom) - zoom and pan between two points smoothly.
-* [d3.interpolators](Transitions#wiki-d3_interpolators) - register a custom interpolator.
+* [d3.transition](Transitions#wiki-d3_transition) - 开始一个动画过渡。[简单教程](http://bost.ocks.org/mike/transition/)
+* [transition.delay](Transitions#wiki-delay) - 指定每个元素过渡的延迟时间（单位：毫秒ms）。
+* [transition.duration](Transitions#wiki-duration) - 指定每个元素过渡的持续时间（单位：毫秒ms）。
+* [transition.ease](Transitions#wiki-ease) - 指定过渡的缓冲函数。
+* [transition.attr](Transitions#wiki-attr) - 平滑过渡到新的attr属性值（起始属性值为当前属性）。
+* [transition.attrTween](Transitions#wiki-attrTween) - 在不同attr属性值之间平滑过渡（起始属性值可在过渡函数中设置,甚至整个过渡函数都可以自定义）。
+* [transition.style](Transitions#wiki-style) - 平滑过渡到新的style属性值。
+* [transition.styleTween](Transitions#wiki-styleTween) - 在不同style属性值之间平滑过渡。
+* [transition.text](Transitions#wiki-text) - 在过渡开始时设置文本内容。
+* [transition.tween](Transitions#wiki-tween) - 使某个属性过渡到一个新的属性值，该属性可以是非attr或非style属性，比如text。
+* [transition.select](Transitions#wiki-select) - 选择每个当前元素的某个子元素进行过渡。
+* [transition.selectAll](Transitions#wiki-selectAll) - 选择每个当前元素的多个子元素进行过渡。
+* [transition.filter](Transitions#wiki-filter) - 通过数据筛选出当前元素中的部分元素进行过渡。
+* [transition.transition](Transitions#wiki-transition) - 当前过渡结束后开始新的过渡。
+* [transition.remove](Transitions#wiki-remove) - 过渡结束后移除当前元素。
+* [transition.empty](Transitions#wiki-empty) - 如果过渡为空就返回true。如果当前元素中没有非null元素，则此过渡为空。
+* [transition.node](Transitions#wiki-node) - 返回过渡中的第一个元素。
+* [transition.size](Transitions#wiki-size) - 返回过渡中当前元素的数量。
+* [transition.each](Transitions#wiki-each) - 遍历每个元素执行操作。不指定触发类型时，立即执行操作。当指定触发类型为'start'或'end'时,会在过渡开始或结束时执行操作。
+* [transition.call](Transitions#wiki-call) - 以当前过渡为this执行某个函数。
+* [d3.ease](Transitions#wiki-d3_ease) - 定制过渡的缓冲函数。
+* [ease](Transitions#wiki-_ease) - 缓冲函数。缓冲函数可让动画效果更自然，比如elastic缓冲函数可用以模拟弹性物体的运动。是一种插值函数的特例。
+* [d3.timer](Transitions#wiki-d3_timer) - 开始一个定制的动画计时。功能类似于setTimeout，但内部用requestAnimationFrame实现，更高效。 
+* [d3.timer.flush](Transitions#wiki-d3_timer_flush) - 立刻执行当前没有延迟的计时。可用于处理闪屏问题。
+* [d3.interpolate](Transitions#wiki-d3_interpolate) - 生成一个插值函数，在两个参数间插值。差值函数的类型会根据输入参数的类型（数字、字符串、颜色等）而自动选择。
+* [interpolate](Transitions#wiki-_interpolate) - 插值函数。输入参数在[0, 1]之间。
+* [d3.interpolateNumber](Transitions#wiki-d3_interpolateNumber) - 在两个数字间插值。
+* [d3.interpolateRound](Transitions#wiki-d3_interpolateRound) - 在两个数字间插值，返回值会四舍五入取整。
+* [d3.interpolateString](Transitions#wiki-d3_interpolateString) - 在两个字符串间插值。解析字符串中的数字，对应的数字会插值。
+* [d3.interpolateRgb](Transitions#wiki-d3_interpolateRgb) - 在两个RGB颜色间插值。
+* [d3.interpolateHsl](Transitions#wiki-d3_interpolateHsl) - 在两个HSL颜色间插值。
+* [d3.interpolateLab](Transitions#wiki-d3_interpolateLab) - 在两个L\*a\*b\*颜色间插值。
+* [d3.interpolateHcl](Transitions#wiki-d3_interpolateHcl) - 在两个HCL颜色间插值。
+* [d3.interpolateArray](Transitions#wiki-d3_interpolateArray) - 在两个数列间插值。d3.interpolateArray( [0, 1],  [1, 10, 100] )(0.5);  // returns [0.5, 5.5, 100]
+* [d3.interpolateObject](Transitions#wiki-d3_interpolateObject) - 在两个object间插值。d3.interpolateArray( {x: 0, y: 1}, {x: 1, y: 10, z: 100} )(0.5);  // returns {x: 0.5, y: 5.5, z: 100}
+* [d3.interpolateTransform](Transitions#wiki-d3_interpolateTransform) - 在两个2D仿射变换间插值。
+* [d3.interpolateZoom](Transitions#wiki-d3_interpolateZoom) - 在两个点之间平滑地缩放平移。[示例](http://bl.ocks.org/mbostock/3828981)
+* [d3.interpolators](Transitions#wiki-d3_interpolators) - 添加一个自定义的插值函数.
 
-### [[Working with Arrays|Arrays]]
+### [[数据操作(Working with Arrays)|Arrays]]
 
 * [[d3.ascending|Arrays#wiki-d3_ascending]] - 升序排序函数.
 * [[d3.descending|Arrays#wiki-d3_descending]] - 降序排序函数.
@@ -137,97 +137,97 @@ d3 库所提供的所有 API 都在 d3 命名空间下。d3 库使用[[语义版
 * [[d3.random.irwinHall|Math#wiki-random_irwinHall]] - 利用Irwin–Hall分布（简单可行并且容易编程的正态分布实现方法）产生一个随机数.
 * [[d3.transform|Math#wiki-transform]] - 将svg的tranform格式转化为标准的2D转换矩阵字符串格式.
 
-### [[Loading External Resources|Requests]]
+### [[载入外部资源(Loading External Resources)|Requests]]
 
-* [[d3.xhr|Requests#wiki-d3_xhr]] - request a resource using XMLHttpRequest.
-* [xhr.header](Requests#wiki-header) - set a request header.
-* [xhr.mimeType](Requests#wiki-mimeType) - set the Accept request header and override the response MIME type.
-* [xhr.response](Requests#wiki-response) - set a response mapping function.
-* [xhr.get](Requests#wiki-get) - issue a GET request.
-* [xhr.post](Requests#wiki-post) - issue a POST request.
-* [xhr.send](Requests#wiki-send) - issue a request with the specified method and data.
-* [xhr.abort](Requests#wiki-abort) - abort an outstanding request.
-* [xhr.on](Requests#wiki-on) - add an event listener for "progress", "load" or "error" events.
-* [[d3.text|Requests#wiki-d3_text]] - request a text file.
-* [[d3.json|Requests#wiki-d3_json]] - request a JSON blob.
-* [[d3.html|Requests#wiki-d3_html]] - request an HTML document fragment.
-* [[d3.xml|Requests#wiki-d3_xml]] - request an XML document fragment.
-* [[d3.csv|CSV]] - request a comma-separated values (CSV) file.
-* [[d3.tsv|CSV#wiki-tsv]] - request a tab-separated values (TSV) file.
+* [[d3.xhr|Requests#wiki-d3_xhr]] - 发起XMLHttpRequest请求获取资源。
+* [xhr.header](Requests#wiki-header) - 设置 request header。
+* [xhr.mimeType](Requests#wiki-mimeType) - 设置 Accept request header，并重写 response MIME type。
+* [xhr.response](Requests#wiki-response) - 设置response返回值转化函数。如 function(request) { return JSON.parse(request.responseText); }
+* [xhr.get](Requests#wiki-get) - 发起GET请求。
+* [xhr.post](Requests#wiki-post) - 发起POST请求。
+* [xhr.send](Requests#wiki-send) - 以指定的方法和数据发起请求。
+* [xhr.abort](Requests#wiki-abort) - 终止当前请求。
+* [xhr.on](Requests#wiki-on) - 为请求添加"beforesend", "progress", "load" 或 "error" 等事件监听器。
+* [[d3.text|Requests#wiki-d3_text]] - 请求一个text文件。
+* [[d3.json|Requests#wiki-d3_json]] - 请求一个JSON。
+* [[d3.html|Requests#wiki-d3_html]] - 请求一个html文本片段。
+* [[d3.xml|Requests#wiki-d3_xml]] - 请求一个XML文本片段。
+* [[d3.csv|CSV]] - 请求一个CSV(comma-separated values, 逗号分隔值)文件。
+* [[d3.tsv|CSV#wiki-tsv]] - 请求一个TSV(tab-separated values, tab分隔值)文件。
 
-### [[String Formatting|Formatting]]
+### [[字符串格式化(String Formatting)|Formatting]]
 
-* [[d3.format|Formatting#wiki-d3_format]] - format a number as a string.
-* [d3.formatPrefix](Formatting#wiki-d3_formatPrefix) - returns the [SI prefix] for the specified value and precision.
-* [[d3.requote|Formatting#wiki-d3_requote]] - quote a string for use in a regular expression.
-* [[d3.round|Formatting#wiki-d3_round]] - rounds a value to some digits after the decimal point.
+* [[d3.format|Formatting#wiki-d3_format]] - 将数字转化成指定格式的字符串。转化的格式非常丰富，且非常智能。
+* [d3.formatPrefix](Formatting#wiki-d3_formatPrefix) - 以指定的值和精度获得一个[SI prefix]对象。这个函数可用来自动判断数据的量级， 如K(千)，M(百万)等等。示例:  var prefix = d3.formatPrefix(1.21e9); console.log(prefix.symbol); // "G"; console.log(prefix.scale(1.21e9)); // 1.21
+* [[d3.requote|Formatting#wiki-d3_requote]] - 将字符串转义成可在正则表达式中使用的格式。如 d3.requote('$'); // return "\$"
+* [[d3.round|Formatting#wiki-d3_round]] - 设置某个数按小数点后多少位取整。与toFixed()类似，但返回格式为number。 如 d3.round(1.23); // return 1; d3.round(1.23, 1); // return 1.2; d3.round(1.25, 1); // return 1.3
 
-### [[CSV Formatting (d3.csv)|CSV]]
+### [[CSV 格式化 (d3.csv)|CSV]]
 
-* [[d3.csv|CSV#wiki-csv]] - request a comma-separated values (CSV) file.
-* [[d3.csv.parse|CSV#wiki-parse]] - parse a CSV string into objects using the header row.
-* [[d3.csv.parseRows|CSV#wiki-parseRows]] - parse a CSV string into tuples, ignoring the header row.
-* [[d3.csv.format|CSV#wiki-format]] - format an array of objects into a CSV string.
-* [[d3.csv.formatRows|CSV#wiki-formatRows]] - format an array of tuples into a CSV string.
-* [[d3.tsv|CSV#wiki-tsv]] - request a tab-separated values (TSV) file.
-* [[d3.tsv.parse|CSV#wiki-tsv_parse]] - parse a TSV string into objects using the header row.
-* [[d3.tsv.parseRows|CSV#wiki-tsv_parseRows]] - parse a TSV string into tuples, ignoring the header row.
-* [[d3.tsv.format|CSV#wiki-tsv_format]] - format an array of objects into a TSV string.
-* [[d3.tsv.formatRows|CSV#wiki-tsv_formatRows]] - format an array of tuples into a TSV string.
-* [d3.dsv](CSV#wiki-dsv) - create a parser/formatter for the specified delimiter and mime type.
+* [[d3.csv|CSV#wiki-csv]] - 获取一个CSV (comma-separated values, 冒号分隔值)文件。
+* [[d3.csv.parse|CSV#wiki-parse]] - 将CSV文件字符串转化成object的数组，object的key由第一行决定。如： [{"Year": "1997", "Length": "2.34"}, {"Year": "2000", "Length": "2.38"}]
+* [[d3.csv.parseRows|CSV#wiki-parseRows]] - 将CSV文件字符串转化成数组的数组。如： [ ["Year", "Length"],["1997", "2.34"],["2000", "2.38"] ]
+* [[d3.csv.format|CSV#wiki-format]] - 将object的数组转化成CSV文件字符串，是d3.csv.parse的逆操作。
+* [[d3.csv.formatRows|CSV#wiki-formatRows]] - 将数组的数组转化成CSV文件字符串，是d3.csv.parseRows的逆操作。
+* [[d3.tsv|CSV#wiki-tsv]] - 获取一个TSV (tab-separated values, tab分隔值)文件。
+* [[d3.tsv.parse|CSV#wiki-tsv_parse]] - 类似于d3.csv.parse。
+* [[d3.tsv.parseRows|CSV#wiki-tsv_parseRows]] - 类似于d3.csv.parseRows。
+* [[d3.tsv.format|CSV#wiki-tsv_format]] - 类似于d3.csv.format。
+* [[d3.tsv.formatRows|CSV#wiki-tsv_formatRows]] - 类似于d3.csv.formatRows。
+* [d3.dsv](CSV#wiki-dsv) - 创建一个类似于d3.csv的文件处理对象，可以自定义分隔符和mime type。如：var dsv = d3.dsv("|", "text/plain");
 
 ### [[Colors]]
 
-* [[d3.rgb|Colors#wiki-d3_rgb]] - specify a color in RGB space.
-* [[rgb.brighter|Colors#wiki-rgb_brighter]] - increase RGB channels by some exponential factor (gamma).
-* [[rgb.darker|Colors#wiki-rgb_darker]] - decrease RGB channels by some exponential factor (gamma).
-* [[rgb.hsl|Colors#wiki-rgb_hsl]] - convert from RGB to HSL.
-* [[rgb.toString|Colors#wiki-rgb_toString]] - convert an RGB color to a string.
-* [[d3.hsl|Colors#wiki-d3_hsl]] - specify a color in HSL space.
-* [[hsl.brighter|Colors#wiki-hsl_brighter]] - increase lightness by some exponential factor (gamma).
-* [[hsl.darker|Colors#wiki-hsl_darker]] - decrease lightness by some exponential factor (gamma).
-* [[hsl.rgb|Colors#wiki-hsl_rgb]] - convert from HSL to RGB.
-* [[hsl.toString|Colors#wiki-hsl_toString]] - convert an HSL color to a string.
-* [[d3.lab|Colors#wiki-d3_lab]] - specify a color in L\*a\*b\* space.
-* [[lab.brighter|Colors#wiki-lab_brighter]] - increase lightness by some exponential factor (gamma).
-* [[lab.darker|Colors#wiki-lab_darker]] - decrease lightness by some exponential factor (gamma).
-* [[lab.rgb|Colors#wiki-lab_rgb]] - convert from L\*a\*b\* to RGB.
-* [[lab.toString|Colors#wiki-lab_toString]] - convert a L\*a\*b\* color to a string.
-* [[d3.hcl|Colors#wiki-d3_hcl]] - specify a color in HCL space.
-* [[hcl.brighter|Colors#wiki-hcl_brighter]] - increase lightness by some exponential factor (gamma).
-* [[hcl.darker|Colors#wiki-hcl_darker]] - decrease lightness by some exponential factor (gamma).
-* [[hcl.rgb|Colors#wiki-hcl_rgb]] - convert from HCL to RGB.
-* [[hcl.toString|Colors#wiki-hcl_toString]] - convert an HCL color to a string.
+* [[d3.rgb|Colors#wiki-d3_rgb]] - 指定一种颜色，创建一个RGB颜色对象。支持多种颜色格式的输入。
+* [[rgb.brighter|Colors#wiki-rgb_brighter]] - 增强颜色的亮度，变化幅度由参数决定。
+* [[rgb.darker|Colors#wiki-rgb_darker]] - 减弱颜色的亮度，变化幅度由参数决定。
+* [[rgb.hsl|Colors#wiki-rgb_hsl]] - 将RGB颜色对象转化成HSL颜色对象。
+* [[rgb.toString|Colors#wiki-rgb_toString]] - RGB颜色转化为字符串格式。
+* [[d3.hsl|Colors#wiki-d3_hsl]] - 创建一个HSL颜色对象。支持多种颜色格式的输入。
+* [[hsl.brighter|Colors#wiki-hsl_brighter]] - 增强颜色的亮度，变化幅度由参数决定。
+* [[hsl.darker|Colors#wiki-hsl_darker]] - 减弱颜色的亮度，变化幅度由参数决定。
+* [[hsl.rgb|Colors#wiki-hsl_rgb]] - 将HSL颜色对象转化成RGB颜色对象。
+* [[hsl.toString|Colors#wiki-hsl_toString]] - HSL颜色转化为字符串格式。
+* [[d3.lab|Colors#wiki-d3_lab]] - 创建一个Lab颜色对象。支持多种颜色格式的输入。
+* [[lab.brighter|Colors#wiki-lab_brighter]] - 增强颜色的亮度，变化幅度由参数决定。
+* [[lab.darker|Colors#wiki-lab_darker]] - 减弱颜色的亮度，变化幅度由参数决定。
+* [[lab.rgb|Colors#wiki-lab_rgb]] - 将Lab颜色对象转化成RGB颜色对象。
+* [[lab.toString|Colors#wiki-lab_toString]] - Lab颜色转化为字符串格式。
+* [[d3.hcl|Colors#wiki-d3_hcl]] - 创建一个HCL颜色对象。支持多种颜色格式的输入。
+* [[hcl.brighter|Colors#wiki-hcl_brighter]] - 增强颜色的亮度，变化幅度由参数决定。
+* [[hcl.darker|Colors#wiki-hcl_darker]] - 减弱颜色的亮度，变化幅度由参数决定。
+* [[hcl.rgb|Colors#wiki-hcl_rgb]] - 将HCL颜色对象转化成RGB颜色对象。
+* [[hcl.toString|Colors#wiki-hcl_toString]] - HCL颜色转化为字符串格式。
 
-### [[Namespaces]]
+### [[命名空间|Namespaces]]
 
-* [[d3.ns.prefix|Namespaces#wiki-prefix]] - access or extend known XML namespaces.
-* [[d3.ns.qualify|Namespaces#wiki-qualify]] - qualify a prefixed name, such as "xlink:href".
+* [[d3.ns.prefix|Namespaces#wiki-prefix]] - 获取或扩展已知的XML命名空间。
+* [[d3.ns.qualify|Namespaces#wiki-qualify]] - 验证命名空间前缀是否存在, 如"xlink:href"中xlink是已知的命名空间。
 
-### [[Internals]]
+### [[内部方法（Internals）|Internals]]
 
-* [[d3.functor|Internals#wiki-functor]] - create a function that returns a constant.
-* [[d3.rebind|Internals#wiki-rebind]] - rebind an inherited getter/setter method to a subclass.
-* [[d3.dispatch|Internals#wiki-d3_dispatch]] - create a custom event dispatcher.
-* [[dispatch.on|Internals#wiki-dispatch_on]] - register or unregister an event listener.
-* [[dispatch.type|Internals#wiki-_dispatch]] - dispatch an event to registered listeners.
+* [[d3.functor|Internals#wiki-functor]] - 函数化。将非函数变量转化为只返回该变量值的函数。输入函数，则返回原函数；输入值，则返回一个函数，该函数只返回原值。
+* [[d3.rebind|Internals#wiki-rebind]] - 将一个对象的方法绑定到另一个对象上。
+* [[d3.dispatch|Internals#wiki-d3_dispatch]] - 创建一个定制的事件。
+* [[dispatch.on|Internals#wiki-dispatch_on]] - 添加或移除一个事件监听器。对一个事件可添加多个监听器。
+* [[dispatch.type|Internals#wiki-_dispatch]] - 触发事件。其中‘type’为要触发的事件的名称。
 
-## [d3.scale (Scales)](Scales)
+## [d3.scale(Scales)](Scales)
 
-### [[Quantitative|Quantitative-Scales#wiki-quantitative]]
+### [[定量变换(Quantitative)|Quantitative-Scales#wiki-quantitative]]
 
-* [[d3.scale.linear|Quantitative-Scales#wiki-linear]] - construct a linear quantitative scale.
-* [[linear|Quantitative-Scales#wiki-_linear]] - get the range value corresponding to a given domain value.
-* [[linear.invert|Quantitative-Scales#wiki-linear_invert]] - get the domain value corresponding to a given range value.
-* [[linear.domain|Quantitative-Scales#wiki-linear_domain]] - get or set the scale's input domain.
-* [[linear.range|Quantitative-Scales#wiki-linear_range]] - get or set the scale's output range.
-* [[linear.rangeRound|Quantitative-Scales#wiki-linear_rangeRound]] - set the scale's output range, and enable rounding.
-* [[linear.interpolate|Quantitative-Scales#wiki-linear_interpolate]] - get or set the scale's output interpolator.
-* [[linear.clamp|Quantitative-Scales#wiki-linear_clamp]] - enable or disable clamping of the output range.
-* [[linear.nice|Quantitative-Scales#wiki-linear_nice]] - extend the scale domain to nice round numbers.
-* [[linear.ticks|Quantitative-Scales#wiki-linear_ticks]] - get representative values from the input domain.
-* [[linear.tickFormat|Quantitative-Scales#wiki-linear_tickFormat]] - get a formatter for displaying tick values.
-* [[linear.copy|Quantitative-Scales#wiki-linear_copy]] - create a new scale from an existing scale.
+* [[d3.scale.linear|Quantitative-Scales#wiki-linear]] - 创建一个线性定量变换。（建议参考源码以深入理解各种变换。）
+* [[linear|Quantitative-Scales#wiki-_linear]] - 输入一个定义域的值，返回一个值域的值。
+* [[linear.invert|Quantitative-Scales#wiki-linear_invert]] - 反变换，输入值域值返回定义域值。
+* [[linear.domain|Quantitative-Scales#wiki-linear_domain]] - get或set定义域。
+* [[linear.range|Quantitative-Scales#wiki-linear_range]] - get或set值域。
+* [[linear.rangeRound|Quantitative-Scales#wiki-linear_rangeRound]] - 设置值域，并使结果取整。
+* [[linear.interpolate|Quantitative-Scales#wiki-linear_interpolate]] - get或set变换的插值函数，如将默认的线性插值函数替换成取整的线性插值函数d3_interpolateRound。
+* [[linear.clamp|Quantitative-Scales#wiki-linear_clamp]] - 设置值域是否闭合，默认不闭合。当值域闭合时，如果插值结果在值域之外，会取值域的边界值。如值域为[1, 2],插值函数的计算结果为3，如果不闭合，最终结果为3；如果闭合，最终结果为2。
+* [[linear.nice|Quantitative-Scales#wiki-linear_nice]] - 扩展定义域范围使定义域更规整。如[0.20147987687960267, 0.996679553296417] 变成 [0.2, 1]。
+* [[linear.ticks|Quantitative-Scales#wiki-linear_ticks]] - 从定义域中取出有代表性的值。通常用于坐标轴刻度的选取。
+* [[linear.tickFormat|Quantitative-Scales#wiki-linear_tickFormat]] - 获取格式转化函数，通常用于坐标轴刻度的格式转化。如：var x = d3.scale.linear().domain([-1, 1]);   console.log(x.ticks(5).map(x.tickFormat(5, "+%"))); // ["-100%", "-50%", "+0%", "+50%", "+100%"]
+* [[linear.copy|Quantitative-Scales#wiki-linear_copy]] - 从已有的变换中复制出一个变换。
 * [[d3.scale.sqrt|Quantitative-Scales#wiki-sqrt]] - construct a quantitative scale with a square root transform.
 * [[d3.scale.pow|Quantitative-Scales#wiki-pow]] - construct a quantitative scale with an exponential transform.
 * [[pow|Quantitative-Scales#wiki-_pow]] - get the range value corresponding to a given domain value.

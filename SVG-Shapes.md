@@ -91,9 +91,9 @@ g.append("path")
 
 The line generator is designed to work in conjunction with the [area](SVG-Shapes#wiki-area) generator. For example, when producing an area chart, you might use an area generator with a fill style, and a line generator with a stroke style to emphasize the top edge of the area. Since the line generator is only used to set the *d* attribute, you can control the appearance of the line using standard SVG styles and attributes, such as *fill*, *stroke* and *stroke-width*.
 
-<a name="_line" href="SVG-Shapes#wiki-_line">#</a> <b>line</b>(<i>data</i>[, <i>index</i>])
+<a name="_line" href="SVG-Shapes#wiki-_line">#</a> <b>line</b>(<i>data</i>)
 
-Returns the path data string for the specified array of *data* elements. An optional *index* may be specified, which is passed through to the line's accessor functions.
+Returns the path data string for the specified array of *data* elements.
 
 <a name="line_x" href="SVG-Shapes#wiki-line_x">#</a> line.<b>x</b>([<i>x</i>])
 
@@ -132,7 +132,7 @@ For an example of how to specify a *y*-accessor, see the similar [x](SVG-Shapes#
 
 <a name="line_interpolate" href="SVG-Shapes#wiki-line_interpolate">#</a> line.<b>interpolate</b>([<i>interpolate</i>])
 
-If *interpolate* is specified, sets the interpolation mode to the specified string. If *interpolate* is not specified, returns the current interpolation mode. The following modes are supported:
+If *interpolate* is specified, sets the interpolation mode to the specified string or function. If *interpolate* is not specified, returns the current interpolation mode. The following named interpolation modes are supported:
 
 * linear - piecewise linear segments, as in a polyline.
 * linear-closed - close the linear segments to form a polygon.
@@ -149,6 +149,29 @@ If *interpolate* is specified, sets the interpolation mode to the specified stri
 * monotone - [cubic interpolation](http://en.wikipedia.org/wiki/Monotone_cubic_interpolation) that preserves monotonicity in *y*.
 
 The behavior of some of these interpolation modes may be further customized by specifying a [tension](SVG-Shapes#wiki-line_tension).
+
+If *interpolate* is a function, then this function will be invoked to convert an array of points of the form [​[x0, y0], [x1, y1], …], returning an [SVG path data string](http://www.w3.org/TR/SVG/paths.html#PathData) that will be used to display the line. The "M" at the start of the string is implied and should not be returned. For example, linear interpolation is implemented as:
+
+```js
+function interpolateLinear(points) {
+  return points.join("L");
+}
+```
+
+This is equivalent to (and more efficient than):
+
+```js
+function interpolateLinear(points) {
+  var path = "";
+  for (var i = 0; i < points.length; i++) {
+    if (i) path += "L";
+    path += points[i][0] + "," + points[i][1];
+  }
+  return path;
+}
+```
+
+See [bl.ocks.org/3310323](http://bl.ocks.org/mbostock/3310323) for another example of custom line interpolation.
 
 <a name="line_tension" href="SVG-Shapes#wiki-line_tension">#</a> line.<b>tension</b>([<i>tension</i>])
 
@@ -275,7 +298,7 @@ For an example of how to specify a *y1*-accessor, see the similar [x](SVG-Shapes
 
 <a name="area_interpolate" href="SVG-Shapes#wiki-area_interpolate">#</a> area.<b>interpolate</b>([<i>interpolate</i>])
 
-If *interpolate* is specified, sets the interpolation mode to the specified string. If *interpolate* is not specified, returns the current interpolation mode. The following modes are supported:
+If *interpolate* is specified, sets the interpolation mode to the specified string or function. If *interpolate* is not specified, returns the current interpolation mode. The following named modes are supported:
 
 * linear - piecewise linear segments, as in a polyline.
 * step - alternate between horizontal and vertical segments, as in a step function.
@@ -288,6 +311,29 @@ If *interpolate* is specified, sets the interpolation mode to the specified stri
 * monotone - [cubic interpolation](http://en.wikipedia.org/wiki/Monotone_cubic_interpolation) that preserves monotonicity in *y*.
 
 The behavior of some of these interpolation modes may be further customized by specifying a [tension](SVG-Shapes#wiki-area_tension). Technically, the basis-closed and cardinal-closed interpolation modes are also supported, but these make more sense in the context of a line rather than an area.
+
+If *interpolate* is a function, then this function will be invoked to convert an array of points of the form [​[x0, y0], [x1, y1], …], returning an [SVG path data string](http://www.w3.org/TR/SVG/paths.html#PathData) that will be used to display the area. The "M" at the start of the string is implied and should not be returned. For example, linear interpolation is implemented as:
+
+```js
+function interpolateLinear(points) {
+  return points.join("L");
+}
+```
+
+This is equivalent to (and more efficient than):
+
+```js
+function interpolateLinear(points) {
+  var path = "";
+  for (var i = 0; i < points.length; i++) {
+    if (i) path += "L";
+    path += points[i][0] + "," + points[i][1];
+  }
+  return path;
+}
+```
+
+See [bl.ocks.org/3310323](http://bl.ocks.org/mbostock/3310323) for another example of custom interpolation.
 
 <a name="area_tension" href="SVG-Shapes#wiki-area_tension">#</a> area.<b>tension</b>([<i>tension</i>])
 
@@ -339,7 +385,7 @@ Constructs a new arc generator with the default *innerRadius*-, *outerRadius*-, 
 
 ![arc](arc.png)
 
-In fact, four forms are possible: a [circle](http://en.wikipedia.org/wiki/Circle) (when the inner radius is zero and the angular span is greater than or equal to 2π), a [circular sector](http://en.wikipedia.org/wiki/Circular_sector) (when the inner radius is zero and the angular span is less than 2π), an [annulus](http://en.wikipedia.org/wiki/Annulus_(mathematics\)) (when the inner radius is non-zero and the angular span is greater than or equal to 2π), and an annular sector (when the inner radius is non-zero and the angular span is less than 2π).
+In fact, four forms are possible: a [circle](http://en.wikipedia.org/wiki/Circle) (when the inner radius is zero and the angular span is greater than or equal to 2π), a [circular sector](http://en.wikipedia.org/wiki/Circular_sector) (when the inner radius is zero and the angular span is less than 2π), an [annulus](http://en.wikipedia.org/wiki/Annulus_(mathematics)) (when the inner radius is non-zero and the angular span is greater than or equal to 2π), and an annular sector (when the inner radius is non-zero and the angular span is less than 2π).
 
 <a name="_arc" href="SVG-Shapes#wiki-_arc">#</a> <b>arc</b>(<i>datum</i>[, <i>index</i>])
 
@@ -444,7 +490,7 @@ If *type* is specified, sets the *type*-accessor to the specified function or co
 * circle - a [circle](http://en.wikipedia.org/wiki/Circle).
 * cross - a [Greek cross](http://en.wikipedia.org/wiki/Cross) or plus sign.
 * diamond - a [rhombus](http://en.wikipedia.org/wiki/Rhombus).
-* square - an axis-aligned [square](http://en.wikipedia.org/wiki/Square_(geometry\)).
+* square - an axis-aligned [square](http://en.wikipedia.org/wiki/Square_(geometry)).
 * triangle-down - a downward-pointing [equilateral triangle](http://en.wikipedia.org/wiki/Equilateral_triangle).
 * triangle-up - an upward-pointing equilateral triangle.
 

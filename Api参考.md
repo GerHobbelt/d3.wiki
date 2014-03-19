@@ -221,45 +221,45 @@ d3 库所提供的所有 API 都在 d3 命名空间下。d3 库使用[[语义版
 * [[linear.invert|Quantitative-Scales#wiki-linear_invert]] - 反变换，输入值域值返回定义域值。
 * [[linear.domain|Quantitative-Scales#wiki-linear_domain]] - get或set定义域。
 * [[linear.range|Quantitative-Scales#wiki-linear_range]] - get或set值域。
-* [[linear.rangeRound|Quantitative-Scales#wiki-linear_rangeRound]] - 设置值域，并使结果取整。
+* [[linear.rangeRound|Quantitative-Scales#wiki-linear_rangeRound]] - 设置值域，并对结果取整。
 * [[linear.interpolate|Quantitative-Scales#wiki-linear_interpolate]] - get或set变换的插值函数，如将默认的线性插值函数替换成取整的线性插值函数d3_interpolateRound。
 * [[linear.clamp|Quantitative-Scales#wiki-linear_clamp]] - 设置值域是否闭合，默认不闭合。当值域闭合时，如果插值结果在值域之外，会取值域的边界值。如值域为[1, 2],插值函数的计算结果为3，如果不闭合，最终结果为3；如果闭合，最终结果为2。
 * [[linear.nice|Quantitative-Scales#wiki-linear_nice]] - 扩展定义域范围使定义域更规整。如[0.20147987687960267, 0.996679553296417] 变成 [0.2, 1]。
 * [[linear.ticks|Quantitative-Scales#wiki-linear_ticks]] - 从定义域中取出有代表性的值。通常用于坐标轴刻度的选取。
 * [[linear.tickFormat|Quantitative-Scales#wiki-linear_tickFormat]] - 获取格式转化函数，通常用于坐标轴刻度的格式转化。如：var x = d3.scale.linear().domain([-1, 1]);   console.log(x.ticks(5).map(x.tickFormat(5, "+%"))); // ["-100%", "-50%", "+0%", "+50%", "+100%"]
 * [[linear.copy|Quantitative-Scales#wiki-linear_copy]] - 从已有的变换中复制出一个变换。
-* [[d3.scale.sqrt|Quantitative-Scales#wiki-sqrt]] - construct a quantitative scale with a square root transform.
-* [[d3.scale.pow|Quantitative-Scales#wiki-pow]] - construct a quantitative scale with an exponential transform.
-* [[pow|Quantitative-Scales#wiki-_pow]] - get the range value corresponding to a given domain value.
-* [[pow.invert|Quantitative-Scales#wiki-pow_invert]] - get the domain value corresponding to a given range value.
-* [[pow.domain|Quantitative-Scales#wiki-pow_domain]] - get or set the scale's input domain.
-* [[pow.range|Quantitative-Scales#wiki-pow_range]] - get or set the scale's output range.
-* [[pow.rangeRound|Quantitative-Scales#wiki-pow_rangeRound]] - set the scale's output range, and enable rounding.
-* [[pow.interpolate|Quantitative-Scales#wiki-pow_interpolate]] - get or set the scale's output interpolator.
-* [[pow.clamp|Quantitative-Scales#wiki-pow_clamp]] - enable or disable clamping of the output range.
-* [[pow.nice|Quantitative-Scales#wiki-pow_nice]] - extend the scale domain to nice round numbers.
-* [[pow.ticks|Quantitative-Scales#wiki-pow_ticks]] - get representative values from the input domain.
-* [[pow.tickFormat|Quantitative-Scales#wiki-pow_tickFormat]] - get a formatter for displaying tick values.
-* [[pow.exponent|Quantitative-Scales#wiki-pow_exponent]] - get or set the exponent power.
-* [[pow.copy|Quantitative-Scales#wiki-pow_copy]] - create a new scale from an existing scale.
-* [[d3.scale.log|Quantitative-Scales#wiki-log]] - construct a quantitative scale with an logarithmic transform.
-* [[log|Quantitative-Scales#wiki-_log]] - get the range value corresponding to a given domain value.
-* [[log.invert|Quantitative-Scales#wiki-log_invert]] - get the domain value corresponding to a given range value.
-* [[log.domain|Quantitative-Scales#wiki-log_domain]] - get or set the scale's input domain.
-* [[log.range|Quantitative-Scales#wiki-log_range]] - get or set the scale's output range.
-* [[log.rangeRound|Quantitative-Scales#wiki-log_rangeRound]] - set the scale's output range, and enable rounding.
-* [[log.interpolate|Quantitative-Scales#wiki-log_interpolate]] - get or set the scale's output interpolator.
-* [[log.clamp|Quantitative-Scales#wiki-log_clamp]] - enable or disable clamping of the output range.
-* [[log.nice|Quantitative-Scales#wiki-log_nice]] - extend the scale domain to nice powers of ten.
-* [[log.ticks|Quantitative-Scales#wiki-log_ticks]] - get representative values from the input domain.
-* [[log.tickFormat|Quantitative-Scales#wiki-log_tickFormat]] - get a formatter for displaying tick values.
-* [[log.copy|Quantitative-Scales#wiki-log_copy]] - create a new scale from an existing scale.
-* [[d3.scale.quantize|Quantitative-Scales#wiki-quantize]] - construct a linear quantitative scale with a discrete output range.
-* [[quantize|Quantitative-Scales#wiki-_quantize]] - get the range value corresponding to a given domain value.
-* [quantize.invertExtent](Quantitative-Scales#wiki-quantize_invertExtent) - get the domain values for the specified range value.
-* [[quantize.domain|Quantitative-Scales#wiki-quantize_domain]] - get or set the scale's input domain.
-* [[quantize.range|Quantitative-Scales#wiki-quantize_range]] - get or set the scale's output range (as discrete values).
-* [[quantize.copy|Quantitative-Scales#wiki-quantize_copy]] - create a new scale from an existing scale.
+* [[d3.scale.sqrt|Quantitative-Scales#wiki-sqrt]] - 创建一个求平方根的定量转换。
+* [[d3.scale.pow|Quantitative-Scales#wiki-pow]] - 创建一个指数变换。（可参考linear对应函数的注释）
+* [[pow|Quantitative-Scales#wiki-_pow]] - 输入一个定义域的值，返回一个值域的值。
+* [[pow.invert|Quantitative-Scales#wiki-pow_invert]] - 反变换，输入值域值返回定义域值。
+* [[pow.domain|Quantitative-Scales#wiki-pow_domain]] - get或set定义域。
+* [[pow.range|Quantitative-Scales#wiki-pow_range]] - get或set值域。
+* [[pow.rangeRound|Quantitative-Scales#wiki-pow_rangeRound]] - 设置值域，并对结果取整。
+* [[pow.interpolate|Quantitative-Scales#wiki-pow_interpolate]] - get或set变换的插值函数。
+* [[pow.clamp|Quantitative-Scales#wiki-pow_clamp]] -  设置值域是否闭合，默认不闭合。
+* [[pow.nice|Quantitative-Scales#wiki-pow_nice]] - 扩展定义域范围使定义域更规整。
+* [[pow.ticks|Quantitative-Scales#wiki-pow_ticks]] - 从定义域中取出有代表性的值。通常用于坐标轴刻度的选取。
+* [[pow.tickFormat|Quantitative-Scales#wiki-pow_tickFormat]] - 获取格式转化函数，通常用于坐标轴刻度的格式转化。
+* [[pow.exponent|Quantitative-Scales#wiki-pow_exponent]] - get或set指数的幂次。默认为1次幂。
+* [[pow.copy|Quantitative-Scales#wiki-pow_copy]] - 从已有的变换中复制出一个变换。
+* [[d3.scale.log|Quantitative-Scales#wiki-log]] - 创建一个对数变换。（可参考linear对应函数的注释）
+* [[log|Quantitative-Scales#wiki-_log]] - 输入一个定义域的值，返回一个值域的值。
+* [[log.invert|Quantitative-Scales#wiki-log_invert]] - 反变换，输入值域值返回定义域值。
+* [[log.domain|Quantitative-Scales#wiki-log_domain]] - get或set定义域。
+* [[log.range|Quantitative-Scales#wiki-log_range]] - get或set值域。
+* [[log.rangeRound|Quantitative-Scales#wiki-log_rangeRound]] - 设置值域，并对结果取整。
+* [[log.interpolate|Quantitative-Scales#wiki-log_interpolate]] - get或set变换的插值函数。
+* [[log.clamp|Quantitative-Scales#wiki-log_clamp]] - 设置值域是否闭合，默认不闭合。
+* [[log.nice|Quantitative-Scales#wiki-log_nice]] - 扩展定义域范围使定义域更规整。
+* [[log.ticks|Quantitative-Scales#wiki-log_ticks]] - 从定义域中取出有代表性的值。通常用于坐标轴刻度的选取。
+* [[log.tickFormat|Quantitative-Scales#wiki-log_tickFormat]] - 获取格式转化函数，通常用于坐标轴刻度的格式转化。
+* [[log.copy|Quantitative-Scales#wiki-log_copy]] - 从已有的变换中复制出一个变换。
+* [[d3.scale.quantize|Quantitative-Scales#wiki-quantize]] - 创建一个quantize线性变换,定义域为一个数值区间，值域为几个离散值。
+* [[quantize|Quantitative-Scales#wiki-_quantize]] - quantize线性变换对象。如： var q = d3.scale.quantize().domain([0, 1]).range(['a', 'b', 'c']); //q(0.3) === 'a', q(0.4) === 'b', q(0.6) === 'b', q(0.7) ==='c;
+* [quantize.invertExtent](Quantitative-Scales#wiki-quantize_invertExtent) - 返回得到某个离散值的值域范围。 // q.invertExtent('a') 的结果为 [0, 0.3333333333333333]
+* [[quantize.domain|Quantitative-Scales#wiki-quantize_domain]] - get或set变换的定义域。
+* [[quantize.range|Quantitative-Scales#wiki-quantize_range]] - get或set变换的值域。
+* [[quantize.copy|Quantitative-Scales#wiki-quantize_copy]] - 从已有的变换中复制出一个变换。
 * [[d3.scale.threshold|Quantitative-Scales#wiki-threshold]] - construct a threshold scale with a discrete output range.
 * [[threshold|Quantitative-Scales#wiki-_threshold]] - get the range value corresponding to a given domain value.
 * [threshold.invertExtent](Quantitative-Scales#wiki-threshold_invertExtent) - get the domain values for the specified range value.
@@ -303,13 +303,13 @@ d3 库所提供的所有 API 都在 d3 命名空间下。d3 库使用[[语义版
 
 ### [[Shapes|SVG-Shapes]]
 
-* [[d3.svg.line|SVG-Shapes#wiki-line]] - create a new line generator.
-* [[line|SVG-Shapes#wiki-_line]] - generate a piecewise linear curve, as in a line chart.
-* [[line.x|SVG-Shapes#wiki-line_x]] - get or set the *x*-coordinate accessor.
-* [[line.y|SVG-Shapes#wiki-line_y]] - get or set the *y*-coordinate accessor.
-* [[line.interpolate|SVG-Shapes#wiki-line_interpolate]] - get or set the interpolation mode.
-* [[line.tension|SVG-Shapes#wiki-line_tension]] - get or set the cardinal spline tension.
-* [line.defined](SVG-Shapes#wiki-line_defined) - control whether the line is defined at a given point.
+* [[d3.svg.line|SVG-Shapes#wiki-line]] - 创建一个线段生成器.
+* [[line|SVG-Shapes#wiki-_line]] - 在折线图里生成一段折线.
+* [[line.x|SVG-Shapes#wiki-line_x]] - 设置或获取*x*轴访问器.
+* [[line.y|SVG-Shapes#wiki-line_y]] - 设置或获取*y*轴访问器
+* [[line.interpolate|SVG-Shapes#wiki-line_interpolate]] - 设置或获取插值模式.
+* [[line.tension|SVG-Shapes#wiki-line_tension]] - get or set the cardinal spline tension. 
+* [line.defined](SVG-Shapes#wiki-line_defined) - 定义线条在某一点是否存在.
 * [[d3.svg.line.radial|SVG-Shapes#wiki-line_radial]] - create a new radial line generator.
 * [[line|SVG-Shapes#wiki-_line_radial]] - generate a piecewise linear curve, as in a polar line chart.
 * [[line.radius|SVG-Shapes#wiki-line_radial_radius]] - get or set the *radius* accessor.
@@ -470,14 +470,14 @@ d3 库所提供的所有 API 都在 d3 命名空间下。d3 库使用[[语义版
 
 ### [[Chord|Chord-Layout]]
 
-* [[d3.layout.chord|Chord-Layout#wiki-chord]] - produce a chord diagram from a matrix of relationships.
-* [[chord.matrix|Chord-Layout#wiki-matrix]] - get or set the matrix data backing the layout.
-* [[chord.padding|Chord-Layout#wiki-padding]] - get or set the angular padding between chord segments.
-* [[chord.sortGroups|Chord-Layout#wiki-sortGroups]] - get or set the comparator function for groups.
-* [[chord.sortSubgroups|Chord-Layout#wiki-sortSubgroups]] - get or set the comparator function for subgroups.
-* [[chord.sortChords|Chord-Layout#wiki-sortChords]] - get or set the comparator function for chords (z-order).
-* [[chord.chords|Chord-Layout#wiki-chords]] - retrieve the computed chord angles.
-* [[chord.groups|Chord-Layout#wiki-groups]] - retrieve the computed group angles.
+* [[d3.layout.chord|Chord-Layout#wiki-chord]] - 初始化一个弦图对象, 返回一个 Chord 实例
+* [[chord.matrix|Chord-Layout#wiki-matrix]] - 设置或者获取弦图实例对应的矩阵数据
+* [[chord.padding|Chord-Layout#wiki-padding]] - 设置或获取弦图各段圆弧之间的间隔角度
+* [[chord.sortGroups|Chord-Layout#wiki-sortGroups]] - 设置或获取矩阵分组的排序函数
+* [[chord.sortSubgroups|Chord-Layout#wiki-sortSubgroups]] - 设置或获取矩阵二级分组的排序函数
+* [[chord.sortChords|Chord-Layout#wiki-sortChords]] - 设置或获取弦图在z序上的排序函数(决定哪一组显示在最上层)
+* [[chord.chords|Chord-Layout#wiki-chords]] - 该函数会将参数处理成对 chord 更友好的格式并返回, 若没有提供参数, 会调用matrix()来获取数据
+* [[chord.groups|Chord-Layout#wiki-groups]] - 该函数参数处理成更易于理解的分组信息, 若没有提供参数, 会调用matrix()来获取数据
 
 ### [[Cluster|Cluster-Layout]]
 

@@ -1,6 +1,19 @@
 > [Wiki](Home) ▸ **API Reference**
 
-Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioning|http://semver.org]]. You can find the current version of D3 as `d3.version`.
+Everything in D3 is scoped under the `d3` namespace.
+
+D3 uses [[semantic versioning|http://semver.org]]. You can find the current version of D3 as `d3.version`.
+
+See one of:
+
+* [Core](#d3-core) - selections, transitions, data, localization, colors, etc.
+* [Scales](#d3scale-scales) - convert between data and visual encodings
+* [SVG](#d3svg-svg) - utilities for creating Scalable Vector Graphics
+* [Time](#d3time-time) - parse or format times, compute calendar intervals, etc.
+* [Layouts](#d3layout-layouts) - derive secondary data for positioning elements
+* [Geography](#d3geo-geography) - project spherical coordinates, latitude & longitude math
+* [Geometry](#d3geom-geometry) - utilities for 2D geometry, such as Voronoi diagrams and quadtrees
+* [Behaviors](#d3behavior-behaviors) - reusable interaction behaviors
 
 ## [d3 (core)](Core)
 

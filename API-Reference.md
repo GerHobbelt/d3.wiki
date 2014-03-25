@@ -50,6 +50,7 @@ See one of:
 * [[d3.selection|Selections#wiki-d3_selection]] - augment the selection prototype, or test instance types.
 * [[d3.event|Selections#wiki-d3_event]] - access the current user event for interaction.
 * [[d3.mouse|Selections#wiki-d3_mouse]] - gets the mouse position relative to a specified container.
+* [[d3.touch|Selections#wiki-d3_touch]] - gets a touch position relative to a specified container.
 * [[d3.touches|Selections#wiki-d3_touches]] - gets the touch positions relative to a specified container.
 
 ### [Transitions](Transitions)
@@ -107,7 +108,7 @@ See one of:
 * [[d3.bisect|Arrays#wiki-d3_bisect]] - search for a value in a sorted array.
 * [[d3.bisectRight|Arrays#wiki-d3_bisectRight]] - search for a value in a sorted array.
 * [[d3.bisectLeft|Arrays#wiki-d3_bisectLeft]] - search for a value in a sorted array.
-* [[d3.bisector|Arrays#wiki-d3_bisector]] - bisect using an accessor.
+* [[d3.bisector|Arrays#wiki-d3_bisector]] - bisect using an accessor or comparator.
 * [d3.shuffle](Arrays#wiki-d3_shuffle) - randomize the order of an array.
 * [[d3.permute|Arrays#wiki-d3_permute]] - reorder an array of elements according to an array of indexes.
 * [[d3.zip|Arrays#wiki-d3_zip]] - transpose a variable number of arrays.
@@ -659,7 +660,7 @@ See one of:
 * [d3.geo.centroid](Geo-Paths#wiki-centroid) - compute the spherical centroid of a given feature.
 * [d3.geo.distance](Geo-Paths#wiki-distance) - compute the great-arc distance between two points.
 * [d3.geo.interpolate](Geo-Paths#wiki-interpolate) - interpolate between two points along a great arc.
-* [d3.geo.length](Geo-Paths#wiki-length) - compute the length of a line string or the circumference of a polygon.
+* [d3.geo.length](Geo-Paths#wiki-length) - compute the length of a line string or the perimeter of a polygon.
 * [d3.geo.rotation](Geo-Paths#wiki-rotation) - create a rotation function for the specified angles [λ, φ, γ].
 * [rotation](Geo-Paths#wiki-_rotation) - rotate the given location around the sphere.
 * [rotation.invert](Geo-Paths#wiki-rotation_invert) - inverse-rotate the given location around the sphere.

@@ -238,7 +238,7 @@ src="https://s3.amazonaws.com/vida-production/thumbnails/N4jSip7n68yQ48DXp" widt
 <tr height="207" valign="top">
     <td>Rotating Arcs<br><a href="http://vyacheslavryabinin.com/datavis/absind"><img src="http://vyacheslavryabinin.com/datavis/absind/absind.png" width="202"></a></td>
     <td>Lifespan<br><a href="http://www.cotrino.com/2014/02/lifespan-longevidad-animal/"><img src="https://raw.github.com/cotrino/experimentos/master/lifespan.png" width="200"></a></td>
-    <td></td>
+    <td>The Movie Network<br><a href="http://bl.ocks.org/paulovn/9686202"><img src="http://bl.ocks.org/paulovn/raw/9686202/thumbnail-s.png" width="202"></a></td>
     <td></td>
 </tr>
 
@@ -664,6 +664,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Custom Forces](http://bl.ocks.org/mbostock/1021841)
 * [Multiple Foci](http://bl.ocks.org/mbostock/1021953)
 * [Multi Foci with Convex Hulls](http://bl.ocks.org/mbostock/2920551)
+* [Nodes snapping to four colored clusters](http://bl.ocks.org/gmamaladze/9320969)
 * [Images and Labels](http://bl.ocks.org/mbostock/950642)
 * [Drag and Drop Support to set nodes to fixed position when dropped](http://bl.ocks.org/mbostock/2883411)
 * [Interactive Construction](http://bl.ocks.org/mbostock/929623)
@@ -847,6 +848,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Histogram](http://bl.ocks.org/mbostock/1933560)
 * [Circular heat chart](http://prcweb.co.uk/lab/circularheat/)
 * [Word Tree](http://www.chrisbarrett.fr/fingerprint/)
+* [Simple XY Line Chart](http://bl.ocks.org/crayzeewulf/9719255)
 
 #### Useful snippets
 
@@ -881,7 +883,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [IPython-Notebook with d3.js](http://blogs.infoecho.net/echo/2012/02/05/ipython-notebook-d3-js-mashup/)
 * [Plotting library for python based on d3](https://github.com/mikedewar/d3py)
 * [mpld3: d3 visualizations of matplotlib (python) plots](http://github.com/jakevdp/mpld3)
-* [Visualizing NetworkX graphs in the browser using D3](http://www.drewconway.com/zia/?p=2765)
+* [Visualizing NetworkX graphs in the browser using D3](http://drewconway.com/zia/2013/3/26/visualizing-networkx-graphs-in-the-browser-using-d3)
 * [Pushing d3 commands to the browser from iPython](https://github.com/hhuuggoo/pushd3)
 * [Dance.js: D3 with Backbone and Data.js](http://quasipartikel.at/2012/04/25/dancing-with-data/)
 * [Backbone-D3](http://drsm79.github.com/Backbone-d3/index.html)

@@ -43,6 +43,7 @@ Please feel free to add links to your work!
 * [Visualize with d3js](http://hsilomedus.me/wp-content/uploads/javadayd3/index.html) - Pance Cavkovski
 * [Drawing a many-to-many relationship with a simple blog-post-tag example](http://vijayrc.com/vectorclocks/vrc/post/d3) - Vijay Chakravarthy
 * [Rapid D3.js Tutorials](http://www.youtube.com/watch?v=xMSykYiq3SY&list=PLRJOPJMJE3OTcg5TNV6ZdbIDbFITu2OXu) - Phuoc Do of [vida.io](http://vida.io)
+* [Introduction to D3, with applications to big data](http://www.samselikoff.com/tutorials/intro-to-d3-big-data.html) - Sam Selikoff
 
 ### Specific Techniques
 
@@ -89,6 +90,7 @@ Please feel free to add links to your work!
 * [An Intro to D3.js - Data-Driven Delight](http://anna.ps/talks/fel/)<br>Anna Powell-Smith, Front-End London, January 2013
 * [Building apps with D3.js](http://www.youtube.com/watch?v=hhSlX_r7GZA)<br>Nathan Vander Wilt, CascadiaJS, November 2013
 * [Data visualization for the web with D3.js (English slides)](http://ptamarit.com/slides-data-viz-web-d3/en/)<br>[Visualisation de données pour le web avec D3.js (French video)](http://www.infoq.com/fr/presentations/visualisation-donnees-web-d3js) [(French slides)](http://ptamarit.com/slides-data-viz-web-d3/fr/)<br>Pablo Tamarit, Soft-Shake conference, October 2013
+* [Ember and D3: Building a simple dashboard](http://www.samselikoff.com/blog/2013/08/09/ember-d3-simple-dashboards/)<br>Sam Selikoff, Boston Ember Meetup, August 2013
 
 ## Meetups
 

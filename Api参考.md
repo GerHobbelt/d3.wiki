@@ -362,31 +362,31 @@ d3 库所提供的所有 API 都在 d3 命名空间下。d3 库使用[[语义版
 * [[d3.svg.diagonal.radial|SVG-Shapes#wiki-diagonal_radial]] - create a new diagonal generator.
 * [[diagonal|SVG-Shapes#wiki-_diagonal_radial]] - generate a two-dimensional Bézier connector, as in a node-link diagram.
 
-### [[Axes|SVG-Axes]]
+### [[坐标轴(Axes)|SVG-Axes]]
 
-* [[d3.svg.axis|SVG-Axes#wiki-axis]] - create a new axis generator.
-* [[axis|SVG-Axes#wiki-_axis]] - creates or updates an axis for the given selection or transition.
-* [[axis.scale|SVG-Axes#wiki-scale]] - get or set the axis scale.
-* [[axis.orient|SVG-Axes#wiki-orient]] - get or set the axis orientation.
-* [[axis.ticks|SVG-Axes#wiki-ticks]] - control how ticks are generated for the axis.
-* [[axis.tickValues|SVG-Axes#wiki-tickValues]] - specify tick values explicitly.
-* [[axis.tickSize|SVG-Axes#wiki-tickSize]] - specify the size of major, minor and end ticks.
-* [[axis.innerTickSize|SVG-Axes#wiki-innerTickSize]] - specify the size of inner ticks.
-* [[axis.outerTickSize|SVG-Axes#wiki-outerTickSize]] - specify the size of outer ticks.
-* [[axis.tickPadding|SVG-Axes#wiki-tickPadding]] - specify padding between ticks and tick labels.
-* [[axis.tickFormat|SVG-Axes#wiki-tickFormat]] - override the tick formatting for labels.
+* [[d3.svg.axis|SVG-Axes#wiki-axis]] - 创建一个axis生成器。
+* [[axis|SVG-Axes#wiki-_axis]] - 正式在页面中生成axis。
+* [[axis.scale|SVG-Axes#wiki-scale]] - get或set坐标轴的scale尺度变换，该尺度变换设定了数值和像素位置的转换规则。
+* [[axis.orient|SVG-Axes#wiki-orient]] - get或set坐标轴刻度方向。
+* [[axis.ticks|SVG-Axes#wiki-ticks]] - 控制坐标轴刻度的产生方式。
+* [[axis.tickValues|SVG-Axes#wiki-tickValues]] - 设置特定的坐标轴的值。
+* [[axis.tickSize|SVG-Axes#wiki-tickSize]] - 指定坐标轴上刻度线的像素长度。
+* [[axis.innerTickSize|SVG-Axes#wiki-innerTickSize]] - get或set坐标轴小刻度线的像素长度。
+* [[axis.outerTickSize|SVG-Axes#wiki-outerTickSize]] - get或set坐标轴大刻度线的像素长度。
+* [[axis.tickPadding|SVG-Axes#wiki-tickPadding]] - 指定坐标轴刻度和刻度文字之间的像素距离。
+* [[axis.tickFormat|SVG-Axes#wiki-tickFormat]] - 设置刻度文字的格式。
 
 ### [Controls](SVG-Controls)
 
-* [d3.svg.brush](SVG-Controls#wiki-brush) - click and drag to select one- or two-dimensional regions.
-* [brush](SVG-Controls#wiki-_brush) - apply a brush to the given selection or transition.
-* [brush.x](SVG-Controls#wiki-brush_x) - the brush’s <i>x</i>-scale, for horizontal brushing.
-* [brush.y](SVG-Controls#wiki-brush_y) - the brush’s <i>y</i>-scale, for vertical brushing.
-* [brush.extent](SVG-Controls#wiki-brush_extent) - the brush’s extent in zero, one or two dimensions.
-* [brush.clear](SVG-Controls#wiki-brush_clear) - reset the brush extent.
-* [brush.empty](SVG-Controls#wiki-brush_empty) - whether or not the brush extent is empty.
-* [brush.on](SVG-Controls#wiki-brush_on) - listeners for when the brush is moved.
-* [brush.event](SVG-Controls#wiki-brush_event) - dispatch brush events after setting the extent.
+* [d3.svg.brush](SVG-Controls#wiki-brush) - 点击拖拽选择一个二维区域。
+* [brush](SVG-Controls#wiki-_brush) - 在页面中某个区域中正式绑定一个brush。
+* [brush.x](SVG-Controls#wiki-brush_x) - get或set brush的x变换,用于水平方向的拖拽。
+* [brush.y](SVG-Controls#wiki-brush_y) - get或set brush的y变换,用于垂直方向的拖拽。
+* [brush.extent](SVG-Controls#wiki-brush_extent) - get或set brush的选取范围（extent）。
+* [brush.clear](SVG-Controls#wiki-brush_clear) - 设置brush的选取范围（extent）为空。
+* [brush.empty](SVG-Controls#wiki-brush_empty) - 判断brush的选取范围（extent）是否为空。
+* [brush.on](SVG-Controls#wiki-brush_on) - get或set brush的事件监听器。可监听3种事件：brushstart, brush, brushend。
+* [brush.event](SVG-Controls#wiki-brush_event) - 通过程序触发监听事件，在通过程序设置extent后使用。
 
 ## [d3.time (Time)](Time)
 

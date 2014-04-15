@@ -461,14 +461,14 @@ d3 库所提供的所有 API 都在 d3 命名空间下。d3 库使用[[语义版
 * [[d3.time.year|Time-Intervals#wiki-year]] - every year (e.g., January 1, 12:00 AM).
 * [[d3.time.years|Time-Intervals#wiki-years]] - alias for year.range.
 
-## [d3.layout (构图、设计样式)](Layouts)
+## [构图(d3.layout)](Layouts)
 
 ### [[Bundle|Bundle-Layout]]
 
 * [[d3.layout.bundle|Bundle-Layout#wiki-bundle]] - construct a new default bundle layout.
 * [[bundle|Bundle-Layout#wiki-_bundle]] - apply Holten's *hierarchical bundling* algorithm to edges.
 
-### [[Chord|Chord-Layout]]
+### [[弦图(Chord)|Chord-Layout]]
 
 * [[d3.layout.chord|Chord-Layout#wiki-chord]] - 初始化一个弦图对象, 返回一个 Chord 实例
 * [[chord.matrix|Chord-Layout#wiki-matrix]] - 设置或者获取弦图实例对应的矩阵数据
@@ -479,77 +479,78 @@ d3 库所提供的所有 API 都在 d3 命名空间下。d3 库使用[[语义版
 * [[chord.chords|Chord-Layout#wiki-chords]] - 该函数会将参数处理成对 chord 更友好的格式并返回, 若没有提供参数, 会调用matrix()来获取数据
 * [[chord.groups|Chord-Layout#wiki-groups]] - 该函数参数处理成更易于理解的分组信息, 若没有提供参数, 会调用matrix()来获取数据
 
-### [[Cluster|Cluster-Layout]]
+### [[集群(Cluster)|Cluster-Layout]]
 
-* [[d3.layout.cluster|Cluster-Layout#wiki-cluster]] - cluster entities into a dendrogram.
-* [[cluster.sort|Cluster-Layout#wiki-sort]] - get or set the comparator function for sibling nodes.
-* [[cluster.children|Cluster-Layout#wiki-children]] - get or set the accessor function for child nodes.
-* [[cluster.nodes|Cluster-Layout#wiki-nodes]] - compute the cluster layout and return the array of nodes.
-* [[cluster.links|Cluster-Layout#wiki-links]] - compute the parent-child links between tree nodes.
-* [[cluster.separation|Cluster-Layout#wiki-separation]] - get or set the spacing function between neighboring nodes.
-* [[cluster.size|Cluster-Layout#wiki-size]] - get or set the layout size in *x* and *y*.
-* [[cluster.nodeSize|Cluster-Layout#wiki-nodeSize]] - specify a fixed size for each node.
+* [[d3.layout.cluster|Cluster-Layout#wiki-cluster]] - 用默认设置生成一个集群布局对象.
+* [[cluster.sort|Cluster-Layout#wiki-sort]] - 获取或设置一个函数, 用来给兄弟节点(同一父结点的子结点)的排序.
+* [[cluster.children|Cluster-Layout#wiki-children]] - 获取或设置子结点的访问器.
+* [[cluster.nodes|Cluster-Layout#wiki-nodes]] - 计算并返回指定结点的子结点在集群中的信息(坐标,深度等).
+* [[cluster.links|Cluster-Layout#wiki-links]] - 指定一个子结点数组(通常是**nodes**函数返回值), 计算它们与父结点的连接信息.
+* [[cluster.separation|Cluster-Layout#wiki-separation]] - 获取或设置相邻结点间的间隔(不仅限于兄弟结点).
+* [[cluster.size|Cluster-Layout#wiki-size]] - 获取或设置布局的 *宽* 和 *高* 的大小.
+* [[cluster.nodeSize|Cluster-Layout#wiki-nodeSize]] - 为结点指定大小.
 
-### [[Force（力学）|Force-Layout]]
+
+### [[力学(Force)|Force-Layout]]
 
 * [[d3.layout.force|Force-Layout#wiki-force]] -节点（node）基于物理模拟的位置连接。
-* [[force.on|Force-Layout#wiki-on]] - 监听布局位置的变化。
+* [[force.on|Force-Layout#wiki-on]] - 监听布局位置的变化。(仅支持"start","step","end"三种事件)
 * [[force.nodes|Force-Layout#wiki-nodes]] - 获得或设置布局中的节点（node）阵列组。
 * [[force.links|Force-Layout#wiki-links]] - 获得或设置布局中节点间的连接（Link）阵列组。.
-* [[force.size|Force-Layout#wiki-size]] - get or set the layout size in *x* and *y*.
-* [[force.linkDistance|Force-Layout#wiki-linkDistance]] - get or set the link distance.
-* [[force.linkStrength|Force-Layout#wiki-linkStrength]] - get or set the link strength.
-* [[force.friction|Force-Layout#wiki-friction]] - get or set the friction coefficient.
-* [[force.charge|Force-Layout#wiki-charge]] - get or set the charge strength.
-* [[force.gravity|Force-Layout#wiki-gravity]] - get or set the gravity strength.
-* [[force.theta|Force-Layout#wiki-theta]] - get or set the accuracy of the charge interaction.
-* [[force.start|Force-Layout#wiki-start]] - start or restart the simulation when the nodes change.
-* [[force.resume|Force-Layout#wiki-resume]] - reheat the cooling parameter and restart simulation.
-* [[force.stop|Force-Layout#wiki-stop]] - immediately terminate the simulation.
-* [[force.alpha|Force-Layout#wiki-alpha]] - get or set the layout's cooling parameter.
-* [[force.tick|Force-Layout#wiki-tick]] - run the layout simulation one step.
-* [[force.drag|Force-Layout#wiki-drag]] - bind a behavior to nodes to allow interactive dragging.
+* [[force.size|Force-Layout#wiki-size]] - 获取或设置布局的 *宽* 和 *高* 的大小.
+* [[force.linkDistance|Force-Layout#wiki-linkDistance]] - 获取或设置节点间的连接线距离.
+* [[force.linkStrength|Force-Layout#wiki-linkStrength]] - 获取或设置节点间的连接强度.
+* [[force.friction|Force-Layout#wiki-friction]] - 获取或设置摩擦系数.
+* [[force.charge|Force-Layout#wiki-charge]] - 获取或设置节点的电荷数.(电荷数决定结点是互相排斥还是吸引)
+* [[force.gravity|Force-Layout#wiki-gravity]] - 获取或设置节点的引力强度.
+* [[force.theta|Force-Layout#wiki-theta]] - 获取或设置电荷间互相作用的强度.
+* [[force.start|Force-Layout#wiki-start]] - 开启或恢复结点间的位置影响.
+* [[force.resume|Force-Layout#wiki-resume]] - 设置冷却系数为0.1,并重新调用start()函数.
+* [[force.stop|Force-Layout#wiki-stop]] - 立刻终止结点间的位置影响.(等同于将*冷却系数*设置为0)
+* [[force.alpha|Force-Layout#wiki-alpha]] - 获取或设置布局的冷却系数.(冷却系数为0时,节点间不再互相影响)
+* [[force.tick|Force-Layout#wiki-tick]] - 让布局运行到下一步.
+* [[force.drag|Force-Layout#wiki-drag]] - 获取当前布局的拖拽对象实例以便进一步绑定处理函数.
 
-### [[Hierarchy|Hierarchy-Layout]]
+### [[层级布局(Hierarchy)|Hierarchy-Layout]]
 
-* [[d3.layout.hierarchy|Hierarchy-Layout#wiki-hierarchy]] - derive a custom hierarchical layout implementation.
-* [[hierarchy.sort|Hierarchy-Layout#wiki-sort]] - get or set the comparator function for sibling nodes.
-* [[hierarchy.children|Hierarchy-Layout#wiki-children]] - get or set the accessor function for child nodes.
-* [[hierarchy.nodes|Hierarchy-Layout#wiki-nodes]] - compute the layout and return the array of nodes.
-* [[hierarchy.links|Hierarchy-Layout#wiki-links]] - compute the parent-child links between tree nodes.
-* [[hierarchy.value|Hierarchy-Layout#wiki-value]] - get or set the value accessor function.
-* [[hierarchy.revalue|Hierarchy-Layout#wiki-revalue]] - recompute the hierarchy values.
+* [[d3.layout.hierarchy|Hierarchy-Layout#wiki-hierarchy]] - 获得一个自定义的层级布局的实现.
+* [[hierarchy.sort|Hierarchy-Layout#wiki-sort]] - 获取或设置一个函数, 用来给兄弟节点(同一父结点的子结点)的排序.
+* [[hierarchy.children|Hierarchy-Layout#wiki-children]] - 获取或设置子结点的访问器.
+* [[hierarchy.nodes|Hierarchy-Layout#wiki-nodes]] - 计算并返回指定结点的子结点信息.
+* [[hierarchy.links|Hierarchy-Layout#wiki-links]] - 指定一个子结点数组(通常是**nodes**函数返回值), 计算它们与父结点的连接信息.
+* [[hierarchy.value|Hierarchy-Layout#wiki-value]] - 获取或设置结点的**值**访问器.
+* [[hierarchy.revalue|Hierarchy-Layout#wiki-revalue]] - 重新计算层级布局.
 
-### [[Histogram|Histogram-Layout]]
+### [[直方图(Histogram)|Histogram-Layout]]
 
-* [[d3.layout.histogram|Histogram-Layout#wiki-histogram]] - construct a new default histogram layout.
-* [[histogram|Histogram-Layout#wiki-_histogram]] - compute the distribution of data using quantized bins.
-* [[histogram.value|Histogram-Layout#wiki-value]] - get or set the value accessor function.
-* [[histogram.range|Histogram-Layout#wiki-range]] - get or set the considered value range.
-* [[histogram.bins|Histogram-Layout#wiki-bins]] - specify how values are organized into bins.
-* [[histogram.frequency|Histogram-Layout#wiki-frequency]] - compute the distribution as counts or probabilities.
+* [[d3.layout.histogram|Histogram-Layout#wiki-histogram]] - 构建一个默认直方图(用来表示一组离散数字的分布,横轴表示区间,纵轴表示区间内样本数量或样本百分比).
+* [[histogram.value|Histogram-Layout#wiki-value]] - 获取或设置值访问器.
+* [[histogram.range|Histogram-Layout#wiki-range]] - 获取或设置合法值范围.
+* [[histogram.bins|Histogram-Layout#wiki-bins]] - 指定如何将数据分组到不同的区间(bin)里, 返回一个[[构造函数|Histogram-Layout#wiki-_histogram]] .
+* [[histogram|Histogram-Layout#wiki-_histogram]] - 根据已设置的区间将数据分组,返回已分组的二维数组(compute the distribution of data using quantized bins).
+* [[histogram.frequency|Histogram-Layout#wiki-frequency]] - 设置直方图Y轴值是区间内数据的总量还是百分比(compute the distribution as counts or probabilities).
 
-### [Pack](Pack-Layout)
+### [层包(Pack)](Pack-Layout)
 
-* [d3.layout.pack](Pack-Layout#wiki-pack) - produce a hierarchical layout using recursive circle-packing.
-* [pack.sort](Pack-Layout#wiki-sort) - control the order in which sibling nodes are traversed.
-* [pack.children](Pack-Layout#wiki-children) - get or set the children accessor function.
-* [pack.nodes](Pack-Layout#wiki-nodes) - compute the pack layout and return the array of nodes.
-* [pack.links](Pack-Layout#wiki-links) - compute the parent-child links between tree nodes.
-* [pack.value](Pack-Layout#wiki-value) - get or set the value accessor used to size circles.
-* [pack.size](Pack-Layout#wiki-size) - specify the layout size in *x* and *y*.
-* [pack.radius](Pack-Layout#wiki-radius) - specify the node radius, rather than deriving it from value.
-* [pack.padding](Pack-Layout#wiki-padding) - specify the layout padding in (approximate) pixels.
+* [d3.layout.pack](Pack-Layout#wiki-pack) - 用递归的圆环表现一个多层级布局.
+* [pack.sort](Pack-Layout#wiki-sort) - 获取或设置一个函数, 用来给兄弟节点(同一父结点的子结点)排序.
+* [pack.children](Pack-Layout#wiki-children) - 获取或设置子结点的访问器.
+* [pack.nodes](Pack-Layout#wiki-nodes) - 计算并返回指定结点的子结点信息.
+* [pack.links](Pack-Layout#wiki-links) - 指定一个子结点数组(通常是**nodes**函数返回值), 计算它们与父结点的连接信息.
+* [pack.value](Pack-Layout#wiki-value) - 获取或设置一个函数, 用来计算圆环的大小(近似值).
+* [pack.size](Pack-Layout#wiki-size) - 设置整个布局画布的 *宽* and *高*.
+* [pack.radius](Pack-Layout#wiki-radius) - 如果不想结点半径与结点的值相同, 可以传入一个函数用来计算结点半径.
+* [pack.padding](Pack-Layout#wiki-padding) - 指定相邻结点之点的间距(近似值).
 
-### [[Partition|Partition-Layout]]
+### [分区(Partition)](Partition-Layout)
 
-* [[d3.layout.partition|Partition-Layout#wiki-partition]] - recursively partition a node tree into a sunburst or icicle.
-* [[partition.sort|Partition-Layout#wiki-sort]] - control the order in which sibling nodes are traversed.
-* [[partition.children|Partition-Layout#wiki-children]] - get or set the children accessor function.
-* [[partition.nodes|Partition-Layout#wiki-nodes]] - compute the partition layout and return the array of nodes.
-* [[partition.links|Partition-Layout#wiki-links]] - compute the parent-child links between tree nodes.
-* [[partition.value|Partition-Layout#wiki-value]] - get or set the value accessor used to size circles.
-* [[partition.size|Partition-Layout#wiki-size]] - specify the layout size in *x* and *y*.
+* [d3.layout.partition](Partition-Layout#wiki-partition) - 将一棵树递归的分区.
+* [partition.sort](Partition-Layout#wiki-sort) - 获取或设置一个函数, 用来给兄弟节点(同一父结点的子结点)排序.
+* [partition.children](Partition-Layout#wiki-children) - 获取或设置子结点的访问器.
+* [partition.nodes](Partition-Layout#wiki-nodes) - 计算并返回指定结点的子结点信息.
+* [partition.links](Partition-Layout#wiki-links) - 指定一个子结点数组(通常是**nodes**函数返回值), 计算它们与父结点的连接信息.
+* [partition.value](Partition-Layout#wiki-value) - 设置一个函数来来计算分区的值.
+* [partition.size](Partition-Layout#wiki-size) - 设置整个布局画布的 *宽* and *高*.
 
 ### [[Pie|Pie-Layout]]
 

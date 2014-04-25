@@ -2,10 +2,21 @@
 
 Welcome to the **D3 gallery**! Feel free to add links to your work! More examples are available on [bl.ocks.org/mbostock](http://bl.ocks.org/mbostock). If you want to share an example and don't have your own hosting, consider using [Gist](http://gist.github.com) and [bl.ocks.org](http://bl.ocks.org).
 
+
+## Game
+
+<table>
+<tr height="207" valign="top">
+
+<td>A game based on d3<br><a href="http://wenchaojiang.github.io/d3game/"><img src="http://wenchaojiang.github.io/d3game/ScreenShot.png" width="202"></a></td>
+
+</tr>
+</table>
 ## Visual Index
 
 <table>
 <tr height="207" valign="top">
+    
     <td>Box Plots<br><a href="http://bl.ocks.org/mbostock/4061502"><img src="http://d3js.org/ex/box.png" width="202"></a></td>
     <td>Bubble Chart<br><a href="http://bl.ocks.org/mbostock/4063269"><img src="http://d3js.org/ex/bubble.png" width="202"></a></td>
     <td>Bullet Charts<br><a href="http://bl.ocks.org/mbostock/4061961"><img src="http://d3js.org/ex/bullet.png" width="202"></a></td>
@@ -293,6 +304,8 @@ src="https://s3.amazonaws.com/vida-production/thumbnails/N4jSip7n68yQ48DXp" widt
   </tr>
   <tr height="146" valign="top">
     <td>Bar Chart Multiples<br><a href="https://vida.io/documents/ZCzewTza4ZSzMWSBG"><img src="https://s3.amazonaws.com/vida-production/thumbnails/ZCzewTza4ZSzMWSBG" width="100"></a></td>
+    <td>d3pie - pie chart generator and lib
+<a href="http://d3pie.org"><img src="http://d3pie.org/website/images/d3pie-screenshot.png" width="200" /></a></td>
   </tr>
 </table>
 
@@ -488,6 +501,7 @@ src="https://s3.amazonaws.com/vida-production/thumbnails/N4jSip7n68yQ48DXp" widt
 * [Weather and UK Agricultural Yields Regression Results](http://helenjacksonanalytic.co.uk/agri.html) - Helen Jackson
 * [Simple Schelling Model of Urban Segregation](http://helenjacksonanalytic.co.uk/schelling.html) - Helen Jackson
 * [Sensitivity Analysis of Renewable Technology Costs](http://helenjacksonanalytic.co.uk/sens_analysis.html) - Helen Jackson
+* [UK Electricity Supply Crunch](http://helenjacksonanalytic.co.uk/power.html) - Helen Jackson
 * [New Years Resolutions and Search Trends] (http://www.bytemuse.com/post/resolutions-and-search-trends/) - Chris Polis
 * [Geometric Proof of the Pythagorean theorem] (http://www.bytemuse.com/post/geometric-proof-of-the-pythagorean-theorem-in-d3-js/) - Chris Polis
 * [NHL Cap Hits] (http://caphits.com) - Joe Meissler
@@ -497,6 +511,8 @@ src="https://s3.amazonaws.com/vida-production/thumbnails/N4jSip7n68yQ48DXp" widt
 * [Beijing Air Pollution Visualization](http://scottcheng.github.io/bj-air-vis/) - Scott Cheng
 * [China Historical Films Timeline](http://lcreation.fr/artnum/china_films_timeline.html) - Laurent C.
 * [What the SA job scene looks like for developers](http://ventureburn.com/2014/04/what-the-sa-job-scene-looks-like-for-developers-infographic/) - Eshaam Rabaney
+* [Can we have a Pie  chart like this?](http://bl.ocks.org/anwargm/11145882) - Anwarhusen Malgave
+* [And like this? A Pie  chart with dofferent angle](http://bl.ocks.org/anwargm/11152574) - Anwarhusen Malgave
 
 ### Collections
 

@@ -110,7 +110,7 @@ Set the text content to the specified value on all selected elements when the tr
 
 <a name="tween" href="Transitions#wiki-tween">#</a> transition.<b>tween</b>(<i>name</i>, <i>factory</i>)
 
-Registers a custom tween for the specified *name*. When the transition starts, the specified *factory* function will be invoked for each selected element in the transition, so as to compute the tween function. If the factory returns null, then the tween is not run on the selected element. This method is used internally by the [attr](#wiki-attr) and [style](#wiki-style) tweens, and can be used to interpolate other document content. For example, to interpolate text content:
+Registers a custom tween for the specified *name*. When the transition starts, the specified *factory* function will be invoked for each selected element in the transition with that element's `data` and `index` as arguments, so as to compute the tween function. If the factory returns null, then the tween is not run on the selected element. This method is used internally by the [attr](#wiki-attr) and [style](#wiki-style) tweens, and can be used to interpolate other document content. For example, to interpolate text content:
 
 ```javascript
 selection.transition().tween("text", function() {
@@ -121,7 +121,7 @@ selection.transition().tween("text", function() {
 });
 ```
 
-Tweens are typically written as reusable functions (say, closures) rather than the above example which hard-codes the transition to "yellow". See D3's source for inspiration.
+Tweens are typically written as reusable functions (say, closures) rather than the above example which hard-codes the transition to "yellow". However, the factory and tween do not have access to anything besides the element, `data`, and `iterator`. See D3's source for inspiration.
 
 <a name="remove" href="Transitions#wiki-remove">#</a> transition.<b>remove</b>()
 

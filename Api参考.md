@@ -552,50 +552,51 @@ d3 库所提供的所有 API 都在 d3 命名空间下。d3 库使用[[语义版
 * [partition.value](Partition-Layout#wiki-value) - 设置一个函数来来计算分区的值.
 * [partition.size](Partition-Layout#wiki-size) - 设置整个布局画布的 *宽* and *高*.
 
-### [[Pie|Pie-Layout]]
+### [饼图(Pie)](Pie-Layout)
 
-* [[d3.layout.pie|Pie-Layout#wiki-pie]] - construct a new default pie layout.
-* [[pie|Pie-Layout#wiki-_pie]] - compute the start and end angles for arcs in a pie or donut chart.
-* [[pie.value|Pie-Layout#wiki-value]] - get or set the value accessor function.
-* [[pie.sort|Pie-Layout#wiki-sort]] - control the clockwise order of pie slices.
-* [[pie.startAngle|Pie-Layout#wiki-startAngle]] - get or set the overall start angle of the pie.
-* [[pie.endAngle|Pie-Layout#wiki-endAngle]] - get or set the overall end angle of the pie.
+* [d3.layout.pie](Pie-Layout#wiki-pie) - 构建一个默认的饼图.
+* [pie](Pie-Layout#wiki-_pie) - 该函数将传入的原始参数转换成可用于饼图或者环形图的数据结构.
+* [pie.value](Pie-Layout#wiki-value) - 获取或设置值访问器.
+* [pie.sort](Pie-Layout#wiki-sort) - 设置饼图顺时针方向的排序方法.
+* [pie.startAngle](Pie-Layout#wiki-startAngle) - 设置或获取整个饼图的起始角度.
+* [pie.endAngle](Pie-Layout#wiki-endAngle) - 设置或获取整个饼图的终止角度.
 
-### [[Stack|Stack-Layout]]
+### [堆叠图(Stack)](Stack-Layout)
 
-* [[d3.layout.stack|Stack-Layout#wiki-stack]] - construct a new default stack layout.
-* [[stack|Stack-Layout#wiki-_stack]] - compute the baseline for each series in a stacked bar or area chart.
-* [[stack.values|Stack-Layout#wiki-values]] - get or set the values accessor function per series.
-* [[stack.order|Stack-Layout#wiki-order]] - control the order in which series are stacked.
-* [[stack.offset|Stack-Layout#wiki-offset]] - specify the overall baseline algorithm.
-* [[stack.x|Stack-Layout#wiki-x]] - get or set the *x*-dimension accessor function.
-* [[stack.y|Stack-Layout#wiki-y]] - get or set the *y*-dimension accessor function.
-* [[stack.out|Stack-Layout#wiki-out]] - get or set the output function for storing the baseline.
+* [d3.layout.stack](Stack-Layout#wiki-stack) - 构建一个默认的堆叠图(用来展示一系列x轴相同的面积图或者立方图).
+* [stack](Stack-Layout#wiki-_stack) - 计算每一层的基线.
+* [stack.values](Stack-Layout#wiki-values) - 设置或者获取每层的值访问器.
+* [stack.order](Stack-Layout#wiki-order) - 设置每层的排序.
+* [stack.offset](Stack-Layout#wiki-offset) - 指定总的基线算法.
+* [stack.x](Stack-Layout#wiki-x) - 设置或获取每层的x轴访问器.
+* [stack.y](Stack-Layout#wiki-y) - 设置或获取每层的y轴访问器.
+* [stack.out](Stack-Layout#wiki-out) - 设置或获取用来储存基线的输出函数.
 
-### [[Tree|Tree-Layout]]
+### [树(Tree)](Tree-Layout)
 
-* [[d3.layout.tree|Tree-Layout#wiki-tree]] - position a tree of nodes tidily.
-* [[tree.sort|Tree-Layout#wiki-sort]] - control the order in which sibling nodes are traversed.
-* [[tree.children|Tree-Layout#wiki-children]] - get or set the children accessor function.
-* [[tree.nodes|Tree-Layout#wiki-nodes]] - compute the tree layout and return the array of nodes.
-* [[tree.links|Tree-Layout#wiki-links]] - compute the parent-child links between tree nodes.
-* [[tree.separation|Tree-Layout#wiki-separation]] - get or set the spacing function between neighboring nodes.
-* [[tree.size|Tree-Layout#wiki-size]] - specify the layout size in *x* and *y*.
-* [[tree.nodeSize|Tree-Layout#wiki-nodeSize]] - specify a fixed size for each node.
+* [d3.layout.tree](Tree-Layout#wiki-tree) - position a tree of nodes tidily.
+* [tree.sort](Tree-Layout#wiki-sort) - 设置或获取一个函数, 用来给兄弟节点(同一父结点的子结点)排序.
+* [tree.children](Tree-Layout#wiki-children) - 设置或获取子结点的访问器.
+* [tree.nodes](Tree-Layout#wiki-nodes) - 计算并返回指定结点的子结点信息.
+* [tree.links](Tree-Layout#wiki-links) - 指定一个子结点数组(通常是**nodes**函数返回值), 计算它们与父结点的连接信息.
+* [tree.separation](Tree-Layout#wiki-separation) - 设置或获取相隔结点之间的间隔计算函数.
+* [tree.size](Tree-Layout#wiki-size) - 指定整个布局的宽和高.
+* [tree.nodeSize](Tree-Layout#wiki-nodeSize) - 给全部结点指定一个固定的大小(会导致[tree.size](Tree-Layout#wiki-size)失效).
 
-### [[Treemap|Treemap-Layout]]
+### [矩阵树(Treemap)](Treemap-Layout)
 
-* [[d3.layout.treemap|Treemap-Layout#wiki-treemap]] - use recursive spatial subdivision to display a tree of nodes.
-* [[treemap.sort|Treemap-Layout#wiki-sort]] - control the order in which sibling nodes are traversed.
-* [[treemap.children|Treemap-Layout#wiki-children]] - get or set the children accessor function.
-* [[treemap.nodes|Treemap-Layout#wiki-nodes]] - compute the treemap layout and return the array of nodes.
-* [[treemap.links|Treemap-Layout#wiki-links]] - compute the parent-child links between tree nodes.
-* [[treemap.value|Treemap-Layout#wiki-value]] - get or set the value accessor used to size treemap cells.
-* [[treemap.size|Treemap-Layout#wiki-size]] - specify the layout size in *x* and *y*.
-* [[treemap.padding|Treemap-Layout#wiki-padding]] - specify the padding between a parent and its children.
-* [[treemap.round|Treemap-Layout#wiki-round]] - enable or disable rounding to exact pixels.
-* [[treemap.sticky|Treemap-Layout#wiki-sticky]] - make the layout sticky for stable updates.
-* [treemap.mode](Treemap-Layout#wiki-mode) - change the treemap layout algorithm.
+* [d3.layout.treemap](Treemap-Layout#wiki-treemap) - 返回一个矩阵树对象(用矩阵来展示一颗树).
+* [treemap.sort](Treemap-Layout#wiki-sort) - 设置或获取一个函数, 用来给兄弟节点(同一父结点的子结点)排序.
+* [treemap.children](Treemap-Layout#wiki-children) - 设置或获取子结点的访问器.
+* [treemap.nodes](Treemap-Layout#wiki-nodes) - 计算并返回指定结点的子结点信息.
+* [treemap.links](Treemap-Layout#wiki-links) - 指定一个子结点数组(通常是**nodes**函数返回值), 计算它们与父结点的连接信息.
+* [treemap.value](Treemap-Layout#wiki-value) - 设置或获取一个用来计算单元格大小的值访问器.
+* [treemap.size](Treemap-Layout#wiki-size) - 指定整个布局的宽和高.
+* [treemap.padding](Treemap-Layout#wiki-padding) - 指定父结点和子结点的间距.
+* [treemap.round](Treemap-Layout#wiki-round) - 禁用或启用边界补偿.
+* [treemap.sticky](Treemap-Layout#wiki-sticky) - 让布局更"粘"以保证在更新数据时有平滑的动画效果.
+* [treemap.mode](Treemap-Layout#wiki-mode) - 更改矩阵树的布局算法.
+
 
 ## [d3.geo (Geography)](Geo)
 

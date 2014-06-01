@@ -30,16 +30,23 @@ function(d) { return d[1]; }
 
 <a name="clipExtent" href="#wiki-clipExtent">#</a> voronoi.<b>clipExtent</b>([<i>extent</i>])
 
-Gets or sets the clip extent of the Voronoi layout; see [this example](http://bl.ocks.org/mbostock/4237768). This implementation does not clip the returned polygons by default, but will clip them to a given rectangle if specified; this is strongly recommended, as unclipped polygons may have large coordinates which do not display correctly.
+If *extent* is specified, sets the clip extent of the Voronoi layout to the specified bounds and returns the layout. The *extent* bounds are specified as an array [​[<i>x0</i>, <i>y0</i>], [<i>x1</i>, <i>y1</i>]​], where <i>x0</i> is the left side of the extent, <i>y0</i> is the top, <i>x1</i> is the right and <i>y1</i> is the bottom. If *extent* is null, no clipping is performed. If *extent* is not specified, returns the current clip extent which defaults to null.
+
+See [this example](http://bl.ocks.org/mbostock/4237768). Use of a clip extent is strongly recommended, as unclipped polygons may have large coordinates which do not display correctly.
 
 Alternatively, you can also employ custom clipping without specifying a size, either in SVG or by post-processing with [polygon.clip](Polygon-Geom#wiki-clip).
 
 <a name="links" href="#wiki-links">#</a> voronoi.<b>links</b>(<i>data</i>)
 
-…
+Returns the Delaunay triangulation of the specified *data* array as an array of links. Each link has the following attributes:
+
+* source - the source node (an element in *data*).
+* target - the target node (an element in *data*).
+
+The <a href="http://bl.ocks.org/mbostock/1073373">Force-Directed States of America</a> uses an array of such links to create a force-directed graph.
 
 <a name="triangles" href="#wiki-triangles">#</a> voronoi.<b>triangles</b>(<i>data</i>)
 
 <a href="http://bl.ocks.org/mbostock/4341156"><img src="http://bl.ocks.org/mbostock/raw/4341156/thumbnail.png" width="202"></a>
 
-Returns an array of triangles.
+Returns the <a href="https://en.wikipedia.org/wiki/Delaunay_triangulation">Delaunay triangulation</a> of the specified *data* array as an array of triangles.  Each triangle is a three-element array containing elements from *data*.

@@ -175,8 +175,8 @@ Welcome to the **D3 gallery**! Feel free to add links to your work! More example
     <td>xkcd-style Comic Narrative Charts<br/><a href="http://csclub.uwaterloo.ca/~n2iskand/?page_id=13"><img src="http://csclub.uwaterloo.ca/~n2iskand/wp-content/uploads/2013/06/Screen-Shot-2013-06-08-at-12.04.47-PM-300x200.png" width="250"></a></td>
 </tr>
 <tr>
-    <td>GitHub Visualizer<br/><a href="http://artzub.com/ghv/#repo=d3&climit=100&user=mbostock&run"><img src="https://f.cloud.github.com/assets/134249/1274358/39cb552a-2d96-11e3-9936-c892a2f81bb6.gif" width="200"></a></td>
-    <td>WorldBank Contract Awards<br/><a href="http://artzub.com/d3/wbca/"><img src="http://img442.imageshack.us/img442/4673/g1k.png" width="200"></a></td>
+    <td>GitHub Visualizer<br/><a href="http://ghv.artzub.com/#repo=d3&climit=100&user=mbostock&run"><img src="https://f.cloud.github.com/assets/134249/1274358/39cb552a-2d96-11e3-9936-c892a2f81bb6.gif" width="200"></a></td>
+    <td>WorldBank Contract Awards<br/><a href="http://d3.artzub.com/wbca/"><img src="http://img442.imageshack.us/img442/4673/g1k.png" width="200"></a></td>
     <td>Site or blog concept browser<br/><a href="http://xliberation.com/googlecharts/d3concept.html"><img src="http://xliberation.com/googlecharts/1774.png" width="200"></a></td>
     <td>Global power structure<br/><a href="http://WhoDoTheyServe.com"><img src="http://dizzib.github.io/wdts/asset/d3-thumb-200x200.png" width="200"></a></td>
 </tr>
@@ -262,6 +262,15 @@ src="https://s3.amazonaws.com/vida-production/thumbnails/N4jSip7n68yQ48DXp" widt
 
 <td>A game based on d3<br><a href="http://wenchaojiang.github.io/d3game/"><img src="http://wenchaojiang.github.io/d3game/ScreenShot.png" width="202"></a></td>
 </tr>
+
+<tr>
+<td>Viroscope - virus taxonomy viewer<br><a href="http://viroscope.info/"><img src="http://jon.es/other/viroscope.png" width="202"></a></td>
+
+<td>Twitter & Reddit topics during week one of MH-370's disappearance<br><a href="http://decisive-ui.github.io/Hierarchie"><img src="http://decisive-ui.github.io/Hierarchie/app/img/layer.png" width="202"></a></td>
+    <td>Eurovision song contest voting oddities<br><a href="http://xliberation.com/e/d3euro.html"><img src="http://ramblings.mcpher.com/Home/excelquirks/d3/dceuro/5015.png" width="202"></a></td>
+<td>SizeViewer<br/><a href="https://d3.artzub.com/sv/"><img src="http://artzub.com/d3/sv/images/sv.gif" width="200"></a></td>
+</tr>
+
 
 </table>
 
@@ -504,6 +513,12 @@ src="https://s3.amazonaws.com/vida-production/thumbnails/N4jSip7n68yQ48DXp" widt
 * [What the SA job scene looks like for developers](http://ventureburn.com/2014/04/what-the-sa-job-scene-looks-like-for-developers-infographic/) - Eshaam Rabaney
 * [Can we have a Pie  chart like this?](http://bl.ocks.org/anwargm/11145882) - Anwarhusen Malgave
 * [And like this? A Pie  chart with dofferent angle](http://bl.ocks.org/anwargm/11152574) - Anwarhusen Malgave
+* [Tracking Flu Outbreaks with Wikipedia](http://www.additiveanalytics.com/solutions/flu_tracker) - Laura Hamilton
+* [Surgery Prices by State](http://www.additiveanalytics.com/solutions/nationwide_price_compare) - Laura Hamilton
+* [Eurovision song contest voting oddities] (http://xliberation.com/e/d3euro.html) - Bruce McPherson
+* [DogeOS/SmartOS SMF browser] (http://www.dogeos.net/smfgraph/) - LI, Yu
+* [Members of the Lower House of the Parliament of India] (http://www.datafootprints.com/loksabha/) - Raj Verma
+* [Archive of polling data for Austria] (http://www.strategieanalysen.at/umfragen/) - Flooh Perlot
 
 ### Collections
 
@@ -963,22 +978,23 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [CSSdeck: Repulsion example](http://cssdeck.com/labs/d3-repulsive)
 
 #### Products
-* [Ubiq Analytics: MySQL Analytics & Reporting made easy](http://www.ubiq.co)
-* [DropTask: Visual task management application using D3 for visuals](https://www.droptask.com)
 * [Bitdeli: Custom analytics with Python and GitHub](https://bitdeli.com/)
-* [Cube: Time Series Data Collection & Analysis](http://square.github.com/cube/)
-* [Fast Multidimensional Filtering for Coordinated Views](http://square.github.com/crossfilter/)
-* [Polychart: A browser-based platform for exploring data and creating charts](http://polychart.com/)
-* [Plot.io (swallowed by Platfora)](http://plot.io/)
 * [Chart.io: The Easiest Business Dashboard You'll Ever Use](http://chart.io/)
-* [Trisul Network Analytic](http://trisul.org/)
+* [Cube: Time Series Data Collection & Analysis](http://square.github.com/cube/)
+* [Datacopia.com: Automated data visualization, Charts, and Analysis](http://www.datacopia.com)
+* [DropTask: Visual task management application using D3 for visuals](https://www.droptask.com)
 * [Explore Analytics: cloud-based data analytics and visualization](http://exploreanalytics.com/)
-* [Meshu turns your places into beautiful objects.](http://meshu.io/)
-* [Reports for Simple](http://www.simple.com/blog/Simple/announcing-reports)
-* [Nodal is a fun way to view your GitHub network graph](http://nodal.me/login) - Jesse Vogt, Matt Stockton, and Kris Gösser
+* [Fast Multidimensional Filtering for Coordinated Views](http://square.github.com/tesseract/)
 * [InfoCaptor Dashboards with D3 and canvas](http://www.infocaptor.com)
+* [Meshu turns your places into beautiful objects.](http://meshu.io/)
 * [Mohiomap: A Visual Memory for Evernote](https://www.moh.io/)
 * [MortgageBloom Calculator](http://mortgagebloom.com)
+* [Nodal is a fun way to view your GitHub network graph](http://nodal.me/login) - Jesse Vogt, Matt Stockton, and Kris Gösser
+* [Plot.io (swallowed by Platfora)](http://plot.io/)
+* [Polychart: A browser-based platform for exploring data and creating charts](http://polychart.com/)
+* [Reports for Simple](http://www.simple.com/blog/Simple/announcing-reports)
+* [Trisul Network Analytic](http://trisul.org/)
+* [Ubiq Analytics: MySQL Analytics & Reporting made easy](http://www.ubiq.co)
 
 #### Store Apps
 * [Presentation Next: A Windows 8 HTML5/SVG Presentation Builder](http://apps.microsoft.com/windows/en-us/app/presentation-next/57c55802-1bdd-48c9-bf8b-e9e3c24cf051)

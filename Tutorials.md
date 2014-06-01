@@ -45,6 +45,8 @@ Please feel free to add links to your work!
 * [Introduction to D3, with applications to big data](http://www.samselikoff.com/tutorials/intro-to-d3-big-data.html) - Sam Selikoff
 * [D3 Dynamic Tables with Nested Data](http://bl.ocks.org/LeeMendelowitz/11383724) - Lee Mendelowitz
 * [Getting started with D3.js](http://eyalarubas.com/getting-started-with-d3js.html) - Eyal Arubas
+* [Visualizing Data with D3.js](http://uwdata.github.io/d3-tutorials/#/) - Tutorials for [Data Visualization Course](http://cse.uw.edu/512) at University of Washington (compiled by Kanit "Ham" Wongsuphasawat)
+* [On D3 Components](http://ag.svbtle.com/on-d3-components) by Pedram Emrouznejad
 
 ### Specific Techniques
 
@@ -110,3 +112,4 @@ Please feel free to add links to your work!
 * [Interactive Data Visualization for the Web](http://ofps.oreilly.com/titles/9781449339739/)<br>Scott Murray, O'Reilly Media, November 2012
 * [Data Visualization with d3.js](http://www.packtpub.com/data-visualization-with-d3js/book)<br>Swizec Teller, Packt Publishing, October 2013
 * [Data Visualization with D3.js Cookbook](http://www.packtpub.com/data-visualization-with-d3-js-cookbook/book)<br>Nick Qi Zhu, Packt Publishing, October 2013
+* [D3.js in Action](http://www.manning.com/meeks/)<br>Elijah Meeks, Manning Publications, 2014

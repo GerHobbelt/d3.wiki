@@ -37,12 +37,16 @@ Please feel free to add links to your work!
 * [learning D3.js(1)(Chinese)](http://www.d3js.cn/?p=24) - jtyjty99999
 * [First glance on D3.js (codecademy course)](http://www.codecademy.com/courses/web-beginner-en-kcP9b) - Jiecheng
 * [Creating Interactive Charts with D3.js](http://blog.ilukwe.com/post/52094586400/creating-interactive-charts-with-d3-js) - Anthony Ilukwe
-* [A simple walkthrough of D3's enter-update-exit Data Pattern with Google Maps](http://informatics.unep-wcmc.org/blog/blog/2013/06/18/a-simple-walkthrough-of-d3-s-enter-update-exit-data-pattern-with-google-maps/) - Decio Battaglia
 * [How to handle dynamic JSON Data (enter/exit)](http://pothibo.com/2013/09/d3-js-how-to-handle-dynamic-json-data/) - Pier-Olivier Thibault
 * [Understanding Selections](http://prcweb.co.uk/lab/selection/) - Peter Cook
 * [Visualize with d3js](http://hsilomedus.me/wp-content/uploads/javadayd3/index.html) - Pance Cavkovski
 * [Drawing a many-to-many relationship with a simple blog-post-tag example](http://vijayrc.com/vectorclocks/vrc/post/d3) - Vijay Chakravarthy
 * [Rapid D3.js Tutorials](http://www.youtube.com/watch?v=xMSykYiq3SY&list=PLRJOPJMJE3OTcg5TNV6ZdbIDbFITu2OXu) - Phuoc Do of [vida.io](http://vida.io)
+* [Introduction to D3, with applications to big data](http://www.samselikoff.com/tutorials/intro-to-d3-big-data.html) - Sam Selikoff
+* [D3 Dynamic Tables with Nested Data](http://bl.ocks.org/LeeMendelowitz/11383724) - Lee Mendelowitz
+* [Getting started with D3.js](http://eyalarubas.com/getting-started-with-d3js.html) - Eyal Arubas
+* [Visualizing Data with D3.js](http://uwdata.github.io/d3-tutorials/#/) - Tutorials for [Data Visualization Course](http://cse.uw.edu/512) at University of Washington (compiled by Kanit "Ham" Wongsuphasawat)
+* [On D3 Components](http://ag.svbtle.com/on-d3-components) by Pedram Emrouznejad
 
 ### Specific Techniques
 
@@ -58,13 +62,8 @@ Please feel free to add links to your work!
 * [Creating a Polar Area Diagram](http://kreese.net/blog/2012/08/26/d3-js-creating-a-polar-area-diagram-radial-bar-chart/) - Kristopher Reese
 * [Smooth Transitioning of Polar Area Diagrams](http://kreese.net/blog/2013/06/26/d3-js-smooth-transitioning-of-polar-area-diagram/) - Kristopher Reese
 * [Building a lightweight, flexible d3.js dashboard (3-part series)](http://ufert.se/user-acquisition/mobile-game-monetization/building-a-lightweight-flexible-d3-js-dashboard-part-1-of-2/) - Eric Seufert
-
-### Database Integration
-
-* [Integrating D3 with a CouchDB database 1](https://github.com/mbostock/d3/wiki/Integrating-D3-with-a-CouchDB-database-1) - Reinhard Engel
-* [Integrating D3 with a CouchDB database 2](https://github.com/mbostock/d3/wiki/Integrating-D3-with-a-CouchDB-database-2) - Reinhard Engel
-* [Integrating D3 with a CouchDB database 3](https://github.com/mbostock/d3/wiki/Integrating-D3-with-a-CouchDB-database-3) - Reinhard Engel
-* [Integrating D3 with a CouchDB database 4](https://github.com/mbostock/d3/wiki/Integrating-D3-with-a-CouchDB-database-4) - Simon Metson
+* [Integrating D3 with a CouchDB database](https://gist.github.com/anonymous/9275891) - Reinhard Engel and Simon Metson
+* [An interactive explanation of quadtrees](http://jimkang.com/quadtreevis/) - Jim Kang
 
 ## Blogs
 
@@ -73,8 +72,6 @@ Please feel free to add links to your work!
 * [Jérôme Cukier](http://www.jeromecukier.net/blog/category/d3/)
 * [Jim Vallandingham](http://vallandingham.me/)
 * [Bharat Bhole](http://knowledgestockpile.blogspot.com/search/label/D3)
-
-Also checkout [D3.js on Hacker Notes](http://www.thehackernotes.com/mbostock/d3)
 
 ## Talks and Videos
 
@@ -97,6 +94,7 @@ Also checkout [D3.js on Hacker Notes](http://www.thehackernotes.com/mbostock/d3)
 * [An Intro to D3.js - Data-Driven Delight](http://anna.ps/talks/fel/)<br>Anna Powell-Smith, Front-End London, January 2013
 * [Building apps with D3.js](http://www.youtube.com/watch?v=hhSlX_r7GZA)<br>Nathan Vander Wilt, CascadiaJS, November 2013
 * [Data visualization for the web with D3.js (English slides)](http://ptamarit.com/slides-data-viz-web-d3/en/)<br>[Visualisation de données pour le web avec D3.js (French video)](http://www.infoq.com/fr/presentations/visualisation-donnees-web-d3js) [(French slides)](http://ptamarit.com/slides-data-viz-web-d3/fr/)<br>Pablo Tamarit, Soft-Shake conference, October 2013
+* [Ember and D3: Building a simple dashboard](http://www.samselikoff.com/blog/2013/08/09/ember-d3-simple-dashboards/)<br>Sam Selikoff, Boston Ember Meetup, August 2013
 
 ## Meetups
 
@@ -105,6 +103,7 @@ Also checkout [D3.js on Hacker Notes](http://www.thehackernotes.com/mbostock/d3)
 * [London d3.js User Group] (http://lanyrd.com/series/london-d3-js/)
 * [Boston d3.js User Group](http://www.meetup.com/Boston-d3-js-User-Group/)
 * [Berlin Visualization Group](http://www.meetup.com/Data-Visualization-Berlin/)
+* [Belo Horizonte d3.js User Group](http://www.meetup.com/d3js-BH/)
 
 ## Publications
 
@@ -113,3 +112,4 @@ Also checkout [D3.js on Hacker Notes](http://www.thehackernotes.com/mbostock/d3)
 * [Interactive Data Visualization for the Web](http://ofps.oreilly.com/titles/9781449339739/)<br>Scott Murray, O'Reilly Media, November 2012
 * [Data Visualization with d3.js](http://www.packtpub.com/data-visualization-with-d3js/book)<br>Swizec Teller, Packt Publishing, October 2013
 * [Data Visualization with D3.js Cookbook](http://www.packtpub.com/data-visualization-with-d3-js-cookbook/book)<br>Nick Qi Zhu, Packt Publishing, October 2013
+* [D3.js in Action](http://www.manning.com/meeks/)<br>Elijah Meeks, Manning Publications, 2014

@@ -24,7 +24,17 @@ Creates an asynchronous request for specified *url*. An optional *mime type* may
 
 <a name="header" href="#wiki-header">#</a> xhr.<b>header</b>(<i>name</i>[, <i>value</i>])
 
-If *value* is specified, sets the request header with the specified *name* to the specified value. If *value* is null, removes the request header with the specified *name*. If *value* is not specified, returns the current value of the request header with the specified *name*. Header names are case-insensitive. Request headers can only be modified before the request is [sent](#wiki-sent).
+If *value* is specified, sets the request header with the specified *name* to the specified value. If *value* is null, removes the request header with the specified *name*. If *value* is not specified, returns the current value of the request header with the specified *name*. Header names are case-insensitive.
+
+Request headers can only be modified before the request is [sent](#wiki-sent). Therefore, you cannot pass a callback to the [d3.xhr constructor](#wiki-d3_xhr) if you wish to specify a header. Instead, use [xhr.get](#wiki-get) or similar. For example:
+
+```js
+d3.csv("/path/to/file.csv")
+    .header("header-name", "header-value")
+    .get(function(error, data) {
+      // callback
+    });
+```
 
 <a name="mimeType" href="#wiki-mimeType">#</a> xhr.<b>mimeType</b>([<i>type</i>])
 
@@ -45,6 +55,26 @@ Issues this request using the GET method. If a *callback* is specified, it will 
 <a name="post" href="#wiki-post">#</a> xhr.<b>post</b>([<i>data</i>][, <i>callback</i>])
 
 Issues this request using the POST method, optionally posting the specified *data* in the request body. If a *callback* is specified, it will be invoked asynchronously when the request is done or errors; the callback is invoked with two arguments: the error, if any, and the response value. The response value is undefined if an error occurs. If no *callback* is specified, then "load" and "error" listeners should be registered via [xhr.on](#wiki-on). This method is a convenience wrapper of [xhr.send](#wiki-send).
+
+An example using URL encoding:
+
+```js
+d3.csv("/path/to/file.csv")
+    .header("Content-Type", "application/x-www-form-urlencoded")
+    .post("a=2&b=3", function(error, data) {
+      // callback
+    });
+```
+
+An example using JSON encoding:
+
+```js
+d3.csv("/path/to/file.csv")
+    .header("Content-Type", "application/json")
+    .post(JSON.stringify({a: 2, b: 3}), function(error, data) {
+      // callback
+    });
+```
 
 <a name="send" href="#wiki-send">#</a> xhr.<b>send</b>(<i>method</i>[, <i>data</i>][, <i>callback</i>])
 
@@ -69,7 +99,7 @@ If *listener* is not specified, returns the currently-assigned listener for the 
 
 ## Convenience Methods
 
-Often, d3.xhr is not used directly. Instead, one of the type-specific methods is used instead, such as [d3.text](#wiki-d3_text) for plain text, [d3.json](#wiki-d3_json) for JSON, [d3.xml](#wiki-d3_xml) for XML, [d3.html](#wiki-d3_html) for HTML, or [d3.csv](#wiki-d3_csv) for comma-separated values.
+Often, d3.xhr is not used directly. Instead, one of the type-specific methods is used instead, such as [d3.text](#wiki-d3_text) for plain text, [d3.json](#wiki-d3_json) for JSON, [d3.xml](#wiki-d3_xml) for XML, [d3.html](#wiki-d3_html) for HTML, [d3.csv](#wiki-d3_csv) for comma-separated values, and [d3.tsv](#wiki-d3_tsv) for tabulation-separated values.
 
 <a name="d3_text" href="Requests#wiki-d3_text">#</a> d3.<b>text</b>(<i>url</i>[, <i>mimeType</i>][, <i>callback</i>])
 

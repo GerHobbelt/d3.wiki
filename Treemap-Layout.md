@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ [[API Reference]] ▸ [[Layouts]] ▸ [Hierarchy](Hierarchy-Layout) ▸ **Treemap Layout**
 
-Introduced by [Ben Shneiderman](http://www.cs.umd.edu/hcil/treemap-history/) in 1991, a **treemap** recursively subdivides area into rectangles. As with [adjacency diagrams](Partition-Layout), the size of any node in the tree is quickly revealed. “Squarified” treemaps use approximately-square rectangles, which offer better readability and size estimation than naïve “slice-and-dice” subdivision. Fancier algorithms such as [Voronoi](http://portal.acm.org/citation.cfm?id=1056018.1056041) and [jigsaw](http://www.research.ibm.com/visual/papers/158-wattenberg-final3.pdf) treemaps also exist but are less common.
+Introduced by [Ben Shneiderman](http://www.cs.umd.edu/hcil/treemap-history/) in 1991, a **treemap** recursively subdivides area into rectangles. As with [adjacency diagrams](Partition-Layout), the size of any node in the tree is quickly revealed. “Squarified” treemaps use approximately-square rectangles, which offer better readability and size estimation than naïve “slice-and-dice” subdivision. Fancier algorithms such as [Voronoi](http://portal.acm.org/citation.cfm?id=1056018.1056041) and [jigsaw](http://hint.fm/papers/158-wattenberg-final3.pdf) treemaps also exist but are less common.
 
 [![treemap](treemap.png)](http://bl.ocks.org/mbostock/4063582)
 
@@ -49,7 +49,7 @@ svg.selectAll("path")
 If *children* is specified, sets the specified children accessor function. If *children* is not specified, returns the current children accessor function, which by default assumes that the input data is an object with a children array:
 
 ```javascript
-function children(d) {
+function children(d, depth) {
   return d.children;
 }
 ```
@@ -144,3 +144,7 @@ If *mode* is specified, sets the layout algorithm. If *mode* is not specified, r
 * slice - horizontal subdivision.
 * dice - vertical subdivision.
 * slice-dice - alternating between horizontal and vertical subdivision.
+
+<a name="ratio" href="#wiki-ratio">#</a> <b>ratio</b>([<i>ratio</i>])
+
+If *ratio* is specified, sets the layout ratio. If *ratio* is not specified, returns the current layout ratio, which defaults to `.5 * (1 + Math.sqrt(5))`

@@ -20,9 +20,9 @@ Create an animated transition. This is equivalent to `d3.select(document).transi
 
 When called with an optional *selection*, this method typically returns the specified selection; i.e., it is a no-op. However, within the context of [transition.each](#wiki-each), this method will create a new transition for the specified selection that inherits the delay, duration and other properties of the parent transition. This is useful for implementing [reusable components](http://bost.ocks.org/mike/chart/) that can be called either on selections or on transitions, in the latter case supporting deriving concurrent transitions. An example of this is D3’s [axis component](SVG-Axes).
 
-<a name="delay" href="Transitions#wiki-delay">#</a> transition.<b>delay</b>(<i>delay</i>)
+<a name="delay" href="Transitions#wiki-delay">#</a> transition.<b>delay</b>([<i>delay</i>])
 
-Specifies the transition *delay* in milliseconds. If *delay* is a constant, then all elements are given the same delay; otherwise, if *delay* is a function, then the function is evaluated for each selected element (in order), being passed the current datum `d` and the current index `i`, with the `this` context as the current DOM element. The function's return value is then used to set each element's delay. The default delay is 0.
+Specifies the transition *delay* in milliseconds. If *delay* is a constant, then all elements are given the same delay; otherwise, if *delay* is a function, then the function is evaluated for each selected element (in order), being passed the current datum `d` and the current index `i`, with the `this` context as the current DOM element. The function's return value is then used to set each element's delay. The default delay is 0. If *delay* is not specified, returns the delay bound to the first non-null element in the transition.
 
 Setting the delay to be a multiple of the index `i` is a convenient way to stagger transitions for elements. For example, if you used a fixed duration of *duration*, and have *n* elements in the current selection, you can stagger the transition over 2 \* *duration* by saying:
 
@@ -32,13 +32,13 @@ Setting the delay to be a multiple of the index `i` is a convenient way to stagg
 
 You may also compute the delay as a function of the data, thereby creating a data-driven animation.
 
-<a name="duration" href="Transitions#wiki-duration">#</a> transition.<b>duration</b>(<i>duration</i>)
+<a name="duration" href="Transitions#wiki-duration">#</a> transition.<b>duration</b>([<i>duration</i>])
 
-Specifies per-element *duration* in milliseconds. If *duration* is a constant, then all elements are given the same duration; otherwise, if *duration* is a function, then the function is evaluated for each selected element (in order), being passed the current datum `d` and the current index `i`, with the `this` context as the current DOM element. The function's return value is then used to set each element's duration. The default duration is 250ms.
+Specifies per-element *duration* in milliseconds. If *duration* is a constant, then all elements are given the same duration; otherwise, if *duration* is a function, then the function is evaluated for each selected element (in order), being passed the current datum `d` and the current index `i`, with the `this` context as the current DOM element. The function's return value is then used to set each element's duration. The default duration is 250ms. If *duration* is not specified, returns the duration bound to the first non-null element in the transition.
 
-<a name="ease" href="Transitions#wiki-ease">#</a> transition.<b>ease</b>(<i>value</i>[, <i>arguments</i>])
+<a name="ease" href="Transitions#wiki-ease">#</a> transition.<b>ease</b>([<i>value</i>[, <i>arguments</i>]])
 
-Specifies the transition [[easing function|http://www.robertpenner.com/easing/]]. If *value* is a function, it is used to ease the current parametric timing value *t*, which is typically in the range [0,1]. (At the end of a transition, *t* may be slightly greater than 1.) Otherwise, *value* is assumed to be a string and the arguments are passed to the [d3.ease](Transitions#wiki-d3_ease) method to generate an easing function. The default easing function is "cubic-in-out". Note that it is not possible to customize the easing function per-element or per-attribute; however, if you use the "linear" easing function, you can apply custom easing inside your interpolator using [attrTween](Transitions#wiki-attrTween) or [styleTween](Transitions#wiki-styleTween).
+Specifies the transition [[easing function|http://www.robertpenner.com/easing/]]. If *value* is a function, it is used to ease the current parametric timing value *t*, which is typically in the range [0,1]. (At the end of a transition, *t* may be slightly greater than 1.) Otherwise, *value* is assumed to be a string and the arguments are passed to the [d3.ease](Transitions#wiki-d3_ease) method to generate an easing function. The default easing function is "cubic-in-out". Note that it is not possible to customize the easing function per-element or per-attribute; however, if you use the "linear" easing function, you can apply custom easing inside your interpolator using [attrTween](Transitions#wiki-attrTween) or [styleTween](Transitions#wiki-styleTween). If *ease* is not specified, returns the easing function bound to the first non-null element in the transition.
 
 ## Operating on Transitions
 
@@ -110,18 +110,20 @@ Set the text content to the specified value on all selected elements when the tr
 
 <a name="tween" href="Transitions#wiki-tween">#</a> transition.<b>tween</b>(<i>name</i>, <i>factory</i>)
 
-Registers a custom tween for the specified *name*. When the transition starts, the specified *factory* function will be invoked for each selected element in the transition, so as to compute the tween function. If the factory returns null, then the tween is not run on the selected element. This method is used internally by the [attr](#wiki-attr) and [style](#wiki-style) tweens, and can be used to interpolate other document content. For example, to interpolate text content:
+Registers a custom tween for the specified *name*. When the transition starts, the specified *factory* function will be invoked for each selected element in the transition, being passed that element's data (*d*) and index (*i*) as arguments, with the element as the context (`this`). The factory should return the tween function to be called over the course of the transition. The tween function is then called repeatedly, being passed the current normalized time *t* in [0, 1]. If the factory returns null, then the tween is not run on the selected element.
+
+The tween method is used internally to implement [attr](#wiki-attr) and [style](#wiki-style) tweens, and can be used to interpolate other document content. For example, to interpolate text content from 0 to 100:
 
 ```javascript
 selection.transition().tween("text", function() {
-  var i = d3.interpolate(this.textContent, "yellow");
+  var i = d3.interpolateRound(0, 100);
   return function(t) {
     this.textContent = i(t);
   };
 });
 ```
 
-Tweens are typically written as reusable functions (say, closures) rather than the above example which hard-codes the transition to "yellow". See D3's source for inspiration.
+Tweens are often written using closures to capture state created when the transition starts. In the example above, the interpolator `i` is initialized when the transition starts, and then used subsequently over the course of the transition. (Though note that in the above example, the starting value of the transition is hard-coded to zero, whereas more commonly the starting value of the transition is based on the current state in the DOM.)
 
 <a name="remove" href="Transitions#wiki-remove">#</a> transition.<b>remove</b>()
 
@@ -191,26 +193,25 @@ The *start* event is invoked during the first asynchronous callback (tick) of th
 
 The *end* event is invoked during the last asynchronous callback (tick) after the transition duration and delay expires, after all tweens are invoked with t=1. Note that if the transition is superseded by a later-scheduled transition on a given element, no end event will be dispatched for that element; interrupted transitions do not trigger end events. For example, [transition.remove](#wiki-remove) schedules each element to be removed when the transition ends, but if the transition is interrupted, the element will not be removed. End events can be used as an alternative to [transition.transition](#wiki-transition) to create chained transitions by selecting the current element, `this`, and deriving a new transition.
 
-If <i>type</i> is not specified, behaves similarly to [selection.each](Selections#wiki-each): immediately invokes the specified *function* for each element in the current transition, passing in the current datum `d` and index `i`, with the `this` context of the current DOM element. **Any transitions created during the end event will inherit the current transition parameters**, including ID, time, easing, delay and duration. Thus, new transitions created within a parent transition.each will not the parent transition, similar to subtransitions.
+If <i>type</i> is not specified, behaves similarly to [selection.each](Selections#wiki-each): immediately invokes the specified *function* for each element in the current transition, passing in the current datum `d` and index `i`, with the `this` context of the current DOM element. Any transitions created within the scope of transition.each will inherit transition parameters from the parent transition, including id, delay, duration and easing. Thus, transitions created within a transition.each will not interrupt the parent transition, similar to [subtransitions](#transition).
 
 The transition.each method can be used to chain transitions and apply shared timing across a set of transitions. For example:
 
 ```js
-var transition = d3.transition()
+d3.transition()
     .duration(750)
-    .ease("linear");
-
-transition.each(function() {
-  d3.selectAll(".foo").transition()
-      .style("opacity", 0)
-      .remove();
-});
-
-transition.transition().each(function() {
-  d3.selectAll(".bar").transition()
-      .style("opacity", 0)
-      .remove();
-});
+    .ease("linear")
+    .each(function() {
+      d3.selectAll(".foo").transition()
+          .style("opacity", 0)
+         .remove();
+    })
+  .transition()
+    .each(function() {
+      d3.selectAll(".bar").transition()
+        .style("opacity", 0)
+        .remove();
+    });
 ```
 
 By using `d3.select(this)` within transition.each, you can even inherit staggered delay across a set of selected elements. This technique is used by the [Axis component](SVG-Axes) to support [automatic transitions](http://bl.ocks.org/mbostock/1166403).
@@ -316,7 +317,7 @@ Returns the default interpolator between the two values *a* and *b*. The type of
 1. If *b* is a color, interpolateRgb is used.
 2. If *b* is a string, interpolateString is used.
 3. If *b* is an array, interpolateArray is used.
-4. If *b* is an object, interpolateObject is used.
+4. If *b* is an object and not coercible to a number, interpolateObject is used.
 5. Otherwise, interpolateNumber is used.
 
 Based on the chosen interpolator, *a* is coerced to a suitable corresponding type. The color check applies to both instances of [d3.rgb](Colors#wiki-d3_rgb) and other color spaces as well as color strings of the form `/^(#|rgb\(|hsl\()/` or a [[CSS named colors|http://www.w3.org/TR/SVG/types.html#ColorKeywords]].

@@ -28,7 +28,7 @@ Selects the specified array of elements. This is useful if you already have a re
 
 ## Operating on Selections
 
-Selections are arrays of elements—literally. D3 binds additional methods to the array so that you can apply operators to the selected elements, such as setting an attribute on all the selected elements. One nuance is that selections are *grouped*: rather than a one-dimensional array, each selection is an *array of arrays* of elements. This preserves the hierarchical structure of subselections. Most of the time, you can ignore this detail, but that's why a single-element selection looks like `[[node]]` rather than `[node]`. For more on nested selections, see [Nested Selections](http://bost.ocks.org/mike/nest/).
+Selections are arrays of elements—literally ([maybe not literally...](http://bost.ocks.org/mike/selection/#subclass)). D3 binds additional methods to the array so that you can apply operators to the selected elements, such as setting an attribute on all the selected elements. One nuance is that selections are *grouped*: rather than a one-dimensional array, each selection is an *array of arrays* of elements. This preserves the hierarchical structure of subselections. Most of the time, you can ignore this detail, but that's why a single-element selection looks like `[[node]]` rather than `[node]`. For more on nested selections, see [Nested Selections](http://bost.ocks.org/mike/nest/).
 
 If you want to learn how selections work, try selecting elements interactively using your browser's developer console. You can inspect the returned array to see which elements were selected, and how they are grouped. You can also then apply operators to the selected elements and see how the page content changes.
 
@@ -70,7 +70,7 @@ Some HTML elements have special properties that are not addressable using standa
 
 If *value* is specified, sets the property with the specified name to the specified value on all selected elements. If *value* is a constant, then all elements are given the same property value; otherwise, if *value* is a function, then the function is evaluated for each selected element (in order), being passed the current datum `d` and the current index `i`, with the `this` context as the current DOM element. The function's return value is then used to set each element's property. A null value will delete the specified attribute.
 
-If you want to set several properties at once, use an object literal like so: `selection.properties({'foo': 'bar', 'baz': 'qux'})`.
+If you want to set several properties at once, use an object literal like so: `selection.property({'foo': 'bar', 'baz': 'qux'})`.
 
 If *value* is not specified, returns the value of the specified property for the first non-null element in the selection. This is generally useful only if you know the selection contains exactly one element.
 
@@ -322,7 +322,11 @@ The `d3.event` object is a [[DOM event|https://developer.mozilla.org/en-US/docs/
 
 <a name="d3_mouse" href="#wiki-d3_mouse">#</a> d3.<b>mouse</b>(<i>container</i>)
 
-Returns the *x* and *y* coordinates of the current [d3.event](#wiki-d3_event), relative to the specified *container*. The container may be an HTML or SVG container element, such as an [[svg:g|http://www.w3.org/TR/SVG/struct.html#Groups]] or [[svg:svg|http://www.w3.org/TR/SVG/struct.html#SVGElement]]. The coordinates are returned as a two-element array [ *x*, *y*].
+Returns the *x* and *y* coordinates of the current [d3.event](#wiki-d3_event), relative to the specified *container*. The container may be an HTML or SVG container element, such as an [[svg:g|http://www.w3.org/TR/SVG/struct.html#Groups]] or [[svg:svg|http://www.w3.org/TR/SVG/struct.html#SVGElement]]. The coordinates are returned as a two-element array [*x*, *y*].
+
+<a name="d3_touch" href="#wiki-d3_touch">#</a> d3.<b>touch</b>(<i>container</i>[, <i>touches</i>], <i>identifier</i>)
+
+Returns the *x* and *y* coordinates of the touch with the specified identifier associated with the current [d3.event](#wiki-d3_event), relative to the specified *container*. If *touches* is not specified, defaults to the current event’s [[changedTouches|http://developer.apple.com/library/safari/documentation/UserExperience/Reference/TouchEventClassReference/TouchEvent/TouchEvent.html#//apple_ref/javascript/instp/TouchEvent/changedTouches]]. The container may be an HTML or SVG container element, such as an svg:g or svg:svg. The coordinates are returned as an array of two-element arrays [ [ *x1*, *y1*], [ *x2*, *y2*], … ]. If there is no touch with the specified identifier in *touches*, returns null; this can be useful for ignoring touchmove events where the only some touches have moved.
 
 <a name="d3_touches" href="#wiki-d3_touches">#</a> d3.<b>touches</b>(<i>container</i>[, <i>touches</i>])
 
@@ -400,9 +404,27 @@ d3.selectAll("div").call(foo);
 
 The `this` context of the called function is also the current selection. This is slightly redundant with the first argument, which we might fix in the future.
 
+If you use an objects method in selection.call and need `this` to point to that object you create a function *bound* to the object before calling.
+
+```
+function Foo(text) {
+    this.text = text;
+}
+
+Foo.prototype.setText = function(selection) {
+    selection.text(this.text);
+}
+
+var bar = new Foo("Bar");
+
+d3.selectAll("span").call(bar.setText.bind(bar));
+// Or
+d3.selectAll("span").call(Foo.prototype.setText.bind(bar));
+```
+
 <a name="empty" href="Selections#wiki-empty">#</a> selection.<b>empty</b>()
 
-Returns true if the current selection is empty; a selection is empty if it contains no non-null elements.
+Returns true if the current selection is empty; a selection is empty if it contains no elements or only null elements.
 
 <a name="node" href="Selections#wiki-node">#</a> selection.<b>node</b>()
 

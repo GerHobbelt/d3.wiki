@@ -15,6 +15,8 @@
 * [한국어](https://github.com/zziuni/d3/wiki)
 * [日本語](/mbostock/d3/wiki/JP-Home)
 * [中文](/mbostock/d3/wiki/CN-Home)
+* [[API Reference (русскоязычная версия)]]
+* [API Kaynak - Türkçe](https://github.com/ahmetkurnaz/d3/wiki)
 
 
 ## Browser Support
@@ -27,7 +29,7 @@ D3 works in Node.js as well. See <https://groups.google.com/forum/#!msg/d3-js/Jy
 
 Download the latest version here:
 
-* <http://d3js.org/d3.v3.zip>
+* <https://github.com/mbostock/d3/releases>
 
 Or, to link directly to the latest release, copy this snippet:
 

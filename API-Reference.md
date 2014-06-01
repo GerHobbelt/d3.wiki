@@ -1,6 +1,19 @@
 > [Wiki](Home) ▸ **API Reference**
 
-Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioning|http://semver.org]]. You can find the current version of D3 as `d3.version`.
+Everything in D3 is scoped under the `d3` namespace.
+
+D3 uses [[semantic versioning|http://semver.org]]. You can find the current version of D3 as `d3.version`.
+
+See one of:
+
+* [Core](#d3-core) - selections, transitions, data, localization, colors, etc.
+* [Scales](#d3scale-scales) - convert between data and visual encodings
+* [SVG](#d3svg-svg) - utilities for creating Scalable Vector Graphics
+* [Time](#d3time-time) - parse or format times, compute calendar intervals, etc.
+* [Layouts](#d3layout-layouts) - derive secondary data for positioning elements
+* [Geography](#d3geo-geography) - project spherical coordinates, latitude & longitude math
+* [Geometry](#d3geom-geometry) - utilities for 2D geometry, such as Voronoi diagrams and quadtrees
+* [Behaviors](#d3behavior-behaviors) - reusable interaction behaviors
 
 ## [d3 (core)](Core)
 
@@ -37,6 +50,7 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 * [[d3.selection|Selections#wiki-d3_selection]] - augment the selection prototype, or test instance types.
 * [[d3.event|Selections#wiki-d3_event]] - access the current user event for interaction.
 * [[d3.mouse|Selections#wiki-d3_mouse]] - gets the mouse position relative to a specified container.
+* [[d3.touch|Selections#wiki-d3_touch]] - gets a touch position relative to a specified container.
 * [[d3.touches|Selections#wiki-d3_touches]] - gets the touch positions relative to a specified container.
 
 ### [Transitions](Transitions)
@@ -94,7 +108,7 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 * [[d3.bisect|Arrays#wiki-d3_bisect]] - search for a value in a sorted array.
 * [[d3.bisectRight|Arrays#wiki-d3_bisectRight]] - search for a value in a sorted array.
 * [[d3.bisectLeft|Arrays#wiki-d3_bisectLeft]] - search for a value in a sorted array.
-* [[d3.bisector|Arrays#wiki-d3_bisector]] - bisect using an accessor.
+* [[d3.bisector|Arrays#wiki-d3_bisector]] - bisect using an accessor or comparator.
 * [d3.shuffle](Arrays#wiki-d3_shuffle) - randomize the order of an array.
 * [[d3.permute|Arrays#wiki-d3_permute]] - reorder an array of elements according to an array of indexes.
 * [[d3.zip|Arrays#wiki-d3_zip]] - transpose a variable number of arrays.
@@ -121,7 +135,7 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 * [map.values](Arrays#wiki-map_values) - returns the map’s array of values.
 * [map.entries](Arrays#wiki-map_entries) - returns the map’s array of entries (key-values objects).
 * [map.forEach](Arrays#wiki-map_forEach) - calls the specified function for each entry in the map.
-* [map.empty](Arrays#wiki-map_empty) - returns true if the map has at least one entry.
+* [map.empty](Arrays#wiki-map_empty) - returns false if the map has at least one entry.
 * [map.size](Arrays#wiki-map_size) - returns the number of entries in the map.
 * [d3.set](Arrays#wiki-d3_set) - a shim for ES6 sets, since objects are not hashes!
 * [set.has](Arrays#wiki-set_has) - returns true if the set contains the specified value.
@@ -138,7 +152,7 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 * [[d3.random.logNormal|Math#wiki-random_logNormal]] - generate a random number with a log-normal distribution.
 * [[d3.random.bates|Math#wiki-random_bates]] - generate a random number with a Bates distribution.
 * [[d3.random.irwinHall|Math#wiki-random_irwinHall]] - generate a random number with an Irwin–Hall distribution.
-* [[d3.transform|Math#wiki-transform]] - compute the standard form of a 2D matrix transform.
+* [[d3.transform|Math#d3_transform]] - compute the standard form of a 2D matrix transform.
 
 ### [[Loading External Resources|Requests]]
 
@@ -161,7 +175,7 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 ### [[String Formatting|Formatting]]
 
 * [[d3.format|Formatting#wiki-d3_format]] - format a number as a string.
-* [d3.formatPrefix](Formatting#wiki-d3_formatPrefix) - returns the [SI prefix] for the specified value and precision.
+* [d3.formatPrefix](Formatting#wiki-d3_formatPrefix) - returns the [SI prefix](http://en.wikipedia.org/wiki/Metric_prefix) for the specified value and precision.
 * [[d3.requote|Formatting#wiki-d3_requote]] - quote a string for use in a regular expression.
 * [[d3.round|Formatting#wiki-d3_round]] - rounds a value to some digits after the decimal point.
 
@@ -646,7 +660,7 @@ Everything in D3 is scoped under the `d3` namespace. D3 uses [[semantic versioni
 * [d3.geo.centroid](Geo-Paths#wiki-centroid) - compute the spherical centroid of a given feature.
 * [d3.geo.distance](Geo-Paths#wiki-distance) - compute the great-arc distance between two points.
 * [d3.geo.interpolate](Geo-Paths#wiki-interpolate) - interpolate between two points along a great arc.
-* [d3.geo.length](Geo-Paths#wiki-length) - compute the length of a line string or the circumference of a polygon.
+* [d3.geo.length](Geo-Paths#wiki-length) - compute the length of a line string or the perimeter of a polygon.
 * [d3.geo.rotation](Geo-Paths#wiki-rotation) - create a rotation function for the specified angles [λ, φ, γ].
 * [rotation](Geo-Paths#wiki-_rotation) - rotate the given location around the sphere.
 * [rotation.invert](Geo-Paths#wiki-rotation_invert) - inverse-rotate the given location around the sphere.

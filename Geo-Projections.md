@@ -76,7 +76,7 @@ If *extent* is specified, sets the projection’s viewport clip extent to the sp
 
 <a name="precision" href="#wiki-precision">#</a> projection.<b>precision</b>(<i>precision</i>)
 
-If *precision* is specified, sets the threshold for the projection’s [adaptive resampling](http://bl.ocks.org/mbostock/3795544) to the specified value in pixels and returns the projection. This value corresponds to the [Douglas–Peucker](http://en.wikipedia.org/wiki/Ramer–Douglas–Peucker_algorithm) distance. If *precision* is not specified, returns the projection’s current resampling precision which defaults to `Math.SQRT1_2`.
+If *precision* is specified, sets the threshold for the projection’s [adaptive resampling](http://bl.ocks.org/mbostock/3795544) to the specified value in pixels and returns the projection. This value corresponds to the [Douglas–Peucker](http://en.wikipedia.org/wiki/Ramer–Douglas–Peucker_algorithm) distance. If *precision* is not specified, returns the projection’s current resampling precision which defaults to `Math.SQRT(1/2)`.
 
 A *precision* of `0` disables adaptive resampling.
 
@@ -149,6 +149,7 @@ The azimuthal equidistant projection preserves distances from the projection’s
 <a name="conicConformal" href="#wiki-conicConformal">#</a> d3.geo.<b>conicConformal</b>()
 
 <a href="http://bl.ocks.org/mbostock/3734321"><img src="http://bl.ocks.org/mbostock/raw/3734321/thumbnail.png" width="202"></a>
+<a href="http://bl.ocks.org/mbostock/9764521"><img src="http://bl.ocks.org/mbostock/raw/9764521/thumbnail.png" width="202"></a>
 
 Lambert’s conformal conic projection projects the globe conformally onto a cone.
 

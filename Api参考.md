@@ -221,95 +221,95 @@ d3 库所提供的所有 API 都在 d3 命名空间下。d3 库使用[[语义版
 * [[linear.invert|Quantitative-Scales#wiki-linear_invert]] - 反变换，输入值域值返回定义域值。
 * [[linear.domain|Quantitative-Scales#wiki-linear_domain]] - get或set定义域。
 * [[linear.range|Quantitative-Scales#wiki-linear_range]] - get或set值域。
-* [[linear.rangeRound|Quantitative-Scales#wiki-linear_rangeRound]] - 设置值域，并使结果取整。
+* [[linear.rangeRound|Quantitative-Scales#wiki-linear_rangeRound]] - 设置值域，并对结果取整。
 * [[linear.interpolate|Quantitative-Scales#wiki-linear_interpolate]] - get或set变换的插值函数，如将默认的线性插值函数替换成取整的线性插值函数d3_interpolateRound。
 * [[linear.clamp|Quantitative-Scales#wiki-linear_clamp]] - 设置值域是否闭合，默认不闭合。当值域闭合时，如果插值结果在值域之外，会取值域的边界值。如值域为[1, 2],插值函数的计算结果为3，如果不闭合，最终结果为3；如果闭合，最终结果为2。
 * [[linear.nice|Quantitative-Scales#wiki-linear_nice]] - 扩展定义域范围使定义域更规整。如[0.20147987687960267, 0.996679553296417] 变成 [0.2, 1]。
 * [[linear.ticks|Quantitative-Scales#wiki-linear_ticks]] - 从定义域中取出有代表性的值。通常用于坐标轴刻度的选取。
 * [[linear.tickFormat|Quantitative-Scales#wiki-linear_tickFormat]] - 获取格式转化函数，通常用于坐标轴刻度的格式转化。如：var x = d3.scale.linear().domain([-1, 1]);   console.log(x.ticks(5).map(x.tickFormat(5, "+%"))); // ["-100%", "-50%", "+0%", "+50%", "+100%"]
 * [[linear.copy|Quantitative-Scales#wiki-linear_copy]] - 从已有的变换中复制出一个变换。
-* [[d3.scale.sqrt|Quantitative-Scales#wiki-sqrt]] - construct a quantitative scale with a square root transform.
-* [[d3.scale.pow|Quantitative-Scales#wiki-pow]] - construct a quantitative scale with an exponential transform.
-* [[pow|Quantitative-Scales#wiki-_pow]] - get the range value corresponding to a given domain value.
-* [[pow.invert|Quantitative-Scales#wiki-pow_invert]] - get the domain value corresponding to a given range value.
-* [[pow.domain|Quantitative-Scales#wiki-pow_domain]] - get or set the scale's input domain.
-* [[pow.range|Quantitative-Scales#wiki-pow_range]] - get or set the scale's output range.
-* [[pow.rangeRound|Quantitative-Scales#wiki-pow_rangeRound]] - set the scale's output range, and enable rounding.
-* [[pow.interpolate|Quantitative-Scales#wiki-pow_interpolate]] - get or set the scale's output interpolator.
-* [[pow.clamp|Quantitative-Scales#wiki-pow_clamp]] - enable or disable clamping of the output range.
-* [[pow.nice|Quantitative-Scales#wiki-pow_nice]] - extend the scale domain to nice round numbers.
-* [[pow.ticks|Quantitative-Scales#wiki-pow_ticks]] - get representative values from the input domain.
-* [[pow.tickFormat|Quantitative-Scales#wiki-pow_tickFormat]] - get a formatter for displaying tick values.
-* [[pow.exponent|Quantitative-Scales#wiki-pow_exponent]] - get or set the exponent power.
-* [[pow.copy|Quantitative-Scales#wiki-pow_copy]] - create a new scale from an existing scale.
-* [[d3.scale.log|Quantitative-Scales#wiki-log]] - construct a quantitative scale with an logarithmic transform.
-* [[log|Quantitative-Scales#wiki-_log]] - get the range value corresponding to a given domain value.
-* [[log.invert|Quantitative-Scales#wiki-log_invert]] - get the domain value corresponding to a given range value.
-* [[log.domain|Quantitative-Scales#wiki-log_domain]] - get or set the scale's input domain.
-* [[log.range|Quantitative-Scales#wiki-log_range]] - get or set the scale's output range.
-* [[log.rangeRound|Quantitative-Scales#wiki-log_rangeRound]] - set the scale's output range, and enable rounding.
-* [[log.interpolate|Quantitative-Scales#wiki-log_interpolate]] - get or set the scale's output interpolator.
-* [[log.clamp|Quantitative-Scales#wiki-log_clamp]] - enable or disable clamping of the output range.
-* [[log.nice|Quantitative-Scales#wiki-log_nice]] - extend the scale domain to nice powers of ten.
-* [[log.ticks|Quantitative-Scales#wiki-log_ticks]] - get representative values from the input domain.
-* [[log.tickFormat|Quantitative-Scales#wiki-log_tickFormat]] - get a formatter for displaying tick values.
-* [[log.copy|Quantitative-Scales#wiki-log_copy]] - create a new scale from an existing scale.
-* [[d3.scale.quantize|Quantitative-Scales#wiki-quantize]] - construct a linear quantitative scale with a discrete output range.
-* [[quantize|Quantitative-Scales#wiki-_quantize]] - get the range value corresponding to a given domain value.
-* [quantize.invertExtent](Quantitative-Scales#wiki-quantize_invertExtent) - get the domain values for the specified range value.
-* [[quantize.domain|Quantitative-Scales#wiki-quantize_domain]] - get or set the scale's input domain.
-* [[quantize.range|Quantitative-Scales#wiki-quantize_range]] - get or set the scale's output range (as discrete values).
-* [[quantize.copy|Quantitative-Scales#wiki-quantize_copy]] - create a new scale from an existing scale.
-* [[d3.scale.threshold|Quantitative-Scales#wiki-threshold]] - construct a threshold scale with a discrete output range.
-* [[threshold|Quantitative-Scales#wiki-_threshold]] - get the range value corresponding to a given domain value.
-* [threshold.invertExtent](Quantitative-Scales#wiki-threshold_invertExtent) - get the domain values for the specified range value.
-* [[threshold.domain|Quantitative-Scales#wiki-threshold_domain]] - get or set the scale's input domain.
-* [[threshold.range|Quantitative-Scales#wiki-threshold_range]] - get or set the scale's output range (as discrete values).
-* [[threshold.copy|Quantitative-Scales#wiki-threshold_copy]] - create a new scale from an existing scale.
-* [[d3.scale.quantile|Quantitative-Scales#wiki-quantile]] - construct a quantitative scale mapping to quantiles.
-* [[quantile|Quantitative-Scales#wiki-_quantile]] - get the range value corresponding to a given domain value.
-* [quantile.invertExtent](Quantitative-Scales#wiki-quantile_invertExtent) - get the domain values for the specified range value.
-* [[quantile.domain|Quantitative-Scales#wiki-quantile_domain]] - get or set the scale's input domain (as discrete values).
-* [[quantile.range|Quantitative-Scales#wiki-quantile_range]] - get or set the scale's output range (as discrete values).
-* [[quantile.quantiles|Quantitative-Scales#wiki-quantile_quantiles]] - get the scale's quantile bin thresholds.
-* [[quantile.copy|Quantitative-Scales#wiki-quantile_copy]] - create a new scale from an existing scale.
-* [[d3.scale.identity|Quantitative-Scales#wiki-identity]] - construct a linear identity scale.
-* [[identity|Quantitative-Scales#wiki-_identity]] - the identity function.
-* [[identity.invert|Quantitative-Scales#wiki-_identity]] - equivalent to identity; the identity function.
-* [[identity.domain|Quantitative-Scales#wiki-identity_domain]] - get or set the scale's domain and range.
-* [[identity.range|Quantitative-Scales#wiki-identity_domain]] - equivalent to identity.domain.
-* [[identity.ticks|Quantitative-Scales#wiki-identity_ticks]] - get representative values from the domain.
-* [[identity.tickFormat|Quantitative-Scales#wiki-identity_tickFormat]] - get a formatter for displaying tick values.
-* [[identity.copy|Quantitative-Scales#wiki-identity_copy]] - create a new scale from an existing scale.
+* [[d3.scale.sqrt|Quantitative-Scales#wiki-sqrt]] - 创建一个求平方根的定量转换。
+* [[d3.scale.pow|Quantitative-Scales#wiki-pow]] - 创建一个指数变换。（可参考linear对应函数的注释）
+* [[pow|Quantitative-Scales#wiki-_pow]] - 输入一个定义域的值，返回一个值域的值。
+* [[pow.invert|Quantitative-Scales#wiki-pow_invert]] - 反变换，输入值域值返回定义域值。
+* [[pow.domain|Quantitative-Scales#wiki-pow_domain]] - get或set定义域。
+* [[pow.range|Quantitative-Scales#wiki-pow_range]] - get或set值域。
+* [[pow.rangeRound|Quantitative-Scales#wiki-pow_rangeRound]] - 设置值域，并对结果取整。
+* [[pow.interpolate|Quantitative-Scales#wiki-pow_interpolate]] - get或set变换的插值函数。
+* [[pow.clamp|Quantitative-Scales#wiki-pow_clamp]] -  设置值域是否闭合，默认不闭合。
+* [[pow.nice|Quantitative-Scales#wiki-pow_nice]] - 扩展定义域范围使定义域更规整。
+* [[pow.ticks|Quantitative-Scales#wiki-pow_ticks]] - 从定义域中取出有代表性的值。通常用于坐标轴刻度的选取。
+* [[pow.tickFormat|Quantitative-Scales#wiki-pow_tickFormat]] - 获取格式转化函数，通常用于坐标轴刻度的格式转化。
+* [[pow.exponent|Quantitative-Scales#wiki-pow_exponent]] - get或set指数的幂次。默认为1次幂。
+* [[pow.copy|Quantitative-Scales#wiki-pow_copy]] - 从已有的变换中复制出一个变换。
+* [[d3.scale.log|Quantitative-Scales#wiki-log]] - 创建一个对数变换。（可参考linear对应函数的注释）
+* [[log|Quantitative-Scales#wiki-_log]] - 输入一个定义域的值，返回一个值域的值。
+* [[log.invert|Quantitative-Scales#wiki-log_invert]] - 反变换，输入值域值返回定义域值。
+* [[log.domain|Quantitative-Scales#wiki-log_domain]] - get或set定义域。
+* [[log.range|Quantitative-Scales#wiki-log_range]] - get或set值域。
+* [[log.rangeRound|Quantitative-Scales#wiki-log_rangeRound]] - 设置值域，并对结果取整。
+* [[log.interpolate|Quantitative-Scales#wiki-log_interpolate]] - get或set变换的插值函数。
+* [[log.clamp|Quantitative-Scales#wiki-log_clamp]] - 设置值域是否闭合，默认不闭合。
+* [[log.nice|Quantitative-Scales#wiki-log_nice]] - 扩展定义域范围使定义域更规整。
+* [[log.ticks|Quantitative-Scales#wiki-log_ticks]] - 从定义域中取出有代表性的值。通常用于坐标轴刻度的选取。
+* [[log.tickFormat|Quantitative-Scales#wiki-log_tickFormat]] - 获取格式转化函数，通常用于坐标轴刻度的格式转化。
+* [[log.copy|Quantitative-Scales#wiki-log_copy]] - 从已有的变换中复制出一个变换。
+* [[d3.scale.quantize|Quantitative-Scales#wiki-quantize]] - 创建一个quantize线性变换,定义域为一个数值区间，值域为几个离散值。
+* [[quantize|Quantitative-Scales#wiki-_quantize]] - 输入数值，返回离散值。如： var q = d3.scale.quantize().domain([0, 1]).range(['a', 'b', 'c']); //q(0.3) === 'a', q(0.4) === 'b', q(0.6) === 'b', q(0.7) ==='c;
+* [quantize.invertExtent](Quantitative-Scales#wiki-quantize_invertExtent) - 返回得到某个离散值的值域范围。 // q.invertExtent('a') 的结果为 [0, 0.3333333333333333]
+* [[quantize.domain|Quantitative-Scales#wiki-quantize_domain]] - get或set变换的定义域。
+* [[quantize.range|Quantitative-Scales#wiki-quantize_range]] - get或set变换的值域。
+* [[quantize.copy|Quantitative-Scales#wiki-quantize_copy]] - 从已有的变换中复制出一个变换。
+* [[d3.scale.threshold|Quantitative-Scales#wiki-threshold]] - 构建一个threshold(阈值)线性变换。定义域为分隔值数值序列，值域为离散值。它与quantize的区别是quantize指定的值域为一个区间，然后均分这个区间为多个小区间，以对应各离散值。threshold则指定各小区间的边界分隔值。示例: var t = d3.scale.threshold().domain([0, 1]).range(['a', 'b', 'c']);  t(-1) === 'a';  t(0) === 'b';  t(0.5) === 'b';  t(1) === 'c';  t(1000) === 'c'; t.invertExtent('a'); //returns [undefined, 0]  t.invertExtent('b'); //returns [0, 1]   t.invertExtent('c'); //returns [1, undefined]
+* [[threshold|Quantitative-Scales#wiki-_threshold]] - 输入数值，返回离散值。
+* [threshold.invertExtent](Quantitative-Scales#wiki-threshold_invertExtent) - 输入离散值，返回数值。
+* [[threshold.domain|Quantitative-Scales#wiki-threshold_domain]] - get或set变换的定义域。
+* [[threshold.range|Quantitative-Scales#wiki-threshold_range]] - get或set变换的值域。
+* [[threshold.copy|Quantitative-Scales#wiki-threshold_copy]] - 从已有的变换中复制出一个变换。
+* [[d3.scale.quantile|Quantitative-Scales#wiki-quantile]] - 构建一个quantile线性变换。使用方法与quantize完全类似，区别是quantile根据中位数来分隔区间，quantize根据算数平均值来分隔区间。[example](http://stackoverflow.com/questions/19258996/what-is-the-difference-between-d3-scale-quantize-and-d3-scale-quantile)
+* [[quantile|Quantitative-Scales#wiki-_quantile]] - 输入数值，返回离散值。
+* [quantile.invertExtent](Quantitative-Scales#wiki-quantile_invertExtent) - 输入离散值，返回数值。
+* [[quantile.domain|Quantitative-Scales#wiki-quantile_domain]] - get或set变换的定义域。
+* [[quantile.range|Quantitative-Scales#wiki-quantile_range]] - get或set变换的值域。
+* [[quantile.quantiles|Quantitative-Scales#wiki-quantile_quantiles]] - 获得quantile变换的分隔值。示例： var q = d3.scale.quantile().domain([0, 1]).range(['a', 'b', 'c']); q.quantiles() returns [0.33333333333333326, 0.6666666666666665]
+* [[quantile.copy|Quantitative-Scales#wiki-quantile_copy]] - 从已有的变换中复制出一个变换。
+* [[d3.scale.identity|Quantitative-Scales#wiki-identity]] - 构建一个identity线性变换。特殊的linear线性变换，此变换定义域和值域相同，只在一些d3内部的axis或brush模块中用到。
+* [[identity|Quantitative-Scales#wiki-_identity]] - identity线性变换函数。返回输入值。
+* [[identity.invert|Quantitative-Scales#wiki-_identity]] - 和identity函数相同，返回输入值。
+* [[identity.domain|Quantitative-Scales#wiki-identity_domain]] - get或set变换的定义域。
+* [[identity.range|Quantitative-Scales#wiki-identity_domain]] - get或set变换的值域。
+* [[identity.ticks|Quantitative-Scales#wiki-identity_ticks]] - 从定义域中取出有代表性的值。通常用于坐标轴刻度的选取。
+* [[identity.tickFormat|Quantitative-Scales#wiki-identity_tickFormat]] - 获取格式转化函数，通常用于坐标轴刻度的格式转化。
+* [[identity.copy|Quantitative-Scales#wiki-identity_copy]] - 从已有的变换中复制出一个变换。
 
-### [[Ordinal|Ordinal-Scales#wiki-ordinal]]
+### [[序数变换（Ordinal）|Ordinal-Scales#wiki-ordinal]]
 
-* [[d3.scale.ordinal|Ordinal-Scales#wiki-ordinal]] - construct an ordinal scale.
-* [[ordinal|Ordinal-Scales#wiki-_ordinal]] - get the range value corresponding to a given domain value.
-* [[ordinal.domain|Ordinal-Scales#wiki-ordinal_domain]] - get or set the scale's input domain.
-* [[ordinal.range|Ordinal-Scales#wiki-ordinal_range]] - get or set the scale's output range.
-* [[ordinal.rangePoints|Ordinal-Scales#wiki-ordinal_rangePoints]] - divide a continuous output range for discrete points.
-* [[ordinal.rangeBands|Ordinal-Scales#wiki-ordinal_rangeBands]] - divide a continuous output range for discrete bands.
-* [[ordinal.rangeRoundBands|Ordinal-Scales#wiki-ordinal_rangeRoundBands]] - divide a continuous output range for discrete bands.
-* [[ordinal.rangeBand|Ordinal-Scales#wiki-ordinal_rangeBand]] - get the discrete range band width.
-* [[ordinal.rangeExtent|Ordinal-Scales#wiki-ordinal_rangeExtent]] - get the minimum and maximum values of the output range.
-* [[ordinal.copy|Ordinal-Scales#wiki-ordinal_copy]] - create a new scale from an existing scale.
-* [[d3.scale.category10|Ordinal-Scales#wiki-category10]] - construct an ordinal scale with ten categorical colors.
-* [[d3.scale.category20|Ordinal-Scales#wiki-category20]] - construct an ordinal scale with twenty categorical colors.
-* [[d3.scale.category20b|Ordinal-Scales#wiki-category20b]] - construct an ordinal scale with twenty categorical colors.
-* [[d3.scale.category20c|Ordinal-Scales#wiki-category20c]] - construct an ordinal scale with twenty categorical colors.
+* [[d3.scale.ordinal|Ordinal-Scales#wiki-ordinal]] - 构建一个ordinal变换对象。ordinal变换的输入定义域和输出值域都是离散的。而quantitative变换的输入定义域是离散的，这是两者最大的不同。
+* [[ordinal|Ordinal-Scales#wiki-_ordinal]] - 输入一个离散值，返回一个离散值。不在当前定义域中的输入值会自动加入定义域。
+* [[ordinal.domain|Ordinal-Scales#wiki-ordinal_domain]] - get或set变换的定义域。
+* [[ordinal.range|Ordinal-Scales#wiki-ordinal_range]] - get或set变换的值域。
+* [[ordinal.rangePoints|Ordinal-Scales#wiki-ordinal_rangePoints]] - 用几个离散点来分割一个连续的区间。详情请看链接中的图例。
+* [[ordinal.rangeBands|Ordinal-Scales#wiki-ordinal_rangeBands]] - 用几个离散区间来分割一个连续的区间。详情请看链接中的图例。
+* [[ordinal.rangeRoundBands|Ordinal-Scales#wiki-ordinal_rangeRoundBands]] - 用几个离散区间来分割一个连续的区间，区间边界和宽度会取整。详情请看链接中的图例。
+* [[ordinal.rangeBand|Ordinal-Scales#wiki-ordinal_rangeBand]] - 获取离散区间的宽度。
+* [[ordinal.rangeExtent|Ordinal-Scales#wiki-ordinal_rangeExtent]] - 获取输出域的最小最大值。
+* [[ordinal.copy|Ordinal-Scales#wiki-ordinal_copy]] - 从已有的变换中复制出一个变换。
+* [[d3.scale.category10|Ordinal-Scales#wiki-category10]] - 用10种颜色构建一个ordinal变换。
+* [[d3.scale.category20|Ordinal-Scales#wiki-category20]] - 用20种颜色构建一个ordinal变换。
+* [[d3.scale.category20b|Ordinal-Scales#wiki-category20b]] - 用另外20种颜色构建一个ordinal变换。
+* [[d3.scale.category20c|Ordinal-Scales#wiki-category20c]] - 用另外20种颜色构建一个ordinal变换。
 
 ## [d3.svg (SVG)](SVG)
 
 ### [[Shapes|SVG-Shapes]]
 
-* [[d3.svg.line|SVG-Shapes#wiki-line]] - create a new line generator.
-* [[line|SVG-Shapes#wiki-_line]] - generate a piecewise linear curve, as in a line chart.
-* [[line.x|SVG-Shapes#wiki-line_x]] - get or set the *x*-coordinate accessor.
-* [[line.y|SVG-Shapes#wiki-line_y]] - get or set the *y*-coordinate accessor.
-* [[line.interpolate|SVG-Shapes#wiki-line_interpolate]] - get or set the interpolation mode.
-* [[line.tension|SVG-Shapes#wiki-line_tension]] - get or set the cardinal spline tension.
-* [line.defined](SVG-Shapes#wiki-line_defined) - control whether the line is defined at a given point.
+* [[d3.svg.line|SVG-Shapes#wiki-line]] - 创建一个线段生成器.
+* [[line|SVG-Shapes#wiki-_line]] - 在折线图里生成一段折线.
+* [[line.x|SVG-Shapes#wiki-line_x]] - 设置或获取*x*轴访问器.
+* [[line.y|SVG-Shapes#wiki-line_y]] - 设置或获取*y*轴访问器
+* [[line.interpolate|SVG-Shapes#wiki-line_interpolate]] - 设置或获取插值模式.
+* [[line.tension|SVG-Shapes#wiki-line_tension]] - get or set the cardinal spline tension. 
+* [line.defined](SVG-Shapes#wiki-line_defined) - 定义线条在某一点是否存在.
 * [[d3.svg.line.radial|SVG-Shapes#wiki-line_radial]] - create a new radial line generator.
 * [[line|SVG-Shapes#wiki-_line_radial]] - generate a piecewise linear curve, as in a polar line chart.
 * [[line.radius|SVG-Shapes#wiki-line_radial_radius]] - get or set the *radius* accessor.
@@ -362,41 +362,41 @@ d3 库所提供的所有 API 都在 d3 命名空间下。d3 库使用[[语义版
 * [[d3.svg.diagonal.radial|SVG-Shapes#wiki-diagonal_radial]] - create a new diagonal generator.
 * [[diagonal|SVG-Shapes#wiki-_diagonal_radial]] - generate a two-dimensional Bézier connector, as in a node-link diagram.
 
-### [[Axes|SVG-Axes]]
+### [[坐标轴(Axes)|SVG-Axes]]
 
-* [[d3.svg.axis|SVG-Axes#wiki-axis]] - create a new axis generator.
-* [[axis|SVG-Axes#wiki-_axis]] - creates or updates an axis for the given selection or transition.
-* [[axis.scale|SVG-Axes#wiki-scale]] - get or set the axis scale.
-* [[axis.orient|SVG-Axes#wiki-orient]] - get or set the axis orientation.
-* [[axis.ticks|SVG-Axes#wiki-ticks]] - control how ticks are generated for the axis.
-* [[axis.tickValues|SVG-Axes#wiki-tickValues]] - specify tick values explicitly.
-* [[axis.tickSize|SVG-Axes#wiki-tickSize]] - specify the size of major, minor and end ticks.
-* [[axis.innerTickSize|SVG-Axes#wiki-innerTickSize]] - specify the size of inner ticks.
-* [[axis.outerTickSize|SVG-Axes#wiki-outerTickSize]] - specify the size of outer ticks.
-* [[axis.tickPadding|SVG-Axes#wiki-tickPadding]] - specify padding between ticks and tick labels.
-* [[axis.tickFormat|SVG-Axes#wiki-tickFormat]] - override the tick formatting for labels.
+* [[d3.svg.axis|SVG-Axes#wiki-axis]] - 创建一个axis生成器。
+* [[axis|SVG-Axes#wiki-_axis]] - 正式在页面中生成axis。
+* [[axis.scale|SVG-Axes#wiki-scale]] - get或set坐标轴的scale尺度变换，该尺度变换设定了数值和像素位置的转换规则。
+* [[axis.orient|SVG-Axes#wiki-orient]] - get或set坐标轴刻度方向。
+* [[axis.ticks|SVG-Axes#wiki-ticks]] - 控制坐标轴刻度的产生方式。
+* [[axis.tickValues|SVG-Axes#wiki-tickValues]] - 设置特定的坐标轴的值。
+* [[axis.tickSize|SVG-Axes#wiki-tickSize]] - 指定坐标轴上刻度线的像素长度。
+* [[axis.innerTickSize|SVG-Axes#wiki-innerTickSize]] - get或set坐标轴小刻度线的像素长度。
+* [[axis.outerTickSize|SVG-Axes#wiki-outerTickSize]] - get或set坐标轴大刻度线的像素长度。
+* [[axis.tickPadding|SVG-Axes#wiki-tickPadding]] - 指定坐标轴刻度和刻度文字之间的像素距离。
+* [[axis.tickFormat|SVG-Axes#wiki-tickFormat]] - 设置刻度文字的格式。
 
 ### [Controls](SVG-Controls)
 
-* [d3.svg.brush](SVG-Controls#wiki-brush) - click and drag to select one- or two-dimensional regions.
-* [brush](SVG-Controls#wiki-_brush) - apply a brush to the given selection or transition.
-* [brush.x](SVG-Controls#wiki-brush_x) - the brush’s <i>x</i>-scale, for horizontal brushing.
-* [brush.y](SVG-Controls#wiki-brush_y) - the brush’s <i>y</i>-scale, for vertical brushing.
-* [brush.extent](SVG-Controls#wiki-brush_extent) - the brush’s extent in zero, one or two dimensions.
-* [brush.clear](SVG-Controls#wiki-brush_clear) - reset the brush extent.
-* [brush.empty](SVG-Controls#wiki-brush_empty) - whether or not the brush extent is empty.
-* [brush.on](SVG-Controls#wiki-brush_on) - listeners for when the brush is moved.
-* [brush.event](SVG-Controls#wiki-brush_event) - dispatch brush events after setting the extent.
+* [d3.svg.brush](SVG-Controls#wiki-brush) - 点击拖拽选择一个二维区域。
+* [brush](SVG-Controls#wiki-_brush) - 在页面中某个区域中正式绑定一个brush。
+* [brush.x](SVG-Controls#wiki-brush_x) - get或set brush的x变换,用于水平方向的拖拽。
+* [brush.y](SVG-Controls#wiki-brush_y) - get或set brush的y变换,用于垂直方向的拖拽。
+* [brush.extent](SVG-Controls#wiki-brush_extent) - get或set brush的选取范围（extent）。
+* [brush.clear](SVG-Controls#wiki-brush_clear) - 设置brush的选取范围（extent）为空。
+* [brush.empty](SVG-Controls#wiki-brush_empty) - 判断brush的选取范围（extent）是否为空。
+* [brush.on](SVG-Controls#wiki-brush_on) - get或set brush的事件监听器。可监听3种事件：brushstart, brush, brushend。
+* [brush.event](SVG-Controls#wiki-brush_event) - 通过程序触发监听事件，在通过程序设置extent后使用。
 
 ## [d3.time (Time)](Time)
 
-### [[Time Formatting]]
+### [[时间格式转换(Time Formatting) | Time Formatting]]
 
-* [[d3.time.format|Time-Formatting#wiki-format]] - create a new local time formatter for a given specifier.
-* [[format|Time-Formatting#wiki-_format]] - format a date into a string.
-* [[format.parse|Time-Formatting#wiki-parse]] - parse a string into a date.
-* [[d3.time.format.utc|Time-Formatting#wiki-format_utc]] - create a new UTC time formatter for a given specifier.
-* [[d3.time.format.iso|Time-Formatting#wiki-format_iso]] - the ISO 8601 UTC time formatter.
+* [[d3.time.format|Time-Formatting#wiki-format]] - 创建基于某种时间格式的本地时间格式转换器。
+* [[format|Time-Formatting#wiki-_format]] - 将一个date对象转换成特定时间格式的字符串。
+* [[format.parse|Time-Formatting#wiki-parse]] - 将特定时间格式的字符串转换成date对象。
+* [[d3.time.format.utc|Time-Formatting#wiki-format_utc]] - 创建基于某种时间格式的世界标准时间（UTC）格式转换器。
+* [[d3.time.format.iso|Time-Formatting#wiki-format_iso]] - 创建基于某种时间格式的ISO世界标准时间（ISO 8601 UTC）格式转换器。
 
 ### [[Time Scales]]
 
@@ -461,140 +461,142 @@ d3 库所提供的所有 API 都在 d3 命名空间下。d3 库使用[[语义版
 * [[d3.time.year|Time-Intervals#wiki-year]] - every year (e.g., January 1, 12:00 AM).
 * [[d3.time.years|Time-Intervals#wiki-years]] - alias for year.range.
 
-## [d3.layout (构图、设计样式)](Layouts)
+## [构图(d3.layout)](Layouts)
 
 ### [[Bundle|Bundle-Layout]]
 
 * [[d3.layout.bundle|Bundle-Layout#wiki-bundle]] - construct a new default bundle layout.
 * [[bundle|Bundle-Layout#wiki-_bundle]] - apply Holten's *hierarchical bundling* algorithm to edges.
 
-### [[Chord|Chord-Layout]]
+### [[弦图(Chord)|Chord-Layout]]
 
-* [[d3.layout.chord|Chord-Layout#wiki-chord]] - produce a chord diagram from a matrix of relationships.
-* [[chord.matrix|Chord-Layout#wiki-matrix]] - get or set the matrix data backing the layout.
-* [[chord.padding|Chord-Layout#wiki-padding]] - get or set the angular padding between chord segments.
-* [[chord.sortGroups|Chord-Layout#wiki-sortGroups]] - get or set the comparator function for groups.
-* [[chord.sortSubgroups|Chord-Layout#wiki-sortSubgroups]] - get or set the comparator function for subgroups.
-* [[chord.sortChords|Chord-Layout#wiki-sortChords]] - get or set the comparator function for chords (z-order).
-* [[chord.chords|Chord-Layout#wiki-chords]] - retrieve the computed chord angles.
-* [[chord.groups|Chord-Layout#wiki-groups]] - retrieve the computed group angles.
+* [[d3.layout.chord|Chord-Layout#wiki-chord]] - 初始化一个弦图对象, 返回一个 Chord 实例
+* [[chord.matrix|Chord-Layout#wiki-matrix]] - 设置或者获取弦图实例对应的矩阵数据
+* [[chord.padding|Chord-Layout#wiki-padding]] - 设置或获取弦图各段圆弧之间的间隔角度
+* [[chord.sortGroups|Chord-Layout#wiki-sortGroups]] - 设置或获取矩阵分组的排序函数
+* [[chord.sortSubgroups|Chord-Layout#wiki-sortSubgroups]] - 设置或获取矩阵二级分组的排序函数
+* [[chord.sortChords|Chord-Layout#wiki-sortChords]] - 设置或获取弦图在z序上的排序函数(决定哪一组显示在最上层)
+* [[chord.chords|Chord-Layout#wiki-chords]] - 该函数会将参数处理成对 chord 更友好的格式并返回, 若没有提供参数, 会调用matrix()来获取数据
+* [[chord.groups|Chord-Layout#wiki-groups]] - 该函数参数处理成更易于理解的分组信息, 若没有提供参数, 会调用matrix()来获取数据
 
-### [[Cluster|Cluster-Layout]]
+### [[集群(Cluster)|Cluster-Layout]]
 
-* [[d3.layout.cluster|Cluster-Layout#wiki-cluster]] - cluster entities into a dendrogram.
-* [[cluster.sort|Cluster-Layout#wiki-sort]] - get or set the comparator function for sibling nodes.
-* [[cluster.children|Cluster-Layout#wiki-children]] - get or set the accessor function for child nodes.
-* [[cluster.nodes|Cluster-Layout#wiki-nodes]] - compute the cluster layout and return the array of nodes.
-* [[cluster.links|Cluster-Layout#wiki-links]] - compute the parent-child links between tree nodes.
-* [[cluster.separation|Cluster-Layout#wiki-separation]] - get or set the spacing function between neighboring nodes.
-* [[cluster.size|Cluster-Layout#wiki-size]] - get or set the layout size in *x* and *y*.
-* [[cluster.nodeSize|Cluster-Layout#wiki-nodeSize]] - specify a fixed size for each node.
+* [[d3.layout.cluster|Cluster-Layout#wiki-cluster]] - 用默认设置生成一个集群布局对象.
+* [[cluster.sort|Cluster-Layout#wiki-sort]] - 获取或设置一个函数, 用来给兄弟节点(同一父结点的子结点)的排序.
+* [[cluster.children|Cluster-Layout#wiki-children]] - 获取或设置子结点的访问器.
+* [[cluster.nodes|Cluster-Layout#wiki-nodes]] - 计算并返回指定结点的子结点在集群中的信息(坐标,深度等).
+* [[cluster.links|Cluster-Layout#wiki-links]] - 指定一个子结点数组(通常是**nodes**函数返回值), 计算它们与父结点的连接信息.
+* [[cluster.separation|Cluster-Layout#wiki-separation]] - 获取或设置相邻结点间的间隔(不仅限于兄弟结点).
+* [[cluster.size|Cluster-Layout#wiki-size]] - 获取或设置布局的 *宽* 和 *高* 的大小.
+* [[cluster.nodeSize|Cluster-Layout#wiki-nodeSize]] - 为结点指定大小.
 
-### [[Force（力学）|Force-Layout]]
+
+### [[力学(Force)|Force-Layout]]
 
 * [[d3.layout.force|Force-Layout#wiki-force]] -节点（node）基于物理模拟的位置连接。
-* [[force.on|Force-Layout#wiki-on]] - 监听布局位置的变化。
+* [[force.on|Force-Layout#wiki-on]] - 监听布局位置的变化。(仅支持"start","step","end"三种事件)
 * [[force.nodes|Force-Layout#wiki-nodes]] - 获得或设置布局中的节点（node）阵列组。
 * [[force.links|Force-Layout#wiki-links]] - 获得或设置布局中节点间的连接（Link）阵列组。.
-* [[force.size|Force-Layout#wiki-size]] - get or set the layout size in *x* and *y*.
-* [[force.linkDistance|Force-Layout#wiki-linkDistance]] - get or set the link distance.
-* [[force.linkStrength|Force-Layout#wiki-linkStrength]] - get or set the link strength.
-* [[force.friction|Force-Layout#wiki-friction]] - get or set the friction coefficient.
-* [[force.charge|Force-Layout#wiki-charge]] - get or set the charge strength.
-* [[force.gravity|Force-Layout#wiki-gravity]] - get or set the gravity strength.
-* [[force.theta|Force-Layout#wiki-theta]] - get or set the accuracy of the charge interaction.
-* [[force.start|Force-Layout#wiki-start]] - start or restart the simulation when the nodes change.
-* [[force.resume|Force-Layout#wiki-resume]] - reheat the cooling parameter and restart simulation.
-* [[force.stop|Force-Layout#wiki-stop]] - immediately terminate the simulation.
-* [[force.alpha|Force-Layout#wiki-alpha]] - get or set the layout's cooling parameter.
-* [[force.tick|Force-Layout#wiki-tick]] - run the layout simulation one step.
-* [[force.drag|Force-Layout#wiki-drag]] - bind a behavior to nodes to allow interactive dragging.
+* [[force.size|Force-Layout#wiki-size]] - 获取或设置布局的 *宽* 和 *高* 的大小.
+* [[force.linkDistance|Force-Layout#wiki-linkDistance]] - 获取或设置节点间的连接线距离.
+* [[force.linkStrength|Force-Layout#wiki-linkStrength]] - 获取或设置节点间的连接强度.
+* [[force.friction|Force-Layout#wiki-friction]] - 获取或设置摩擦系数.
+* [[force.charge|Force-Layout#wiki-charge]] - 获取或设置节点的电荷数.(电荷数决定结点是互相排斥还是吸引)
+* [[force.gravity|Force-Layout#wiki-gravity]] - 获取或设置节点的引力强度.
+* [[force.theta|Force-Layout#wiki-theta]] - 获取或设置电荷间互相作用的强度.
+* [[force.start|Force-Layout#wiki-start]] - 开启或恢复结点间的位置影响.
+* [[force.resume|Force-Layout#wiki-resume]] - 设置冷却系数为0.1,并重新调用start()函数.
+* [[force.stop|Force-Layout#wiki-stop]] - 立刻终止结点间的位置影响.(等同于将*冷却系数*设置为0)
+* [[force.alpha|Force-Layout#wiki-alpha]] - 获取或设置布局的冷却系数.(冷却系数为0时,节点间不再互相影响)
+* [[force.tick|Force-Layout#wiki-tick]] - 让布局运行到下一步.
+* [[force.drag|Force-Layout#wiki-drag]] - 获取当前布局的拖拽对象实例以便进一步绑定处理函数.
 
-### [[Hierarchy|Hierarchy-Layout]]
+### [[层级布局(Hierarchy)|Hierarchy-Layout]]
 
-* [[d3.layout.hierarchy|Hierarchy-Layout#wiki-hierarchy]] - derive a custom hierarchical layout implementation.
-* [[hierarchy.sort|Hierarchy-Layout#wiki-sort]] - get or set the comparator function for sibling nodes.
-* [[hierarchy.children|Hierarchy-Layout#wiki-children]] - get or set the accessor function for child nodes.
-* [[hierarchy.nodes|Hierarchy-Layout#wiki-nodes]] - compute the layout and return the array of nodes.
-* [[hierarchy.links|Hierarchy-Layout#wiki-links]] - compute the parent-child links between tree nodes.
-* [[hierarchy.value|Hierarchy-Layout#wiki-value]] - get or set the value accessor function.
-* [[hierarchy.revalue|Hierarchy-Layout#wiki-revalue]] - recompute the hierarchy values.
+* [[d3.layout.hierarchy|Hierarchy-Layout#wiki-hierarchy]] - 获得一个自定义的层级布局的实现.
+* [[hierarchy.sort|Hierarchy-Layout#wiki-sort]] - 获取或设置一个函数, 用来给兄弟节点(同一父结点的子结点)的排序.
+* [[hierarchy.children|Hierarchy-Layout#wiki-children]] - 获取或设置子结点的访问器.
+* [[hierarchy.nodes|Hierarchy-Layout#wiki-nodes]] - 计算并返回指定结点的子结点信息.
+* [[hierarchy.links|Hierarchy-Layout#wiki-links]] - 指定一个子结点数组(通常是**nodes**函数返回值), 计算它们与父结点的连接信息.
+* [[hierarchy.value|Hierarchy-Layout#wiki-value]] - 获取或设置结点的**值**访问器.
+* [[hierarchy.revalue|Hierarchy-Layout#wiki-revalue]] - 重新计算层级布局.
 
-### [[Histogram|Histogram-Layout]]
+### [[直方图(Histogram)|Histogram-Layout]]
 
-* [[d3.layout.histogram|Histogram-Layout#wiki-histogram]] - construct a new default histogram layout.
-* [[histogram|Histogram-Layout#wiki-_histogram]] - compute the distribution of data using quantized bins.
-* [[histogram.value|Histogram-Layout#wiki-value]] - get or set the value accessor function.
-* [[histogram.range|Histogram-Layout#wiki-range]] - get or set the considered value range.
-* [[histogram.bins|Histogram-Layout#wiki-bins]] - specify how values are organized into bins.
-* [[histogram.frequency|Histogram-Layout#wiki-frequency]] - compute the distribution as counts or probabilities.
+* [[d3.layout.histogram|Histogram-Layout#wiki-histogram]] - 构建一个默认直方图(用来表示一组离散数字的分布,横轴表示区间,纵轴表示区间内样本数量或样本百分比).
+* [[histogram.value|Histogram-Layout#wiki-value]] - 获取或设置值访问器.
+* [[histogram.range|Histogram-Layout#wiki-range]] - 获取或设置合法值范围.
+* [[histogram.bins|Histogram-Layout#wiki-bins]] - 指定如何将数据分组到不同的区间(bin)里, 返回一个[[构造函数|Histogram-Layout#wiki-_histogram]] .
+* [[histogram|Histogram-Layout#wiki-_histogram]] - 根据已设置的区间将数据分组,返回已分组的二维数组(compute the distribution of data using quantized bins).
+* [[histogram.frequency|Histogram-Layout#wiki-frequency]] - 设置直方图Y轴值是区间内数据的总量还是百分比(compute the distribution as counts or probabilities).
 
-### [Pack](Pack-Layout)
+### [层包(Pack)](Pack-Layout)
 
-* [d3.layout.pack](Pack-Layout#wiki-pack) - produce a hierarchical layout using recursive circle-packing.
-* [pack.sort](Pack-Layout#wiki-sort) - control the order in which sibling nodes are traversed.
-* [pack.children](Pack-Layout#wiki-children) - get or set the children accessor function.
-* [pack.nodes](Pack-Layout#wiki-nodes) - compute the pack layout and return the array of nodes.
-* [pack.links](Pack-Layout#wiki-links) - compute the parent-child links between tree nodes.
-* [pack.value](Pack-Layout#wiki-value) - get or set the value accessor used to size circles.
-* [pack.size](Pack-Layout#wiki-size) - specify the layout size in *x* and *y*.
-* [pack.radius](Pack-Layout#wiki-radius) - specify the node radius, rather than deriving it from value.
-* [pack.padding](Pack-Layout#wiki-padding) - specify the layout padding in (approximate) pixels.
+* [d3.layout.pack](Pack-Layout#wiki-pack) - 用递归的圆环表现一个多层级布局.
+* [pack.sort](Pack-Layout#wiki-sort) - 获取或设置一个函数, 用来给兄弟节点(同一父结点的子结点)排序.
+* [pack.children](Pack-Layout#wiki-children) - 获取或设置子结点的访问器.
+* [pack.nodes](Pack-Layout#wiki-nodes) - 计算并返回指定结点的子结点信息.
+* [pack.links](Pack-Layout#wiki-links) - 指定一个子结点数组(通常是**nodes**函数返回值), 计算它们与父结点的连接信息.
+* [pack.value](Pack-Layout#wiki-value) - 获取或设置一个函数, 用来计算圆环的大小(近似值).
+* [pack.size](Pack-Layout#wiki-size) - 设置整个布局画布的 *宽* and *高*.
+* [pack.radius](Pack-Layout#wiki-radius) - 如果不想结点半径与结点的值相同, 可以传入一个函数用来计算结点半径.
+* [pack.padding](Pack-Layout#wiki-padding) - 指定相邻结点之点的间距(近似值).
 
-### [[Partition|Partition-Layout]]
+### [分区(Partition)](Partition-Layout)
 
-* [[d3.layout.partition|Partition-Layout#wiki-partition]] - recursively partition a node tree into a sunburst or icicle.
-* [[partition.sort|Partition-Layout#wiki-sort]] - control the order in which sibling nodes are traversed.
-* [[partition.children|Partition-Layout#wiki-children]] - get or set the children accessor function.
-* [[partition.nodes|Partition-Layout#wiki-nodes]] - compute the partition layout and return the array of nodes.
-* [[partition.links|Partition-Layout#wiki-links]] - compute the parent-child links between tree nodes.
-* [[partition.value|Partition-Layout#wiki-value]] - get or set the value accessor used to size circles.
-* [[partition.size|Partition-Layout#wiki-size]] - specify the layout size in *x* and *y*.
+* [d3.layout.partition](Partition-Layout#wiki-partition) - 将一棵树递归的分区.
+* [partition.sort](Partition-Layout#wiki-sort) - 获取或设置一个函数, 用来给兄弟节点(同一父结点的子结点)排序.
+* [partition.children](Partition-Layout#wiki-children) - 获取或设置子结点的访问器.
+* [partition.nodes](Partition-Layout#wiki-nodes) - 计算并返回指定结点的子结点信息.
+* [partition.links](Partition-Layout#wiki-links) - 指定一个子结点数组(通常是**nodes**函数返回值), 计算它们与父结点的连接信息.
+* [partition.value](Partition-Layout#wiki-value) - 设置一个函数来来计算分区的值.
+* [partition.size](Partition-Layout#wiki-size) - 设置整个布局画布的 *宽* and *高*.
 
-### [[Pie|Pie-Layout]]
+### [饼图(Pie)](Pie-Layout)
 
-* [[d3.layout.pie|Pie-Layout#wiki-pie]] - construct a new default pie layout.
-* [[pie|Pie-Layout#wiki-_pie]] - compute the start and end angles for arcs in a pie or donut chart.
-* [[pie.value|Pie-Layout#wiki-value]] - get or set the value accessor function.
-* [[pie.sort|Pie-Layout#wiki-sort]] - control the clockwise order of pie slices.
-* [[pie.startAngle|Pie-Layout#wiki-startAngle]] - get or set the overall start angle of the pie.
-* [[pie.endAngle|Pie-Layout#wiki-endAngle]] - get or set the overall end angle of the pie.
+* [d3.layout.pie](Pie-Layout#wiki-pie) - 构建一个默认的饼图.
+* [pie](Pie-Layout#wiki-_pie) - 该函数将传入的原始参数转换成可用于饼图或者环形图的数据结构.
+* [pie.value](Pie-Layout#wiki-value) - 获取或设置值访问器.
+* [pie.sort](Pie-Layout#wiki-sort) - 设置饼图顺时针方向的排序方法.
+* [pie.startAngle](Pie-Layout#wiki-startAngle) - 设置或获取整个饼图的起始角度.
+* [pie.endAngle](Pie-Layout#wiki-endAngle) - 设置或获取整个饼图的终止角度.
 
-### [[Stack|Stack-Layout]]
+### [堆叠图(Stack)](Stack-Layout)
 
-* [[d3.layout.stack|Stack-Layout#wiki-stack]] - construct a new default stack layout.
-* [[stack|Stack-Layout#wiki-_stack]] - compute the baseline for each series in a stacked bar or area chart.
-* [[stack.values|Stack-Layout#wiki-values]] - get or set the values accessor function per series.
-* [[stack.order|Stack-Layout#wiki-order]] - control the order in which series are stacked.
-* [[stack.offset|Stack-Layout#wiki-offset]] - specify the overall baseline algorithm.
-* [[stack.x|Stack-Layout#wiki-x]] - get or set the *x*-dimension accessor function.
-* [[stack.y|Stack-Layout#wiki-y]] - get or set the *y*-dimension accessor function.
-* [[stack.out|Stack-Layout#wiki-out]] - get or set the output function for storing the baseline.
+* [d3.layout.stack](Stack-Layout#wiki-stack) - 构建一个默认的堆叠图(用来展示一系列x轴相同的面积图或者立方图).
+* [stack](Stack-Layout#wiki-_stack) - 计算每一层的基线.
+* [stack.values](Stack-Layout#wiki-values) - 设置或者获取每层的值访问器.
+* [stack.order](Stack-Layout#wiki-order) - 设置每层的排序.
+* [stack.offset](Stack-Layout#wiki-offset) - 指定总的基线算法.
+* [stack.x](Stack-Layout#wiki-x) - 设置或获取每层的x轴访问器.
+* [stack.y](Stack-Layout#wiki-y) - 设置或获取每层的y轴访问器.
+* [stack.out](Stack-Layout#wiki-out) - 设置或获取用来储存基线的输出函数.
 
-### [[Tree|Tree-Layout]]
+### [树(Tree)](Tree-Layout)
 
-* [[d3.layout.tree|Tree-Layout#wiki-tree]] - position a tree of nodes tidily.
-* [[tree.sort|Tree-Layout#wiki-sort]] - control the order in which sibling nodes are traversed.
-* [[tree.children|Tree-Layout#wiki-children]] - get or set the children accessor function.
-* [[tree.nodes|Tree-Layout#wiki-nodes]] - compute the tree layout and return the array of nodes.
-* [[tree.links|Tree-Layout#wiki-links]] - compute the parent-child links between tree nodes.
-* [[tree.separation|Tree-Layout#wiki-separation]] - get or set the spacing function between neighboring nodes.
-* [[tree.size|Tree-Layout#wiki-size]] - specify the layout size in *x* and *y*.
-* [[tree.nodeSize|Tree-Layout#wiki-nodeSize]] - specify a fixed size for each node.
+* [d3.layout.tree](Tree-Layout#wiki-tree) - position a tree of nodes tidily.
+* [tree.sort](Tree-Layout#wiki-sort) - 设置或获取一个函数, 用来给兄弟节点(同一父结点的子结点)排序.
+* [tree.children](Tree-Layout#wiki-children) - 设置或获取子结点的访问器.
+* [tree.nodes](Tree-Layout#wiki-nodes) - 计算并返回指定结点的子结点信息.
+* [tree.links](Tree-Layout#wiki-links) - 指定一个子结点数组(通常是**nodes**函数返回值), 计算它们与父结点的连接信息.
+* [tree.separation](Tree-Layout#wiki-separation) - 设置或获取相隔结点之间的间隔计算函数.
+* [tree.size](Tree-Layout#wiki-size) - 指定整个布局的宽和高.
+* [tree.nodeSize](Tree-Layout#wiki-nodeSize) - 给全部结点指定一个固定的大小(会导致[tree.size](Tree-Layout#wiki-size)失效).
 
-### [[Treemap|Treemap-Layout]]
+### [矩阵树(Treemap)](Treemap-Layout)
 
-* [[d3.layout.treemap|Treemap-Layout#wiki-treemap]] - use recursive spatial subdivision to display a tree of nodes.
-* [[treemap.sort|Treemap-Layout#wiki-sort]] - control the order in which sibling nodes are traversed.
-* [[treemap.children|Treemap-Layout#wiki-children]] - get or set the children accessor function.
-* [[treemap.nodes|Treemap-Layout#wiki-nodes]] - compute the treemap layout and return the array of nodes.
-* [[treemap.links|Treemap-Layout#wiki-links]] - compute the parent-child links between tree nodes.
-* [[treemap.value|Treemap-Layout#wiki-value]] - get or set the value accessor used to size treemap cells.
-* [[treemap.size|Treemap-Layout#wiki-size]] - specify the layout size in *x* and *y*.
-* [[treemap.padding|Treemap-Layout#wiki-padding]] - specify the padding between a parent and its children.
-* [[treemap.round|Treemap-Layout#wiki-round]] - enable or disable rounding to exact pixels.
-* [[treemap.sticky|Treemap-Layout#wiki-sticky]] - make the layout sticky for stable updates.
-* [treemap.mode](Treemap-Layout#wiki-mode) - change the treemap layout algorithm.
+* [d3.layout.treemap](Treemap-Layout#wiki-treemap) - 返回一个矩阵树对象(用矩阵来展示一颗树).
+* [treemap.sort](Treemap-Layout#wiki-sort) - 设置或获取一个函数, 用来给兄弟节点(同一父结点的子结点)排序.
+* [treemap.children](Treemap-Layout#wiki-children) - 设置或获取子结点的访问器.
+* [treemap.nodes](Treemap-Layout#wiki-nodes) - 计算并返回指定结点的子结点信息.
+* [treemap.links](Treemap-Layout#wiki-links) - 指定一个子结点数组(通常是**nodes**函数返回值), 计算它们与父结点的连接信息.
+* [treemap.value](Treemap-Layout#wiki-value) - 设置或获取一个用来计算单元格大小的值访问器.
+* [treemap.size](Treemap-Layout#wiki-size) - 指定整个布局的宽和高.
+* [treemap.padding](Treemap-Layout#wiki-padding) - 指定父结点和子结点的间距.
+* [treemap.round](Treemap-Layout#wiki-round) - 禁用或启用边界补偿.
+* [treemap.sticky](Treemap-Layout#wiki-sticky) - 让布局更"粘"以保证在更新数据时有平滑的动画效果.
+* [treemap.mode](Treemap-Layout#wiki-mode) - 更改矩阵树的布局算法.
+
 
 ## [d3.geo (Geography)](Geo)
 

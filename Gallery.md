@@ -6,6 +6,7 @@ Welcome to the **D3 gallery**! Feel free to add links to your work! More example
 
 <table>
 <tr height="207" valign="top">
+    
     <td>Box Plots<br><a href="http://bl.ocks.org/mbostock/4061502"><img src="http://d3js.org/ex/box.png" width="202"></a></td>
     <td>Bubble Chart<br><a href="http://bl.ocks.org/mbostock/4063269"><img src="http://d3js.org/ex/bubble.png" width="202"></a></td>
     <td>Bullet Charts<br><a href="http://bl.ocks.org/mbostock/4061961"><img src="http://d3js.org/ex/bullet.png" width="202"></a></td>
@@ -78,9 +79,9 @@ Welcome to the **D3 gallery**! Feel free to add links to your work! More example
     <td>Facebook IPO<br><a href="http://www.nytimes.com/interactive/2012/05/17/business/dealbook/how-the-facebook-offering-compares.html"><img src="http://d3js.org/ex/facebook-ipo.png" width="202"></a></td>
 </tr>
 <tr height="207" valign="top">
-    <td>Political Influence<br><a href="http://www.brightpointinc.com/interactive/political_influence/index.html?source=d3js"><img src="http://www.brightpointinc.com/interactive/images/influence.jpg" width="202"></a></td>
-    <td>Federal Budget<br><a href="http://www.brightpointinc.com/interactive/budget/index.html?source=d3js"><img src="http://www.brightpointinc.com/interactive/images/budget.jpg" width="202"></a></td>
-    <td>US Trade Deficit<br><a href="http://www.brightpointinc.com/interactive/ustrade/index.html?source=d3js"><img src="http://www.brightpointinc.com/interactive/images/ustrade.jpg" width="202"></a></td>
+    <td>Political Influence<br><a href="http://www.brightpointinc.com/interactive/political_influence/index.html?source=d3js" title="political influence d3.js"><img src="http://www.brightpointinc.com/interactive/images/PoliticalInfluence_202px.png" width="202"></a></td>
+    <td>Federal Budget<br><a href="http://www.brightpointinc.com/interactive/budget/index.html?source=d3js" title="federal budget d3.js"><img src="http://www.brightpointinc.com/interactive/images/Budget_202px.png" width="202"></a></td>
+    <td>US Trade Deficit<br><a href="http://www.brightpointinc.com/interactive/ustrade/index.html?source=d3js" title="US Trade Deficit d3.js"><img src="http://www.brightpointinc.com/interactive/images/Deficit_202px.png" width="202"></a></td>
     <td>Sequences sunburst<br><a href="http://bl.ocks.org/kerryrodden/7090426"><img src="https://gist.github.com/kerryrodden/7090426/raw/thumbnail.png" width="202"></a></td>
 </tr>
 <tr height="207" valign="top">
@@ -127,9 +128,9 @@ Welcome to the **D3 gallery**! Feel free to add links to your work! More example
 </tr>
 <tr height="207" valign="top">
     <td>Open Knowledge Festival<br><a href="http://www.floapps.com/cases/open-knowledge-festival/"><img src="http://floapps.com/lab/misc/oklogo/ok.png" width="202"></a></td>
-    <td>Visual Hacker News<br><a href="http://fanfarefantastique.com/vishna/"><img src="http://fanfarefantastique.com/images/vhnthumb.png" width="202"></a></td>
     <td>Hierarchical Classification Tree<br><a href="http://www.bitjuice.com.au/research/#hierarchicalclassificationexample"><img src="http://www.bitjuice.com.au/wp-content/uploads/2013/08/hierarchical_visualisation_example.png" width="202"></a></td>
     <td>Gene Expression<br><a href="http://sulab.org/2013/02/data-chart-plugin-beta/"><img src="http://sulab.org/wordpress/wp-content/uploads/2013/02/data_chart_icon_2.jpg" width="202"></a></td>
+    <td>spacetime<br><a href="http://bl.ocks.org/clayzermk1/9142407"><img src="https://gist.githubusercontent.com/clayzermk1/9142407/raw/thumbnail.png"></a></td>
 </tr>
 <tr height="207" valign="top">
     <td>d3 Analog Clock Dashboard<br><a href="http://www.infocaptor.com/dashboard/d3-javascript-visualization-to-build-world-analog-clocks"><img src="http://www.infocaptor.com/dashboard/wp-content/uploads/2013/02/image-217-small.jpg" width="202"></a></td>
@@ -152,7 +153,7 @@ Welcome to the **D3 gallery**! Feel free to add links to your work! More example
 <tr height="207" valign="top">
     <td>Map and context with brushing<br><a href="http://rbspd3.herokuapp.com"><img src="https://raw.github.com/sdelarquier/rbspd3/master/snapshot.png" width="202"></a></td>
     <td>Binary tree with transitions<br><a href="http://prcweb.co.uk/lab/d3-tree"><img src="http://prcweb.co.uk/img/ext/tree.jpg" width="202"></a></td>
-    <td>d3+ColorBrewer<br><a href="http://adilapapaya.com/code/colors/d3colorbrewer.html"><img src="http://adilapapaya.com/code/colors/d3colorbrewer.png" width="202"></a></td>
+    <td>d3+ColorBrewer<br><a href="http://adilapapaya.com/color/"><img src="http://adilapapaya.com/color/d3colorbrewer.png" width="202"></a></td>
     <td>D3 JezzBall<br><a href="http://bl.ocks.org/ericcitaire/5408146"><img src="http://bl.ocks.org/ericcitaire/raw/5408146/thumbnail.png" width="202"></a></td>
 </tr>
 <tr height="207" valign="top">
@@ -171,12 +172,11 @@ Welcome to the **D3 gallery**! Feel free to add links to your work! More example
     <td>Bus transit data<br/><a href="http://busrac.es"><img src="https://raw.github.com/bjuhn/UrbanDataChallenge/master/data/busraces.png" width="200"></a></td>
     <td>Airline data from Fusion Tables<br/><a href="http://xliberation.com/googlecharts/d3flights.html"><img src="http://xliberation.com/googlecharts/1746.png" width="200"></a></td>
     <td>Geographical hexbins<br/><a href="http://ssz.fr/places?fr#ac$"><img src="http://ssz.fr/brdl/ac.png" width="200"></a></td>
-    <td>xkcd-style Comic Narrative Charts<br/><a href="http://csclub.uwaterloo.ca/~n2iskand/?page_id=13"><img src="http://csclub.uwaterloo.ca/~n2iskand/wp-content/uploads/2013/06/Screen-Shot-2013-06-08-at-12.04.47-PM-300x200.png" width="250"></a>
-    </td>
+    <td>xkcd-style Comic Narrative Charts<br/><a href="http://csclub.uwaterloo.ca/~n2iskand/?page_id=13"><img src="http://csclub.uwaterloo.ca/~n2iskand/wp-content/uploads/2013/06/Screen-Shot-2013-06-08-at-12.04.47-PM-300x200.png" width="250"></a></td>
 </tr>
 <tr>
-    <td>GitHub Visualizer<br/><a href="http://artzub.com/ghv/#repo=d3&climit=100&user=mbostock&run"><img src="https://f.cloud.github.com/assets/134249/1274358/39cb552a-2d96-11e3-9936-c892a2f81bb6.gif" width="200"></a></td>
-    <td>WorldBank Contract Awards<br/><a href="http://artzub.com/d3/wbca/"><img src="http://img442.imageshack.us/img442/4673/g1k.png" width="200"></a></td>
+    <td>GitHub Visualizer<br/><a href="http://ghv.artzub.com/#repo=d3&climit=100&user=mbostock&run"><img src="https://f.cloud.github.com/assets/134249/1274358/39cb552a-2d96-11e3-9936-c892a2f81bb6.gif" width="200"></a></td>
+    <td>WorldBank Contract Awards<br/><a href="http://d3.artzub.com/wbca/"><img src="http://img442.imageshack.us/img442/4673/g1k.png" width="200"></a></td>
     <td>Site or blog concept browser<br/><a href="http://xliberation.com/googlecharts/d3concept.html"><img src="http://xliberation.com/googlecharts/1774.png" width="200"></a></td>
     <td>Global power structure<br/><a href="http://WhoDoTheyServe.com"><img src="http://dizzib.github.io/wdts/asset/d3-thumb-200x200.png" width="200"></a></td>
 </tr>
@@ -221,14 +221,12 @@ src="https://s3.amazonaws.com/vida-production/thumbnails/s5qo5Gwrct5HNxAD2" widt
     <td>Multivariate Data Exploration with Scatterplots<br><a href="http://benjiec.github.io/scatter-matrix/demo/demo.html"><img src="http://benjiec.github.io/scatter-matrix/demo/demo.png" width="202"></a></td>
     <td>Live Power Outages In Maine<br><a href="http://rud.is/outage/"><img src="http://rud.is/outage/thumb2.png" width="202"></a></td>
     <td>Relative Size Of The Planets<br><a href="http://www.ununpentium.co.uk/pages/planets.jsp"><img src="http://i39.tinypic.com/ngsoj8.png" width="202"></a></td>
-    <td>Bitcoin Price Trends<br><a href="http://bitcointrends.herokuapp.com/"><img src="https://s3.amazonaws.com/bitcointrends/graphcaptured.PNG" width="202" height="202"></a></td>
-
+    <td>AWS EC2 Price Comparison Chart<br><a href="http://kenlin.com/x/aws-price-comparison-chart/"><img src="https://raw2.github.com/kenklin/aws-price-comparison-chart/master/aws-price-comparison-chart-small.png" width="202"></a></td>
 </tr>
 <tr height="207" valign="top">
     <td>Hurricane Forecast Path Evolution<br><a href="http://www.weather.com/news/weather-hurricanes/sandy-path-evolution-20121026"><img src="http://i.imwx.com/web/multimedia/images/sandy-cones-thumbnail.png" width="200"></a></td>
     <td>Sandy's Storm Surge<br><a href="http://www.weather.com/news/weather-hurricanes/sandy-surge-interactive-20121105"><img src="http://i.imwx.com/web/multimedia/images/sandy-surge-thumbnail.png" width="200"></a></td>
     <td>Monthly NCDC Climate Summary<br><a href="http://www.weather.com/news/april-ncdc-report-20130515"><img src="http://i.imwx.com/web/multimedia/images/ncdc-april-thumbnail.png" width="200"></a></td>
-
      <td>Epidemic Game <a href="http://vax.herokuapp.com"><img src="http://imgur.com/h3anuVg.gif" width="202"></a></td>
 </tr>
 <tr height="207" valign="top">
@@ -241,9 +239,38 @@ src="https://s3.amazonaws.com/vida-production/thumbnails/N4jSip7n68yQ48DXp" widt
 <tr height="207" valign="top">
     <td>Rotating Arcs<br><a href="http://vyacheslavryabinin.com/datavis/absind"><img src="http://vyacheslavryabinin.com/datavis/absind/absind.png" width="202"></a></td>
     <td>Lifespan<br><a href="http://www.cotrino.com/2014/02/lifespan-longevidad-animal/"><img src="https://raw.github.com/cotrino/experimentos/master/lifespan.png" width="200"></a></td>
-    <td>spacetime<br><a href="http://bl.ocks.org/clayzermk1/9142407"><img src="https://gist.githubusercontent.com/clayzermk1/9142407/raw/thumbnail.png"></a></td>
-    <td>AWS EC2 Price Comparison Chart<br><a href="http://kenlin.com/x/aws-price-comparison-chart/"><img src="https://raw2.github.com/kenklin/aws-price-comparison-chart/master/aws-price-comparison-chart-small.png" width="202"></a></td>
+    <td>The Movie Network<br><a href="http://bl.ocks.org/paulovn/9686202"><img src="http://bl.ocks.org/paulovn/raw/9686202/thumbnail-s.png" width="202"></a></td>
+    <td>Bowls with Liquid<br><a href="http://invision-web.net/ticket-status/"><img src="http://invision-web.net/ticket-status/preview.png" /></a></td>
 </tr>
+<tr height="207" valign="top">
+<td>BiPartite Visualization<br><a href="http://bl.ocks.org/NPashaP/9796212"><img src="http://bl.ocks.org/NPashaP/raw/9796212/thumbnail.png"  width="200"></a></td>
+
+<td>BeerViz<br><a href="http://seekshreyas.com/beerviz/"><img src="https://dl.dropboxusercontent.com/u/2670838/Markdown/img/beerviz.png" width="202"></a></td>
+
+<td>3D Donut<br><a href="http://bl.ocks.org/NPashaP/9994181"><img src="http://bl.ocks.org/NPashaP/raw/9994181/thumbnail.png"  width="201"></a></td>
+
+<td>Graceful Tree Conjecture<br><a href="http://bl.ocks.org/NPashaP/7683252"><img src="http://bl.ocks.org/NPashaP/raw/7683252/thumbnail.png"  width="200"></a></td>
+</tr>
+
+<tr>
+<td>Gradient Pie<br><a href="http://bl.ocks.org/NPashaP/9999786"><img src="http://bl.ocks.org/NPashaP/raw/9999786/thumbnail.png"  width="197"></a></td>
+<td>Top Scorers in 2013/14 Champions League - Breakdown analysis<br><a href="http://sunburst-demo.herokuapp.com/"><img src="https://scontent-b-fra.xx.fbcdn.net/hphotos-prn2/t1.0-9/1545571_10201953206206939_9214887947131857383_n.jpg"  width="197"></a></td>
+
+<td>Sankey: How a Georgia bill becomes law<br>
+<a href="http://greencracker.net/?p=1685">
+<img src="http://greencracker.net/wp-content/uploads/2013/12/sankey-experiment-one-updated.png" width="197"></a></td>
+
+<td>A game based on d3<br><a href="http://wenchaojiang.github.io/d3game/"><img src="http://wenchaojiang.github.io/d3game/ScreenShot.png" width="202"></a></td>
+</tr>
+
+<tr>
+<td>Viroscope - virus taxonomy viewer<br><a href="http://viroscope.info/"><img src="http://jon.es/other/viroscope.png" width="202"></a></td>
+
+<td>Twitter & Reddit topics during week one of MH-370's disappearance<br><a href="http://decisive-ui.github.io/Hierarchie"><img src="http://decisive-ui.github.io/Hierarchie/app/img/layer.png" width="202"></a></td>
+    <td>Eurovision song contest voting oddities<br><a href="http://xliberation.com/e/d3euro.html"><img src="http://ramblings.mcpher.com/Home/excelquirks/d3/dceuro/5015.png" width="202"></a></td>
+<td>SizeViewer<br/><a href="https://d3.artzub.com/sv/"><img src="http://artzub.com/d3/sv/images/sv.gif" width="200"></a></td>
+</tr>
+
 
 </table>
 
@@ -272,6 +299,13 @@ src="https://s3.amazonaws.com/vida-production/thumbnails/N4jSip7n68yQ48DXp" widt
     <td>Donut Multiples<br><a href="http://bl.ocks.org/mbostock/3888852"><img src="http://bl.ocks.org/mbostock/raw/3888852/thumbnail.png" width="202"></a></td>
     <td>Bar Chart with Negative Values<br><a href="http://bl.ocks.org/mbostock/2368837"><img src="http://bl.ocks.org/mbostock/raw/2368837/thumbnail.png" width="202"></a></td>
     </td>
+    <td>Animated Donut Chart with Labels<br><a href="http://bl.ocks.org/dbuezas/9306799"><img src="https://gist.githubusercontent.com/dbuezas/9306799/raw/ceb4d5cdaeebe4acd83d7cb1b1fe9cccb624ab5a/thumbnail.gif" width="202"></a></td>
+<td>Stacked Bar Charts on time scale<br><a href="http://bl.ocks.org/anupsavvy/9513382"><img src="http://bl.ocks.org/anupsavvy/raw/9513382/thumbnail.png" width="202"></a></td>
+  </tr>
+  <tr height="146" valign="top">
+    <td>Bar Chart Multiples<br><a href="https://vida.io/documents/ZCzewTza4ZSzMWSBG"><img src="https://s3.amazonaws.com/vida-production/thumbnails/ZCzewTza4ZSzMWSBG" width="100"></a></td>
+    <td>d3pie - pie chart generator and lib
+<a href="http://d3pie.org"><img src="http://d3pie.org/website/images/d3pie-screenshot.png" width="200" /></a></td>
   </tr>
 </table>
 
@@ -302,9 +336,13 @@ src="https://s3.amazonaws.com/vida-production/thumbnails/N4jSip7n68yQ48DXp" widt
     <td>Better force layout selection<br><a href="http://bl.ocks.org/couchand/6420534"><img src="https://gist.github.com/couchand/6420534/raw/84a16303101dbe8adc0ecc298471d95ebac4356e/thumbnail.png" width="200"></a></td>
 <td>v45 web theme using SVG<br><a href="http://twistedhardware.github.io/theme-v45"><img src="http://twistedhardware.github.io/theme-v45/images/v45_snap_small.jpg" width="200"></a></td>
   </tr>
+  <tr>
+    <td>Interactive force layout<br><a href="https://github.com/nylen/d3-process-map"><img src="http://i.imgur.com/LFM3KV5.png"></a></td>
+  </tr>
 </table>
 
 ## Examples
+* [Government Sequester 2013](http://labs.enigma.io/shutdown2013/) - Enigma
 * [World Inequality Database on Education] (http://www.education-inequalities.org/) - UNESCO
 * [Are global CO2 emissions still rising?] (http://infographics.pbl.nl/website/globalco2/) - Allard Warrink and Jeroen Dolmans
 * [BLOSUM Substitution Matrices as a Dynamic Network (force layout)] (http://ahmetrasit.com/blosum/) - Ahmet R. Ozturk, Ankara
@@ -443,7 +481,8 @@ src="https://s3.amazonaws.com/vida-production/thumbnails/N4jSip7n68yQ48DXp" widt
 * [Superposed areas for comparing 2 values](https://www.googledrive.com/host/0BwcmXsFAhzhocERSRHc0c0hxaTQ/echr.html) - Etienne Ramstein
 * [Object constancy through many types of buble charts](https://www.googledrive.com/host/0BwcmXsFAhzhoRWh5SjNyV2hLNlE/dashboard.html) - Etienne Ramstein
 * [The Fundamental Theorem of Arithmetic](http://freelanceastrophysicist.com/PrimeTheorem/FToA.html), [source](https://gist.github.com/freelanceastro/5686772) - [Adam Becker](http://freelanceastro.com)
-* [Global Oil Production & Consumption since 1965](http://labs.wnstnsmth.net/worldoil) - [Timo Grossenbacher](http://wnstnsmth.net)
+* [Global Oil Production & Consumption since 1965](http://labs.timogrossenbacher.ch/worldoil) - [Timo Grossenbacher](http://timogrossenbacher.ch)
+* [Swiss Votes Explorer](http://labs.timogrossenbacher.ch/swissvotesexplorer) - [Timo Grossenbacher](http://timogrossenbacher.ch)
 * [Electrical field lines and Equipotential surfaces simulation](http://hsilomedus.me/wp-content/uploads/d3electricField/electricField.html) - Pance Cavkovski
 * [Artefacts of the Collective Unconscious](http://artefactsofthecollectiveunconscious.net) - [Noah Pedrini](http://looklisten.net) and [David Patman](http://www.createassociate.com.au/)
 * [Starpaths](http://www.cotrino.com/2013/05/starpaths/) - José Cotrino
@@ -459,13 +498,27 @@ src="https://s3.amazonaws.com/vida-production/thumbnails/N4jSip7n68yQ48DXp" widt
 * [Australian Election Preferences](http://peterneish.github.io/preferences/) - Peter Neish
 * [Lifespan](http://www.cotrino.com/2014/02/lifespan-longevidad-animal/) - José Cotrino
 * [Millennium Development Goals and Economic Growth](http://helenjacksonanalytic.co.uk/MDG.html) - Helen Jackson
-* [Weather and UK agricultural yields regression results](http://helenjacksonanalytic.co.uk/agri.html) - Helen Jackson
-* [Simple Schelling Model of urban segregation](http://helenjacksonanalytic.co.uk/schelling.html) - Helen Jackson
+* [Weather and UK Agricultural Yields Regression Results](http://helenjacksonanalytic.co.uk/agri.html) - Helen Jackson
+* [Simple Schelling Model of Urban Segregation](http://helenjacksonanalytic.co.uk/schelling.html) - Helen Jackson
+* [Sensitivity Analysis of Renewable Technology Costs](http://helenjacksonanalytic.co.uk/sens_analysis.html) - Helen Jackson
+* [UK Electricity Supply Crunch](http://helenjacksonanalytic.co.uk/power.html) - Helen Jackson
 * [New Years Resolutions and Search Trends] (http://www.bytemuse.com/post/resolutions-and-search-trends/) - Chris Polis
 * [Geometric Proof of the Pythagorean theorem] (http://www.bytemuse.com/post/geometric-proof-of-the-pythagorean-theorem-in-d3-js/) - Chris Polis
 * [NHL Cap Hits] (http://caphits.com) - Joe Meissler
 * [Top words and the words they frequently appear with in American Hip-Hop] (http://hiphop.laserdeathstehr.com/) - Nathan Stehr
 * [Sochi Winter Olympics Medals by Country and Sport] (http://www.bytemuse.com/post/sochi-winter-olympics-medals-by-country-sport/) - Chris Polis
+* [Process map and documentation using an interactive force layout](https://github.com/nylen/d3-process-map) - James Nylen
+* [Beijing Air Pollution Visualization](http://scottcheng.github.io/bj-air-vis/) - Scott Cheng
+* [China Historical Films Timeline](http://lcreation.fr/artnum/china_films_timeline.html) - Laurent C.
+* [What the SA job scene looks like for developers](http://ventureburn.com/2014/04/what-the-sa-job-scene-looks-like-for-developers-infographic/) - Eshaam Rabaney
+* [Can we have a Pie  chart like this?](http://bl.ocks.org/anwargm/11145882) - Anwarhusen Malgave
+* [And like this? A Pie  chart with dofferent angle](http://bl.ocks.org/anwargm/11152574) - Anwarhusen Malgave
+* [Tracking Flu Outbreaks with Wikipedia](http://www.additiveanalytics.com/solutions/flu_tracker) - Laura Hamilton
+* [Surgery Prices by State](http://www.additiveanalytics.com/solutions/nationwide_price_compare) - Laura Hamilton
+* [Eurovision song contest voting oddities] (http://xliberation.com/e/d3euro.html) - Bruce McPherson
+* [DogeOS/SmartOS SMF browser] (http://www.dogeos.net/smfgraph/) - LI, Yu
+* [Members of the Lower House of the Parliament of India] (http://www.datafootprints.com/loksabha/) - Raj Verma
+* [Archive of polling data for Austria] (http://www.strategieanalysen.at/umfragen/) - Flooh Perlot
 
 ### Collections
 
@@ -658,6 +711,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Custom Forces](http://bl.ocks.org/mbostock/1021841)
 * [Multiple Foci](http://bl.ocks.org/mbostock/1021953)
 * [Multi Foci with Convex Hulls](http://bl.ocks.org/mbostock/2920551)
+* [Nodes snapping to four colored clusters](http://bl.ocks.org/gmamaladze/9320969)
 * [Images and Labels](http://bl.ocks.org/mbostock/950642)
 * [Drag and Drop Support to set nodes to fixed position when dropped](http://bl.ocks.org/mbostock/2883411)
 * [Interactive Construction](http://bl.ocks.org/mbostock/929623)
@@ -674,6 +728,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [2011 International Phone Traffic](http://fcc.github.io/calltraffic/traffic2011.html)
 * [Gravity by Disqus](http://disqus.com/gravity)
 * [Navigate site by tags focus](http://xliberation.com/googlecharts/d3nodefocustagsite.html)
+* [Interactive process map and documentation](https://github.com/nylen/d3-process-map)
 
 #### Tree
 
@@ -685,6 +740,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Collapsible](http://bl.ocks.org/mbostock/1061834)
 * [Collapsible, with Labels](http://bl.ocks.org/mbostock/1249394)
 * [Indented Tree (Collapsible)](http://bl.ocks.org/mbostock/1093025)
+* [Vertical, Collapsible Wikipedia Tree](http://bergeron.im/wikitree/)
 
 #### Misc Trees and Graphs
 
@@ -718,6 +774,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Visualizing Overlapping Sets] (http://radialsets.org) - [Bernd Landauer] (http://syrenio.com/)
 * [Visualizing Package Dependencies](http://redotheweb.com/DependencyWheel/)
 * [Switching behavior between phone brands of the Dutch ](http://nbremer.blogspot.nl/2014/02/switching-behavior-between-phone-brands.html) and [Code](http://bl.ocks.org/nbremer/raw/6540350/)
+* [BeerViz - Visualizing Beers and their relations](http://seekshreyas.com/beerviz/)
 
 #### Maps
 
@@ -758,7 +815,6 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Global Oil Production & Consumption since 1965](http://labs.wnstnsmth.net/worldoil) - [Timo Grossenbacher](http://wnstnsmth.net)
 * [Nielsen Media Markets](http://bl.ocks.org/simzou/6459889) - Simon Zou
 * [d3.micromaps](https://github.com/jazzido/d3micromaps) — An implementation of [Linked Micromaps Plots](http://mason.gmu.edu/~dcarr/lib/v9n1.pdf) (D. Carr et al.) by [Manuel Aristarán](http://jazzido.com)
-* [Voronoi Temperature Map](http://graftdata.com/visualizations/voronoitemps)
 * [Visualization of the Persecution of the Baha'i community in Iran using d3.js, leaflet and Crossfilter](http://threatwiki.thesentinelproject.org/iranvisualization) - Jérôme Gagnon-Voyer 
 
 #### Misc Charts
@@ -820,6 +876,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Semi-manual force layout of cablegate reference graphs](http://bl.ocks.org/mbostock/4589092)
 * [Digital Clock By Virtual Force](http://jklabz.com/d3/digital_clock/digital_clock.html)
 * [Radar Chart or Spider Chart](http://bl.ocks.org/nbremer/raw/6506614/)
+* [Battle Statistics from the MMO game World of Tanks] (http://www.polsci.ucsb.edu/faculty/glasgow/research/d3/WoTkillratio.html) - Garrett Glasgow
 
 
 #### Charts using the [reusable API](http://bost.ocks.org/mike/chart/)
@@ -839,6 +896,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Histogram](http://bl.ocks.org/mbostock/1933560)
 * [Circular heat chart](http://prcweb.co.uk/lab/circularheat/)
 * [Word Tree](http://www.chrisbarrett.fr/fingerprint/)
+* [Simple XY Line Chart](http://bl.ocks.org/crayzeewulf/9719255)
 
 #### Useful snippets
 
@@ -873,7 +931,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [IPython-Notebook with d3.js](http://blogs.infoecho.net/echo/2012/02/05/ipython-notebook-d3-js-mashup/)
 * [Plotting library for python based on d3](https://github.com/mikedewar/d3py)
 * [mpld3: d3 visualizations of matplotlib (python) plots](http://github.com/jakevdp/mpld3)
-* [Visualizing NetworkX graphs in the browser using D3](http://www.drewconway.com/zia/?p=2765)
+* [Visualizing NetworkX graphs in the browser using D3](http://drewconway.com/zia/2013/3/26/visualizing-networkx-graphs-in-the-browser-using-d3)
 * [Pushing d3 commands to the browser from iPython](https://github.com/hhuuggoo/pushd3)
 * [Dance.js: D3 with Backbone and Data.js](http://quasipartikel.at/2012/04/25/dancing-with-data/)
 * [Backbone-D3](http://drsm79.github.com/Backbone-d3/index.html)
@@ -920,22 +978,23 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [CSSdeck: Repulsion example](http://cssdeck.com/labs/d3-repulsive)
 
 #### Products
-* [Ubiq Analytics: MySQL Analytics & Reporting made easy](http://www.ubiq.co)
-* [DropTask: Visual task management application using D3 for visuals](https://www.droptask.com)
 * [Bitdeli: Custom analytics with Python and GitHub](https://bitdeli.com/)
-* [Cube: Time Series Data Collection & Analysis](http://square.github.com/cube/)
-* [Fast Multidimensional Filtering for Coordinated Views](http://square.github.com/crossfilter/)
-* [Polychart: A browser-based platform for exploring data and creating charts](http://polychart.com/)
-* [Plot.io (swallowed by Platfora)](http://plot.io/)
 * [Chart.io: The Easiest Business Dashboard You'll Ever Use](http://chart.io/)
-* [Trisul Network Analytic](http://trisul.org/)
+* [Cube: Time Series Data Collection & Analysis](http://square.github.com/cube/)
+* [Datacopia.com: Automated data visualization, Charts, and Analysis](http://www.datacopia.com)
+* [DropTask: Visual task management application using D3 for visuals](https://www.droptask.com)
 * [Explore Analytics: cloud-based data analytics and visualization](http://exploreanalytics.com/)
-* [Meshu turns your places into beautiful objects.](http://meshu.io/)
-* [Reports for Simple](http://www.simple.com/blog/Simple/announcing-reports)
-* [Nodal is a fun way to view your GitHub network graph](http://nodal.me/login) - Jesse Vogt, Matt Stockton, and Kris Gösser
+* [Fast Multidimensional Filtering for Coordinated Views](http://square.github.com/tesseract/)
 * [InfoCaptor Dashboards with D3 and canvas](http://www.infocaptor.com)
+* [Meshu turns your places into beautiful objects.](http://meshu.io/)
 * [Mohiomap: A Visual Memory for Evernote](https://www.moh.io/)
 * [MortgageBloom Calculator](http://mortgagebloom.com)
+* [Nodal is a fun way to view your GitHub network graph](http://nodal.me/login) - Jesse Vogt, Matt Stockton, and Kris Gösser
+* [Plot.io (swallowed by Platfora)](http://plot.io/)
+* [Polychart: A browser-based platform for exploring data and creating charts](http://polychart.com/)
+* [Reports for Simple](http://www.simple.com/blog/Simple/announcing-reports)
+* [Trisul Network Analytic](http://trisul.org/)
+* [Ubiq Analytics: MySQL Analytics & Reporting made easy](http://www.ubiq.co)
 
 #### Store Apps
 * [Presentation Next: A Windows 8 HTML5/SVG Presentation Builder](http://apps.microsoft.com/windows/en-us/app/presentation-next/57c55802-1bdd-48c9-bf8b-e9e3c24cf051)

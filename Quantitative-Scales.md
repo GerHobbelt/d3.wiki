@@ -75,7 +75,7 @@ var x = d3.scale.linear().domain([-1, 1]);
 console.log(x.ticks(5).map(x.tickFormat(5, "+%"))); // ["-100%", "-50%", "+0%", "+50%", "+100%"]
 ```
 
-If the *format* already specifies a precision, this method is equivalent to [d3.format](Formatting#wiki-d3_format).
+Likewise, if *format* uses the format type `s`, the scale will compute a SI-prefix based on the largest value in the domain, and use that SI-prefix for [all tick values](http://bl.ocks.org/mbostock/9764126). If the *format* already specifies a precision, this method is equivalent to [d3.format](Formatting#wiki-d3_format).
 
 Note that when using a log scale in conjunction with an axis, you typically want to use [axis.ticks](SVG-Axes#wiki-ticks) rather than [axis.tickFormat](SVG-Axes#wiki-tickFormat) to take advantage of the log scale’s custom tick format, as in [bl.ocks.org/5537697](http://bl.ocks.org/mbostock/5537697).
 
@@ -271,6 +271,12 @@ Quantize scales are a variant of linear scales with a discrete rather than conti
 
 Constructs a new quantize scale with the default domain [0,1] and the default range [0,1]. Thus, the default quantize scale is equivalent to the [[round|https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Math/round]] function for numbers; for example quantize(0.49) returns 0, and quantize(0.51) returns 1.
 
+```javascript
+ var q = d3.scale.quantize().domain([0, 1]).range(['a', 'b', 'c']);
+ //q(0.3) === 'a', q(0.4) === 'b', q(0.6) === 'b', q(0.7) ==='c';
+ //q.invertExtent('a') returns [0, 0.3333333333333333]
+```
+
 <a name="_quantize" href="Quantitative-Scales#wiki-_quantize">#</a> <b>quantize</b>(<i>x</i>)
 
 Given a value *x* in the input domain, returns the corresponding value in the output range.
@@ -330,6 +336,18 @@ Threshold scales are similar to quantize scales, except they allow you to map ar
 <a name="threshold" href="#wiki-threshold">#</a> d3.scale.<b>threshold</b>()
 
 Constructs a new threshold scale with the default domain [.5] and the default range [0,1]. Thus, the default quantize scale is equivalent to the [[round|https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Math/round]] function for numbers; for example threshold(0.49) returns 0, and threshold(0.51) returns 1.
+
+```javascript
+var t = d3.scale.threshold().domain([0, 1]).range(['a', 'b', 'c']); 
+t(-1) === 'a';
+t(0) === 'b';
+t(0.5) === 'b';
+t(1) === 'c';
+t(1000) === 'c';
+t.invertExtent('a'); //returns [undefined, 0]
+t.invertExtent('b'); //returns [0, 1]
+t.invertExtent('c'); //returns [1, undefined]
+```
 
 <a name="_threshold" href="#wiki-_threshold">#</a> <b>threshold</b>(<i>x</i>)
 

@@ -51,7 +51,7 @@ format(new Date(2011, 0, 1)); // returns a string
 
 <a name="_format" href="Time-Formatting#wiki-_format">#</a> <b>format</b>(<i>date</i>)
 
-Formats the specified *date*, returning the corresponding string. The *date* must be a JavaScript [Date](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Date) object. 
+Formats the specified *date*, returning the corresponding string. The *date* must be a JavaScript [Date](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Date) object.
 
 ```javascript
 var monthNameFormat = d3.time.format("%B");

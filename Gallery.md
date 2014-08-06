@@ -6,7 +6,7 @@ Welcome to the **D3 gallery**! Feel free to add links to your work! More example
 
 <table>
 <tr height="207" valign="top">
-    
+
     <td>Box Plots<br><a href="http://bl.ocks.org/mbostock/4061502"><img src="http://d3js.org/ex/box.png" width="202"></a></td>
     <td>Bubble Chart<br><a href="http://bl.ocks.org/mbostock/4063269"><img src="http://d3js.org/ex/bubble.png" width="202"></a></td>
     <td>Bullet Charts<br><a href="http://bl.ocks.org/mbostock/4061961"><img src="http://d3js.org/ex/bullet.png" width="202"></a></td>
@@ -208,7 +208,7 @@ Welcome to the **D3 gallery**! Feel free to add links to your work! More example
     <td>Tokyo Wind Map<br><a href="http://air.nullschool.net"><img src="https://raw.github.com/wiki/cambecc/air/tokyowind.png" width="202"></a></td>
     <td>Dependency Wheel<br><a href="http://redotheweb.com/DependencyWheel/"><img src="http://redotheweb.com/DependencyWheel/img/dependency_chord.gif" width="202"></a></td>
     <td>60 years of french first names<br><a href="http://dataaddict.fr/prenoms/"><img src="http://dataaddict.fr/wp-content/uploads/2013/06/prenom_img_home.png" width="202"></a></td>
-    <td>Hip Replacement by State<br><a href="https://vida.io/discussion/s5qo5Gwrct5HNxAD2"><img 
+    <td>Hip Replacement by State<br><a href="https://vida.io/discussion/s5qo5Gwrct5HNxAD2"><img
 src="https://s3.amazonaws.com/vida-production/thumbnails/s5qo5Gwrct5HNxAD2" width="202"></a></td>
 </tr>
 <tr>
@@ -233,7 +233,7 @@ src="https://s3.amazonaws.com/vida-production/thumbnails/s5qo5Gwrct5HNxAD2" widt
     <td>UK Temperature Graphs<br><a href="http://charts.animateddata.co.uk/uktemperaturelines"><img src="http://animateddata.co.uk/img/d3-gallery/uktemperaturelines3.jpg" width="202"></a></td>
     <td>Data Heatmap with Sorting Functions<br><a href="http://bl.ocks.org/ianyfchang/8119685"><img src="http://bl.ocks.org/ianyfchang/raw/8119685/thumbnail.png" width="202"></a></td>
     <td>Node-Link Tree Showing Branches of Government<br><a href="http://greencracker.net/wp-content/uploads/2013/11/final-cafe-press-dimensions-1106.jpg"><img src="http://greencracker.net/wp-content/uploads/2013/12/tree_thumb.jpg" width="202"></a></td>
-    <td>3D Force Layout<br><a href="https://vida.io/documents/N4jSip7n68yQ48DXp"><img 
+    <td>3D Force Layout<br><a href="https://vida.io/documents/N4jSip7n68yQ48DXp"><img
 src="https://s3.amazonaws.com/vida-production/thumbnails/N4jSip7n68yQ48DXp" width="202"></a></td>
 </tr>
 <tr height="207" valign="top">
@@ -815,7 +815,7 @@ http://www.healthmetricsandevaluation.org/tools/data-visualizations
 * [Global Oil Production & Consumption since 1965](http://labs.wnstnsmth.net/worldoil) - [Timo Grossenbacher](http://wnstnsmth.net)
 * [Nielsen Media Markets](http://bl.ocks.org/simzou/6459889) - Simon Zou
 * [d3.micromaps](https://github.com/jazzido/d3micromaps) — An implementation of [Linked Micromaps Plots](http://mason.gmu.edu/~dcarr/lib/v9n1.pdf) (D. Carr et al.) by [Manuel Aristarán](http://jazzido.com)
-* [Visualization of the Persecution of the Baha'i community in Iran using d3.js, leaflet and Crossfilter](http://threatwiki.thesentinelproject.org/iranvisualization) - Jérôme Gagnon-Voyer 
+* [Visualization of the Persecution of the Baha'i community in Iran using d3.js, leaflet and Crossfilter](http://threatwiki.thesentinelproject.org/iranvisualization) - Jérôme Gagnon-Voyer
 
 #### Misc Charts
 

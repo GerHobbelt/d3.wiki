@@ -91,7 +91,7 @@ d3.quantile(a, 0.5); // return 1
 d3.quantile(a, 1); // return 3
 d3.quantile(a, 0.25); // return 0.5
 d3.quantile(a, 0.75); // return 2
-d3.quantile(a, 0.1); // return 0.19999999999999996 
+d3.quantile(a, 0.1); // return 0.19999999999999996
 ```
 
 <a name="d3_bisectLeft" href="Arrays#wiki-d3_bisectLeft">#</a> d3.<b>bisectLeft</b>(<i>array</i>, <i>x</i>[, <i>lo</i>[, <i>hi</i>]])
@@ -334,7 +334,7 @@ The nested form allows easy iteration and generation of hierarchical structures 
 
 <a name="d3_nest" href="Arrays#wiki-d3_nest">#</a> d3.<b>nest</b>()
 
-Creates a new nest operator. The set of keys is initially empty. If the [map](Arrays#wiki-nest_map) or [entries](Arrays#wiki-nest_entries) operator is invoked before any key functions are registered, the nest operator simply returns the input array. Examples of nest: [http://bl.ocks.org/phoebebright/raw/3176159/](http://bl.ocks.org/phoebebright/raw/3176159/) 
+Creates a new nest operator. The set of keys is initially empty. If the [map](Arrays#wiki-nest_map) or [entries](Arrays#wiki-nest_entries) operator is invoked before any key functions are registered, the nest operator simply returns the input array. Examples of nest: [http://bl.ocks.org/phoebebright/raw/3176159/](http://bl.ocks.org/phoebebright/raw/3176159/)
 
 <a name="nest_key" href="Arrays#wiki-nest_key">#</a> nest.<b>key</b>(<i>function</i>)
 

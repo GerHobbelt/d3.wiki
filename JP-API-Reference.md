@@ -625,7 +625,7 @@ D3の全てはD3のネームスコープの下に[スコープ](//ja.wikipedia.o
 * [graticule.minorStep](Geo-Paths#wiki-graticule_minorStep) - get or set the minor step intervals.
 * [graticule.precision](Geo-Paths#wiki-graticule_precision) - get or set the latitudinal precision.
 * [d3.geo.circle](Geo-Paths#wiki-circle) - create a circle generator.
-* [circle](Geo-Paths#wiki-_circle) - generate a piecewise circle as a Polygon. 
+* [circle](Geo-Paths#wiki-_circle) - generate a piecewise circle as a Polygon.
 * [circle.origin](Geo-Paths#wiki-circle_origin) - specify the origin in latitude and longitude.
 * [circle.angle](Geo-Paths#wiki-circle_angle) - specify the angular radius in degrees.
 * [circle.precision](Geo-Paths#wiki-circle_precision) - specify the precision of the piecewise circle.

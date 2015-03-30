@@ -122,7 +122,7 @@ Power scales are similar to linear scales, except there's an exponential transfo
 
 <a name="sqrt" href="Quantitative-Scales#wiki-sqrt">#</a> d3.scale.<b>sqrt</b>()
 
-Constructs a new power scale with the default domain [0,1], the default range [0,1], and the exponent .5. This method is shorthand for:
+Constructs a new power scale with the default domain [0,1], the default range [0,1], and the exponent 0.5. This method is shorthand for:
 
 ```javascript
 d3.scale.pow().exponent(.5)
